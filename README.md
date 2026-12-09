@@ -20,7 +20,7 @@ The workflow is being performed initially using only the (D02_pilot_sample) raw 
 | Short-read R2 | ERR14836067       | ERR14836067_2.fastq.gz |  17288597    |  2.5 Gbp   |
 | Long read     | ERR14838507       | ERR14838507.fastq.gz   |  7294984     |  32.23 Gb  |
 
-All three downloaded files passed the gzip integrity check. Because of their large size, The raw FASTQ files have not been uploaded to GitHub. The current analysis focuses on short-read preprocessing; long-read analysis will be performed separately.
+All three downloaded files passed the gzip integrity check. Because of their large size, The raw FASTQ files have not been uploaded to GitHub. 
 
 ## 3(a). Quality control and preprocessing for short reads
 
@@ -303,8 +303,6 @@ This file contains the extracted unmapped reads intended for downstream metageno
 
 **Intermediate Outputs**
 
-- ERR14838507.host_alignment.sam – Minimap2 alignment file
-
 - 18_ERR14838507_host_removal_fastq_extraction_summary.txt – Extraction summary report
 
 - FASTQ extraction was successful; however, zero reads mapped to hg38, requiring further verification of host removal.
@@ -371,7 +369,7 @@ Paired-end short-read metagenomic assembly was performed using MEGAHIT to recons
 
 - The quality of the MEGAHIT-assembled contigs was assessed using QUAST **(Quality Assessment Tool for Genome Assemblies)**. QUAST evaluates assembly statistics, including contig length, N50, L50, and total assembly length, to assess the overall assembly quality.
 
-**Tool:** QUAST v5.2.0 (--fast mode)
+**Tool:** QUAST v5.2.0 
 
 **Input file:**
 
@@ -379,7 +377,7 @@ ERR14836067.contigs.fa
 
 **Output files:**
 
-link
+link[assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/]
 
 QUAST applied its default minimum contig length threshold of 500 bp for statistical calculations. Contigs shorter than 500 bp were excluded from the reported statistics. These shorter contigs remained present in the original MEGAHIT assembly FASTA file and were not deleted or modified.
 
@@ -392,29 +390,38 @@ QUAST applied its default minimum contig length threshold of 500 bp for statisti
 - GC content - Undefined
 - Ns per 100 kbp - 0
 
-### iii. Generation of Long-Read Quality Metadata Table
+## ONT Read Subsampling and FASTQ Extraction
 
-- This step was performed to extract read-level information from host-removed ONT long reads before subsampling. Read ID, sequence length, and average Phred quality score were calculated for each read.
+Since Host-filtered ONT reads from sample ERR14838507 has large amount of long reads (7.19 GB) were randomly subsampled to approximately 2 Gb with a fixed random seed (42) to check the outputs of following steps on a small scale. A total of **395,514 reads (1,999,999,560 bp approximately 2 GB)** were selected. The selected reads were extracted from the original ONT FASTQ file using **seqtk**. The resulting compressed FASTQ file contained 395,514 reads, totaling approximately 2 Gb.
+
+Input files:
+- Read metadata: read_qual_ERR14838507.tsv
+- Source FASTQ: reads_ERR14838507.fastq.gz (host-filtered ONT reads).
+
+Output files:
+
+- reads_ERR14838507_subsampled.fastq.gz – Extracted 2 GB ONT reads.
+- extraction_summary.txt – Extraction statistics and validation results.
+
+## Metagenomic Assembly Using MetaFlye
+
+The verified 2 Gb ONT dataset was assembled using **Flye v2.9.2-b1786** in metagenomic mode with high-quality nanopore read settings (--nano-hq), and an estimated genome size of 200 Mb.
+
+Input files:
+
+- reads_ERR14838507_subsampled.fastq.gz
+- verification_summary.txt
+
+Parameter:
+
+- Assembler:	Flye v2.9.2-b1786
   
-- This metadata was generated to support subsequent random read selection based on the target sequencing yield. No read filtering or downsampling was performed at this stage.
-
-**Tools:** Python 3, Biopython, NumPy, gzip, and the NanoPlot/NanoGet-compatible ave_qual method.
-
-**Input file:**
-
-reads_ERR14838507.fastq.gz — Host-removed ONT long-read FASTQ file.
+- Assembly mode	ONT high-quality (--nano-hq)
+  
+- Metagenomic mode	--meta
 
 **Output files:**
 
-- read_qual_ERR14838507.tsv — Metadata table containing read ID, read length, and average quality score.
-- read_qual_ERR14838507_summary.txt — Processing summary
+assemblies/subsampled_2GB_metaflye/
 
-**Results:**
 
-- Total reads processed	- 6,309,145
-- Total bases -	31,892,219,489
-- Total sequencing yield - 31.89 Gb
-- Read filtering -	None
-- Downsampling -	Not performed
-
-The generated metadata provides the read IDs and lengths required for the next step, where reads are randomly selected to achieve a predefined target sequencing yield. Average quality scores are also retained for read-level quality assessment.
