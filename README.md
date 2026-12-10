@@ -677,7 +677,14 @@ Contig-to-bin mapping TSV files were generated from the prepared FASTA bin direc
 - bins/long_read/maxbin.tsv
 - bins/long_read/concoct.tsv
   
-**Result:** The script was configured to validate the two-column TSV format, non-empty fields, and duplicate contig IDs. Actual execution results and assignment counts have not yet been provided.
+**Result:** The script was configured to validate the two-column TSV format, non-empty fields, and duplicate contig IDs.
+
+| Binning tool                | Version            | Bin generated   | Contig-to-bin mappings  |
+|-----------------------------|--------------------|-----------------|-------------------------|
+|MetaBAT2                     | 2.15               |    98           |         2106            |
+|MaxBin2                      | 2.2.7              |    28           |         2057            |
+|CONCOCT                      | 1.1.0              |    76           |         3021            |
+|Total                        |                    |    202          |         7184            |
 
 **vi. Long-Read Bin Consolidation Using DAS Tool**
 
