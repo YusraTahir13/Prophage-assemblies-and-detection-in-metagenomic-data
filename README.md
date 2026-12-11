@@ -932,6 +932,8 @@ A total of 7,809 plasmid gene for short_reads and 4,506 plasmid gene for long_re
 
 The analysis also detected conjugation-related genes, and AMR-associated annotations. The identification of conjugation-related genes suggests the potential presence of mobile genetic elements involved in horizontal gene transfer.
 
+## Stage 7: Evaluate viral quality and refine boundaries
+
 
 
 
