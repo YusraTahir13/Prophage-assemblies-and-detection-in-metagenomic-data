@@ -859,6 +859,103 @@ results/geNomad_tool/Short_reads
 
 **i. Viral sequence prediction**
 
+**Short_reads** A total of 1,690 viral sequences were identified by geNomad. The predicted viral sequences (76) were classified as proviruses, indicating viral sequences integrated within their host genomic contigs. Additionally, sequences (1,608) did not contain identifiable terminal repeats.
+
+**Long_reads** A total of 238 viral sequences were identified by geNomad. Among these, 140 predicted viral sequences were classified as proviruses, indicating viral regions potentially integrated within their host genomic contigs. Additionally, 98 sequences did not contain identifiable terminal repeats.
+
+**Summary of predicted viral sequences**
+
+| Parameter                     | Short_reads        |  Long_reads         |
+|-------------------------------|--------------------|---------------------|
+|Provirus                       | 76                 |  140                |
+|No terminal repeats            | 1,608              |  98                 |
+|Direct Terminal Repeats (DTR)  | 4                  |  0                  |
+|Inverted Terminal Repeats (ITR)| 2                  |  0                  |  
+|Total viral sequences          | 1,690              |  238                |
+
+**ii. Distribution of viral taxonomic assignments**
+
+*Caudoviricetes* was the predominant taxonomic group in both reads, accounting for 1,620 predicted viral sequences in short reads and 230 in long reads.
+
+| Taxonomic group               | Number of sequences (SR)| Number of sequences (LR) |
+|-------------------------------|-------------------------|--------------------------|
+|Caudoviricetes                 | 1,620                   |   230                    |
+|Unclassified                   | 35                      |    2                     |
+|Microviridae                   | 7                       |    1                     |
+|Crassvirales                   | 6                       |    1                     |
+|Inoviridae                     | 4                       |    1                     |
+|Kyanoviridae                   | 4                       |    1                     |
+|Autographiviridae              | 3                       |    1                     |
+|Poxviridae                     | 3                       |    -                     |
+|Suoliviridae                   | 1                       |    -                     |
+|Drexlerviridae                 | 1                       |    -                     |
+|Aliceevansviridae              | 1                       |    -                     |
+|Circoviridae                   | 1                       |    -                     |
+|Peduoviridae                   | 1                       |    -                     |
+|Mimiviridae                    | 1                       |    -                     |
+|Casjensviridae                 | 1                       |    -                     |
+|Total                          | 1,689                   |    238                   |
+
+**iii. Viral Gene Annotation**
+
+**Short_reads:** A total of 13,530 viral gene records were identified and annotated. In which Virus hallmark-positive genes contain (2,567) and Plasmid hallmark-positive genes contains (7) number of genes.
+
+**Long_reads:** A total of 10,518 viral gene records were identified and annotated. Among these, 1,259 genes were identified as virus hallmark-positive genes, while 10 genes were identified as plasmid hallmark-positive genes.
+
+**iv. Summary of predicted plasmid sequences**
+
+**Short_reads:** A total of 1,257 plasmid sequences were identified by geNomad. Most predicted plasmid sequences (1,238) did not contain identifiable terminal repeats, whereas 19 sequences showed direct terminal repeats.
+
+**Long_reads:** A total of 197 plasmid sequences were identified by geNomad. Most predicted plasmid sequences (196) did not contain identifiable terminal repeats, whereas one sequence showed direct terminal repeats.
+
+**v. Summary of predicted plasmid sequences**
+
+| Parameter                     | Short_reads        |   Long_reads   |
+|-------------------------------|--------------------|----------------|
+|No terminal repeats            | 1,238              |     196        |
+|Direct Terminal Repeats (DTR)  | 19                 |      1         |
+|Total plasmid sequences        | 1,257              |    197         |   
+
+**vi. Plasmid Gene Annotation**
+
+A total of 7,809 plasmid gene for short_reads and 4,506 plasmid gene for long_reads records were identified.
+
+| Parameter                            |Number of genes(SR) | Number of genes(LR) |
+|--------------------------------------|--------------------|---------------------|
+|Total plasmid gene records            | 7,809              | 4,506               |
+|Plasmid hallmark-positive genes       | 749                |  153                |        
+|Virus hallmark-positive genes         | 16                 |  21                 |
+|AMR-positive plasmid sequences        | 32                 |  25                 |
+|AMR-annotated genes                   | 33                 |  30                 |
+|Conjugation-positive plasmid sequences| 288                |  41                 |
+|Conjugation_related gene annotations  | 300                |  49                 |
+
+The analysis also detected conjugation-related genes, and AMR-associated annotations. The identification of conjugation-related genes suggests the potential presence of mobile genetic elements involved in horizontal gene transfer.
+
+
+
+
+
+
+
+
+
+### Stage 6(a): Predict phage and prophage regions for short reads
+
+In this stage, geNomad was used to identify and classify viral sequences, including integrated prophages and their regions, and plasmid sequences from the short-read metagenomic assembly. Virus and plasmid identification was performed on Galaxy Australia online platform, with geNomad version (1.12.0+galaxy0) and build-in reference database version 1.9.
+
+**Input file:**
+
+assemblies/ERR14836067.contigs.fa
+
+**Output files:**
+
+results/geNomad_tool/Short_reads
+
+**Results**
+
+**i. Viral sequence prediction**
+
 A total of 1,690 viral sequences were identified by geNomad. The predicted viral sequences (76) were classified as proviruses, indicating viral sequences integrated within their host genomic contigs. Additionally, sequences (1,608) did not contain identifiable terminal repeats.
 
 **Summary of predicted viral sequences**
@@ -922,9 +1019,6 @@ A total of 7,809 plasmid gene records were identified.
 |AMR annotations in plasmid sequence| 35                 |
 
 The analysis also detected conjugation-related genes, and AMR-associated annotations. The identification of conjugation-related genes suggests the potential presence of mobile genetic elements involved in horizontal gene transfer.
-
-
-
 
 
 
