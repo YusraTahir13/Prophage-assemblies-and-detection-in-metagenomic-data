@@ -956,9 +956,7 @@ Viral and Proviral Sequences
 
 Overall Quality and MIUVIG Classification
 
-**Short_reads** A total of 1,690 viral contigs were assessed by CheckV.
-
-**Long_reads** A total of 238 viral contigs were assessed by CheckV.
+- A total of 1,690 viral contigs for short-reads and a total of 238 viral contigs for long-reads were assessed by CheckV.
 
 | Quality Category                     |CheckV (SR Contigs) | MIUVIG (SR Contigs) | CheckV (LR Contigs) | MIUVIG (LR Contigs) |
 |--------------------------------------|--------------------|---------------------|---------------------|---------------------|
@@ -989,7 +987,95 @@ Overall Quality and MIUVIG Classification
 
 The mean genome completeness was 10.72%, with a median of 3.56%, indicating that most recovered viral sequences were relatively fragmented. The median contamination was 0%, although a small number of contigs exhibited elevated contamination levels for short-reads.
 
-The long-read dataset showed a mean completeness of 50.76% and a median completeness of 42.80%, indicating moderate genome recovery. The mean contamination was 4.13%, with a median of 0.00%, suggesting that most contigs had no detectable contamination, although a few contigs showed high contamination level
+The long-read dataset showed a mean completeness of 50.76% and a median completeness of 42.80%, indicating moderate genome recovery. The mean contamination was 4.13%, with a median of 0.00%, suggesting that most contigs had no detectable contamination, although a few contigs showed high contamination levels.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
