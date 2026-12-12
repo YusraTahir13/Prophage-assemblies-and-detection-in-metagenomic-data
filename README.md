@@ -962,12 +962,12 @@ Overall Quality and MIUVIG Classification
 
 | Quality Category                     |CheckV (SR Contigs) | MIUVIG (SR Contigs) | CheckV (LR Contigs) | MIUVIG (LR Contigs) |
 |--------------------------------------|--------------------|---------------------|---------------------|---------------------|
-|High-quality                          | 31 (1.83%)         | 35                  | 56 (23.53%)         | 56 (23.53%)         |
+|High-quality                          | 31 (1.83%)         | 35 (2.07%)          | 56 (23.53%)         | 56 (23.53%)         |
 |Medium-quality                        | 57 (3.37%)         |  -                  | 42 (17.65%)         |  -                  |
 |Low-quality                           | 1,287(76.15%))     |  -                  | 118 (49.58%)        |  -                  |
 |Not-determined                        | 311 (18.40%)       |  -                  | 22 (9.24% )         |  -                  |
 |Complete                              | 4 (0.24%)          |  -                  |    -                |  -                  |
-|Genome-fragment                       | -                  |  1,655              |    -                | 182 (76.47%)        |
+|Genome-fragment                       | -                  |  1,655 (97.93%)     |    -                | 182 (76.47%)        |
 |Total                                 | 1,690              |  1,690              | 238                 | 238                 |
 
 - The majority of the assessed viral contigs were classified as low-quality, while 31 were classified as high-quality and four as complete for short-reads. However, 56 high-quality viral contigs in the long-read dataset, with generally higher completeness estimates than the short-read dataset according to the CheckV quality classification
