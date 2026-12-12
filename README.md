@@ -989,6 +989,62 @@ The mean genome completeness was 10.72%, with a median of 3.56%, indicating that
 
 The long-read dataset showed a mean completeness of 50.76% and a median completeness of 42.80%, indicating moderate genome recovery. The mean contamination was 4.13%, with a median of 0.00%, suggesting that most contigs had no detectable contamination, although a few contigs showed high contamination levels.
 
+## Stage 8: Short-read vs Long-read Phage Prediction Comparison
+
+This Stage focused on comparing bacteriophage prediction results obtained from Short-read and Long-read metagenomic assemblies using geNomad and CheckV.
+
+The primary objective was to evaluate differences in phage detection, integrated prophage identification, phage-region length distributions, and viral genome quality between the two sequencing approaches.
+
+Tools used
+
+Python: 3.12.3
+
+pandas: 3.1.1
+
+Matplotlib: 3.11.2
+
+Input files:
+
+- results/geNomad_tool/Short_reads_geNomad/[virus summary].tabular
+- results/geNomad_tool/long_reads_geNomad/virus summary.tabular
+- results/CheckV geNomad/Short_reads/[Quality summary].tabular
+- results/CheckV geNomad/Long_reads/[ Quality summary].tabular
+
+Output Files
+
+Tables (results/Step8_Comparison/tables/)
+
+Figures (results/Step8_Comparison/figures/)
+
+Results
+
+| Parameter                         | Short-read  | Long-read    |
+|-----------------------------------|-------------|--------------|
+|Total phage predictions            | 1,690       | 238          |
+| Provirus predictions              | 76          | 140          |
+| Provirus percentage               | 4.50%       |58.82%        |
+| Median phage length (bp)          | 2,251.5     | 19,690.5     |
+| Mean phage length (bp)            |  5,722.10   | 30,894.83    |
+
+**Key findings**
+
+The comparison of geNomad predictions revealed substantial differences between Short-read and Long-read metagenomic assemblies.
+
+- Total phage predictions: Short-read detected more phage predictions (1,690) than Long-read (238).
+
+- Integrated prophages: Despite the lower total number of predictions, Long-read identified more integrated prophages (140; 58.82%) compared to Short-read (76; 4.50%).
+
+- Median phage length: Long-read showed longer phage regions (19,690.5 bp) than Short-read (2,251.5 bp).
+
+- Mean phage length: Long-read showed a higher mean length (30,894.83 bp) compared to Short-read (5,722.10 bp).
+
+- CheckV assessment: Viral genome quality categories were compared between both sequencing approaches.
+
+- These findings suggest that Long-read assembly detected fewer total phage predictions but showed a higher proportion of integrated prophages and considerably longer phage regions compared to Short-read assembly.
+
+
+
+
 
 
 
