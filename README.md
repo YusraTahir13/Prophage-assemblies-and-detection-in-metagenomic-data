@@ -934,6 +934,62 @@ The analysis also detected conjugation-related genes, and AMR-associated annotat
 
 ## Stage 7: Evaluate viral quality and refine boundaries
 
+CheckV was used to evaluate the quality, completeness, and contamination of viral contigs identified through the geNomad short-read and their corresponding long-read metagenomic workflow. The analysis aimed to identify complete and high-quality viral genomes and assess the reliability of the recovered viral sequences.
+
+Input files
+
+Virus.FASTA File
+
+CheckV reference database
+
+Output files
+
+Results
+
+Viral and Proviral Sequences
+
+| Sequence Type                     |Number of Sequences (SR) |Number of Sequences (LR) |
+| ----------------------------------|-------------------------|-------------------------|
+| Viral sequences                   | 1,617                   |  201                    |
+| Proviral sequences                | 73                      |  37                     |   
+| Total                             | 1,690                   |  238                    |
+
+Overall Quality and MIUVIG Classification
+
+**Short_reads** A total of 1,690 viral contigs were assessed by CheckV.
+
+**Long_reads** A total of 238 viral contigs were assessed by CheckV.
+
+| Quality Category                     |CheckV (SR Contigs) | MIUVIG (SR Contigs) | CheckV (LR Contigs) | MIUVIG (LR Contigs) |
+|--------------------------------------|--------------------|---------------------|---------------------|---------------------|
+|High-quality                          | 31 (1.83%)         | 35                  | 56 (23.53%)         | 56 (23.53%)         |
+|Medium-quality                        | 57 (3.37%)         |  -                  | 42 (17.65%)         |  -                  |
+|Low-quality                           | 1,287(76.15%))     |  -                  | 118 (49.58%)        |  -                  |
+|Not-determined                        | 311 (18.40%)       |  -                  | 22 (9.24% )         |  -                  |
+|Complete                              | 4 (0.24%)          |  -                  |    -                |  -                  |
+|Genome-fragment                       | -                  |  1,655              |    -                | 182 (76.47%)        |
+|Total                                 | 1,690              |  1,690              | 238                 | 238                 |
+
+- The majority of the assessed viral contigs were classified as low-quality, while 31 were classified as high-quality and four as complete for short-reads. However, 56 high-quality viral contigs in the long-read dataset, with generally higher completeness estimates than the short-read dataset according to the CheckV quality classification
+
+- The MIUVIG classification identified 35 high-quality genomes, whereas most sequences were categorized as genome fragments for short-reads.
+
+**Genome Completeness and Contamination**
+
+| Parameter                         | Result (SR) | Result (LR)  |
+|-----------------------------------|-------------|--------------|
+|Contigs with completeness estimates| 1,379       | 216          |
+| Mean completeness                 | 10.72%      | 50.76%       |
+| Median completeness               | 3.56%       | 42.80%       |
+| Completeness range                | 0.18–100%   | 0.16–100%    |
+| Mean contamination                |  1.56%      | 4.13%        |
+| Median contamination              |  0.00%      | 0.00%        |
+| Minimum contamination             |  00.00%     | 00.00%       |
+| Maximum contamination             |  90.89%     | 84.35%       |
+
+The mean genome completeness was 10.72%, with a median of 3.56%, indicating that most recovered viral sequences were relatively fragmented. The median contamination was 0%, although a small number of contigs exhibited elevated contamination levels for short-reads.
+
+The long-read dataset showed a mean completeness of 50.76% and a median completeness of 42.80%, indicating moderate genome recovery. The mean contamination was 4.13%, with a median of 0.00%, suggesting that most contigs had no detectable contamination, although a few contigs showed high contamination level
 
 
 
