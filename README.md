@@ -1042,9 +1042,96 @@ The comparison of geNomad predictions revealed substantial differences between S
 
 - These findings suggest that Long-read assembly detected fewer total phage predictions but showed a higher proportion of integrated prophages and considerably longer phage regions compared to Short-read assembly.
 
+## Stage 9 – Prophage Fragmentation Analysis
 
+This stage evaluates the coverage of long-read-derived prophage regions by short-read assembly contigs. The analysis uses BLASTN alignments to identify matching regions, quantify coverage, and investigate potential multi-contig fragmentation across 140 prophage regions.
 
+**i. BLAST Database Construction**
 
+A nucleotide BLAST database was created using the long-read MetaFlye assembly (assembly.fasta).
+
+- Tool: makeblastdb
+- Database type: Nucleotide
+- Sequences added: 3,054
+- Total database length: 160,654,155 bp
+- BLAST+ version: 2.2.31+
+
+Output: BLAST_database/long_read_assembly_db
+
+**ii. Short-Read to Long-Read Alignment**
+
+Short-read MEGAHIT assembly contigs were aligned against the long-read BLAST database using blastn.
+
+- Minimum sequence identity: 99%
+- Minimum query coverage: 90%
+- Total BLAST alignment records: 31,002
+
+Output: alignments/short_to_long_blast.tsv
+
+**iii. Provirus Coordinate Extraction**
+
+Provirus regions were extracted from the geNomad virus summary using the Provirus topology classification.
+
+- Total provirus regions identified: 140
+- Valid coordinates: 140
+- Invalid or missing coordinates: 0
+- Length mismatches: 0
+- Total provirus length: 4,553,090 bp
+- Mean length: 32,522.07 bp
+- Median length: 26,399.5 bp
+
+Outputs:
+- provirus_regions/long_read_provirus_coordinates.csv
+- provirus_regions/long_read_provirus_summary.csv
+
+**iv. Provirus Fragmentation Assessment**
+
+BLAST alignment coordinates were intersected with the extracted provirus regions to calculate individual and combined short-read contig coverage.
+
+A 95% coverage threshold was used for classification.
+
+| Classification                    | Regions     | Percentage   |
+|-----------------------------------|-------------|--------------|
+|Single-contig coverage ≥95%        | 18          | 12.86%       |
+|Potentially fragmented             | 20          | 14.29%       |
+| Partial coverage <95%             | 76          |54.29%        |
+| No BLAST overlap                  | 26          | 18.57%       |
+| Total                             |  140        | 100%         |
+
+Outputs:
+
+- fragmentation_analysis/provirus_fragmentation_details.csv
+- fragmentation_analysis/fragmentation_summary.csv
+
+**v. Detailed Coverage Analysis**
+
+Analysed all 140 regions for best single-contig coverage, combined coverage, uncovered bases, single/multiple-contig coverage, and distinct-contig depth.
+
+| Metric                       | Mean     | Median   |
+|------------------------------|----------|----------|
+|Best single-contig coverage   | 38.65%   | 27.91%   |
+|Combined coverage             | 53.15%   | 57.98%   |
+|Uncovered bases (%)           | 46.85%   |42.02%    |
+|Matching contigs per region   | 5.24     | 2        |
+
+Outputs: Stage9_5/tables/fragmentation_summary_all_140.csv, all_alignment_details.csv, two figures (9.5A and 9.5B), and Stage9_5_analysis_notes.txt.
+
+**Representative example:**
+
+contig_573|provirus_127276_158434
+- Prophage length: 31,159 bp
+- Matching short-read contigs: 20
+- Best single-contig coverage: 34.21%
+- Combined coverage: 100%
+- Classification: Potential multi-contig fragmentation
+
+Overall Summary
+
+Stage 9 successfully analysed 140 long-read-derived prophage regions using short-read assembly alignments. The analysis identified 18 regions with at least 95% single-contig coverage and 20 additional regions with potential multi-contig fragmentation, where combined coverage reached at least 95%.
+
+Most regions (76/140) showed partial combined coverage, while 26 regions had no overlapping BLAST alignments.
+
+These results describe assembly-contig alignment and coverage patterns. They do not independently establish biological fragmentation or represent raw sequencing read depth.
 
 
 
