@@ -995,28 +995,25 @@ This Stage focused on comparing bacteriophage prediction results obtained from S
 
 The primary objective was to evaluate differences in phage detection, integrated prophage identification, phage-region length distributions, and viral genome quality between the two sequencing approaches.
 
-Tools used
+**Tools used**
 
-Python: 3.12.3
+- Python: 3.12.3
+- pandas: 3.1.1
+- Matplotlib: 3.11.2
 
-pandas: 3.1.1
-
-Matplotlib: 3.11.2
-
-Input files:
+**Input files:**
 
 - results/geNomad_tool/Short_reads_geNomad/[virus summary].tabular
 - results/geNomad_tool/long_reads_geNomad/virus summary.tabular
 - results/CheckV geNomad/Short_reads/[Quality summary].tabular
 - results/CheckV geNomad/Long_reads/[ Quality summary].tabular
 
-Output Files
+**Output Files**
 
-Tables (results/Step8_Comparison/tables/)
+- [Tables (results/Step8_Comparison/tables/)]
+- [Figures (results/Step8_Comparison/figures/)]
 
-Figures (results/Step8_Comparison/figures/)
-
-Results
+**Results**
 
 | Parameter                         | Short-read  | Long-read    |
 |-----------------------------------|-------------|--------------|
@@ -1116,7 +1113,7 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 |Uncovered bases (%)           | 46.85%   |42.02%    |
 |Matching contigs per region   | 5.24     | 2        |
 
-**Output files:** [Stage9_5/tables/figures](
+**Output files:** [Stage9_5/tables/figures](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5)
 
 - [Figure_9_5A_fragmentation_overview.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5A_fragmentation_overview.pdf)
 
