@@ -1005,7 +1005,7 @@ The primary objective was to evaluate differences in phage detection, integrated
 
 - results/geNomad_tool/Short_reads_geNomad/[virus summary].tabular
 - results/geNomad_tool/long_reads_geNomad/virus summary.tabular
-- results/CheckV geNomad/Short_reads/[Quality summary].tabular
+- [results/CheckV geNomad/Short_reads/Quality summary.tabular](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/CheckV%20geNomad/Short_reads/[Quality%20summary].tabular)
 - results/CheckV geNomad/Long_reads/[ Quality summary].tabular
 
 **Output Files**
@@ -1059,7 +1059,7 @@ A nucleotide BLAST database was created using the long-read MetaFlye assembly (a
 
 Short-read MEGAHIT assembly contigs were aligned against the long-read BLAST database using blastn.
 
-**Criteria**
+**Required Criteria**
 
 - Minimum sequence identity: 99%
 - Minimum query coverage: 90%
