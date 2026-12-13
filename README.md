@@ -1120,7 +1120,7 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 - [Figure_9_5A_fragmentation_overview.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5A_fragmentation_overview.pdf)
 
-- [Figure_9_5B_representative_alignment.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf
+- [Figure_9_5B_representative_alignment.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
 
 [**Representative example (contig_573|provirus_127276_158434)**](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
 
