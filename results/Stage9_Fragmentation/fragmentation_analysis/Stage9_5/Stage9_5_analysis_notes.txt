@@ -1,0 +1,72 @@
+STAGE 9.5: PROPHAGE FRAGMENTATION ANALYSIS
+==========================================================
+
+Project directory: /mnt/d/Metagenomics/D02_T2_pilot
+Prophage regions analysed: 140
+BLAST records analysed: 31002
+
+BLAST VALIDATION
+------------------------------
+Minimum identity: 99.0%
+Minimum query coverage: 90.0%
+The existing BLAST file was validated against these thresholds.
+No additional BLAST filtering was performed.
+
+COVERAGE DEFINITIONS
+------------------------------
+Best single-contig coverage:
+Proportion of the complete prophage region covered by the
+best individual short-read assembly contig.
+
+Combined coverage:
+Union of the alignments from all matching distinct short-read contigs.
+
+Distinct-contig depth:
+Number of distinct short-read contigs covering each prophage base.
+This is assembly-contig coverage, NOT raw sequencing read depth.
+
+CLASSIFICATION RULES
+------------------------------
+Single-contig covered: best single contig >= 95.0%.
+Potential multi-contig fragmentation: best single contig < 95.0%, at least two contigs, and combined coverage >= 95.0%.
+Partial combined coverage: matching contigs exist but the above
+criteria are not met.
+No matching short-read contigs: no BLAST alignment overlaps region.
+
+RESULTS
+------------------------------
+Single-contig covered: 18 (12.9%)
+Potential multi-contig fragmentation: 20 (14.3%)
+Partial combined coverage: 76
+No matching short-read contigs: 26
+
+REPRESENTATIVE EXAMPLE
+------------------------------
+Selected prophage: contig_573|provirus_127276_158434
+Long-read contig: contig_573
+Prophage length: 31,159 bp
+Matching short-read contigs: 20
+Best single-contig coverage: 34.21%
+Combined coverage: 100.00%
+Classification: Potential multi-contig fragmentation
+Selection reason: Best potential multi-contig fragmentation example.
+
+INTERPRETATION AND LIMITATIONS
+------------------------------
+The 95% single-contig criterion evaluates whether one individual
+short-read contig covers at least 95% of the complete prophage.
+Combined coverage is an additional fragmentation metric and
+must not be confused with the single-contig criterion.
+
+BLAST-matching contigs are described as short-read assembly
+contigs matching the prophage region. They are not automatically
+phage-predicted contigs; that requires separate viral annotation.
+
+This analysis measures assembly-contig coverage, not raw-read
+sequencing depth. Raw-read depth requires mapping the original
+short reads and calculating per-base coverage separately.
+
+The 99% identity and 90% query-coverage thresholds are BLAST
+validation thresholds, separate from the 95% prophage coverage rule.
+
+Stage 9.4 outputs are not modified by this script.
