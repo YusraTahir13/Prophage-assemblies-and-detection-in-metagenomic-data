@@ -1118,6 +1118,10 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 **Output files:** Stage9_5/tables/fragmentation_summary_all_140.csv, all_alignment_details.csv, two figures (9.5A and 9.5B), and Stage9_5_analysis_notes.txt.
 
+- [Figure_9_5A_fragmentation_overview.pdf](
+
+- [Figure_9_5A_fragmentation_overview.pdf](
+
 **Representative example:**
 
 contig_573|provirus_127276_158434
