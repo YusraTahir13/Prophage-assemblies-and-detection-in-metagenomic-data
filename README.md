@@ -860,7 +860,7 @@ In this stage, geNomad was used to identify and classify viral sequences, includ
 
 **Output directories:**
 
-- results/geNomad_tool/Short_reads_geNomad
+- [results/geNomad_tool/Short_reads_geNomad](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/geNomad_tool/Short_reads_geNomad)
 - results/geNomad_tool/long_reads_geNomad
 
 **Results**
