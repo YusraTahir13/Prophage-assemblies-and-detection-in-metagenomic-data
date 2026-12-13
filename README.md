@@ -1033,7 +1033,7 @@ The comparison of geNomad predictions revealed substantial differences between S
 
 - **Median phage length:** Long-read showed longer phage regions (19,690.5 bp) than Short-read (2,251.5 bp).
 
-- **Mean phage length:** Long-read showed a higher mean length (30,894.83 bp) compared to Short-read (5,722.10 bp).[illustrative Figure](
+- **Mean phage length:** Long-read showed a higher mean length (30,894.83 bp) compared to Short-read (5,722.10 bp).[illustrative Figure](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Step8_Comparison/figures/Fig1c_phage_length.pdf)
 
 - **CheckV assessment:** Viral genome quality categories were compared between both sequencing approaches.[[illustrative Figure](
 
