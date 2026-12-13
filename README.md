@@ -1083,7 +1083,7 @@ Provirus regions were extracted from the geNomad virus summary using the Proviru
 - Median length: 26,399.5 bp
 
 **Output files:**
-- [provirus_regions/long_read_provirus_coordinates.csv](
+- [provirus_regions/long_read_provirus_coordinates.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/provirus_regions/long_read_provirus_coordinates.csv)
 - [provirus_regions/long_read_provirus_summary.csv](
 
 **iv. Provirus Fragmentation Assessment**
