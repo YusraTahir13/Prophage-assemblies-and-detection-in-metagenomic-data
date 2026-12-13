@@ -1035,7 +1035,7 @@ The comparison of geNomad predictions revealed substantial differences between S
 
 - **Mean phage length:** Long-read showed a higher mean length (30,894.83 bp) compared to Short-read (5,722.10 bp).[illustrative Figure](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Step8_Comparison/figures/Fig1c_phage_length.pdf)
 
-- **CheckV assessment:** Viral genome quality categories were compared between both sequencing approaches.[[illustrative Figure](
+- **CheckV assessment:** Viral genome quality categories were compared between both sequencing approaches.[[illustrative Figure](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Step8_Comparison/figures/Fig1e_checkv_quality.pdf)
 
 - These findings suggest that Long-read assembly detected fewer total phage predictions but showed a higher proportion of integrated prophages and considerably longer phage regions compared to Short-read assembly.
 
