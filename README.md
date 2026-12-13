@@ -1010,8 +1010,8 @@ The primary objective was to evaluate differences in phage detection, integrated
 
 **Output Files**
 
-- [Tables (results/Step8_Comparison/tables/)]
-- [Figures (results/Step8_Comparison/figures/)]
+- [Tables (results/Step8_Comparison/tables/)](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/Step8_Comparison/tables)
+- [Figures (results/Step8_Comparison/figures/)](
 
 **Results**
 
@@ -1129,9 +1129,9 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 **Overall Summary**
 
-- This stage successfully analysed 140 long-read-derived prophage regions using short-read assembly alignments. The analysis identified 18 regions with at least 95% single-contig coverage and 20 additional regions with potential multi-contig fragmentation, where combined coverage reached at least 95%.
+- This stage successfully analysed 140 long-read-derived prophage regions using short-read assembly alignments. The analysis identified **18** regions with at least 95% single-contig coverage and **20** additional regions with potential multi-contig fragmentation, where combined coverage reached at least 95%.
 
-- Most regions (76/140) showed partial combined coverage, while 26 regions had no overlapping BLAST alignments.
+- Most regions **(76/140)** showed partial combined coverage, while **26** regions had no overlapping BLAST alignments.
 
 - These results describe assembly-contig alignment and coverage patterns. They do not independently establish biological fragmentation or represent raw sequencing read depth.
 
