@@ -1056,7 +1056,7 @@ A nucleotide BLAST database was created using the long-read MetaFlye assembly (a
 - Total database length: 160,654,155 bp
 - BLAST+ version: 2.2.31+
 
-**Output file:** [BLAST_database/long_read_assembly_db](
+**Output file:** [BLAST_database/long_read_assembly_db](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/Stage9_Fragmentation/BLAST_database)
 
 **ii. Short-Read to Long-Read Alignment**
 
