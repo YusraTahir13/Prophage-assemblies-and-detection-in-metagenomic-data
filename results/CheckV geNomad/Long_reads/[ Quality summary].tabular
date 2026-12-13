@@ -1,0 +1,239 @@
+contig_id	contig_length	provirus	proviral_length	gene_count	viral_genes	host_genes	checkv_quality	miuvig_quality	completeness	completeness_method	contamination	kmer_freq	warnings
+contig_1075	29548	No	NA	43	14	0	Medium-quality	Genome-fragment	76.41	AAI-based (high-confidence)	0.0	1.0	
+contig_1118	116211	No	NA	136	32	7	High-quality	High-quality	98.44	AAI-based (high-confidence)	0.0	1.0	
+contig_1204	11069	No	NA	18	0	5	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected
+contig_1228	16008	No	NA	19	1	6	Low-quality	Genome-fragment	11.53	HMM-based (lower-bound)	0.0	1.05	
+contig_1246	46850	No	NA	66	26	1	Medium-quality	Genome-fragment	79.83	AAI-based (high-confidence)	0.0	1.0	
+contig_1303	48307	No	NA	65	24	2	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_1342	25384	No	NA	46	1	7	Low-quality	Genome-fragment	18.17	HMM-based (lower-bound)	0.0	1.01	
+contig_1420	7565	No	NA	11	1	1	Low-quality	Genome-fragment	13.68	AAI-based (high-confidence)	0.0	1.0	
+contig_1423	44761	No	NA	100	4	0	Low-quality	Genome-fragment	42.85	AAI-based (high-confidence)	0.0	1.0	
+contig_1502	20517	No	NA	31	2	2	Low-quality	Genome-fragment	21.28	AAI-based (high-confidence)	0.0	1.0	
+contig_1523	19670	No	NA	31	7	0	Low-quality	Genome-fragment	43.89	AAI-based (medium-confidence)	0.0	1.0	
+contig_1567	24657	No	NA	24	0	10	Not-determined	Genome-fragment	NA	NA	0.0	1.02	no viral genes detected
+contig_1644	5084	No	NA	9	0	0	Low-quality	Genome-fragment	7.24	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_1656	8828	No	NA	14	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_1659	3603	No	NA	8	1	0	Low-quality	Genome-fragment	2.42	HMM-based (lower-bound)	0.0	1.0	
+contig_1664	72768	No	NA	101	31	8	High-quality	High-quality	97.57	HMM-based (lower-bound)	0.0	1.02	
+contig_1725	42059	No	NA	63	26	0	Medium-quality	Genome-fragment	88.98	AAI-based (high-confidence)	0.0	1.05	
+contig_1757	22739	No	NA	45	18	1	Medium-quality	Genome-fragment	64.99	AAI-based (medium-confidence)	0.0	1.0	
+contig_1815	10080	No	NA	16	0	8	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_1828	306896	No	NA	372	19	33	High-quality	High-quality	97.45	HMM-based (lower-bound)	0.0	1.0	
+contig_1872	18565	No	NA	25	0	11	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_1898	3290	No	NA	8	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_1994	14697	No	NA	17	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_2082	3933	No	NA	6	4	0	Low-quality	Genome-fragment	10.19	AAI-based (high-confidence)	0.0	1.0	
+contig_2084	8513	No	NA	19	3	1	Low-quality	Genome-fragment	22.02	AAI-based (high-confidence)	0.0	1.0	
+contig_2117	58768	No	NA	101	37	0	High-quality	High-quality	96.75	AAI-based (high-confidence)	0.0	1.0	
+contig_2189	14304	No	NA	25	12	2	Low-quality	Genome-fragment	29.07	AAI-based (high-confidence)	0.0	1.0	
+contig_2248	18985	No	NA	34	11	0	Low-quality	Genome-fragment	38.7	AAI-based (medium-confidence)	0.0	1.0	
+contig_227	12942	No	NA	16	1	2	Low-quality	Genome-fragment	8.38	HMM-based (lower-bound)	0.0	1.0	
+contig_2279	14233	No	NA	29	0	0	Low-quality	Genome-fragment	24.73	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_2319	18111	Yes	9468	31	3	9	Low-quality	Genome-fragment	23.31	AAI-based (medium-confidence)	47.72	1.0	
+contig_2341	11897	No	NA	18	14	0	Low-quality	Genome-fragment	25.28	AAI-based (high-confidence)	0.0	1.0	
+contig_2389	11278	No	NA	16	4	0	Low-quality	Genome-fragment	14.03	AAI-based (high-confidence)	0.0	1.0	
+contig_2427	8339	Yes	5407	8	1	1	Low-quality	Genome-fragment	5.96	AAI-based (high-confidence)	35.16	1.0	
+contig_2470	55962	No	NA	90	22	0	High-quality	High-quality	99.78	AAI-based (high-confidence)	0.0	1.0	
+contig_2485	39564	Yes	30619	48	10	7	Low-quality	Genome-fragment	45.37	HMM-based (lower-bound)	22.61	1.02	
+contig_2575	5552	No	NA	6	2	0	Low-quality	Genome-fragment	10.2	AAI-based (high-confidence)	0.0	1.0	
+contig_2622	21916	No	NA	30	25	0	Medium-quality	Genome-fragment	58.33	AAI-based (high-confidence)	0.0	1.0	
+contig_2732	11574	No	NA	23	1	0	Low-quality	Genome-fragment	25.79	AAI-based (high-confidence)	0.0	1.0	
+contig_2733	3750	No	NA	6	3	0	Low-quality	Genome-fragment	7.37	AAI-based (high-confidence)	0.0	1.0	
+contig_2741	8548	No	NA	11	1	0	Low-quality	Genome-fragment	7.74	AAI-based (high-confidence)	0.0	1.0	
+contig_2765	13329	No	NA	23	0	1	Low-quality	Genome-fragment	37.24	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_2777	31936	No	NA	53	8	1	Medium-quality	Genome-fragment	60.55	AAI-based (high-confidence)	0.0	1.0	
+contig_2807	22487	No	NA	37	9	0	Low-quality	Genome-fragment	42.13	AAI-based (high-confidence)	0.0	1.0	
+contig_2814	6051	No	NA	8	2	0	Low-quality	Genome-fragment	3.99	AAI-based (high-confidence)	0.0	1.0	
+contig_2916	23171	No	NA	48	4	0	Low-quality	Genome-fragment	41.33	AAI-based (high-confidence)	0.0	1.0	
+contig_2922	5211	No	NA	6	1	0	Low-quality	Genome-fragment	7.83	HMM-based (lower-bound)	0.0	1.0	
+contig_2924	17337	No	NA	38	3	0	Low-quality	Genome-fragment	11.41	AAI-based (high-confidence)	0.0	1.01	
+contig_3003	18970	No	NA	30	12	0	Low-quality	Genome-fragment	30.49	AAI-based (high-confidence)	0.0	1.0	
+contig_3011	60810	Yes	33792	81	11	7	Medium-quality	Genome-fragment	56.88	AAI-based (high-confidence)	44.43	1.01	
+contig_3072	14713	Yes	12267	25	7	2	Low-quality	Genome-fragment	26.81	AAI-based (medium-confidence)	16.62	1.0	
+contig_3078	8386	No	NA	11	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_3096	7512	No	NA	9	0	0	Low-quality	Genome-fragment	19.92	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_3108	7978	No	NA	13	4	0	Low-quality	Genome-fragment	27.66	AAI-based (high-confidence)	0.0	1.0	
+contig_3114	9576	No	NA	16	1	4	Low-quality	Genome-fragment	14.95	HMM-based (lower-bound)	0.0	1.0	
+contig_3115	22835	No	NA	27	20	0	Low-quality	Genome-fragment	37.89	AAI-based (high-confidence)	0.0	1.0	
+contig_3121	10904	No	NA	19	0	0	Low-quality	Genome-fragment	7.22	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_3131	6825	No	NA	13	0	0	Low-quality	Genome-fragment	13.19	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_316	17198	No	NA	29	4	1	Low-quality	Genome-fragment	11.8	AAI-based (high-confidence)	0.0	1.0	
+contig_3179	5060	No	NA	10	2	0	Low-quality	Genome-fragment	12.11	AAI-based (high-confidence)	0.0	1.0	
+contig_3255	15829	No	NA	24	1	1	Low-quality	Genome-fragment	32.34	AAI-based (medium-confidence)	0.0	1.0	
+contig_3265	8937	No	NA	10	0	5	Low-quality	Genome-fragment	2.86	AAI-based (medium-confidence)	0.0	1.05	no viral genes detected
+contig_3268	27946	No	NA	54	48	0	High-quality	High-quality	92.1	AAI-based (high-confidence)	0.0	1.0	
+contig_3284	19393	No	NA	32	1	1	Low-quality	Genome-fragment	19.41	AAI-based (high-confidence)	0.0	1.0	
+contig_3327	7494	No	NA	24	0	0	Low-quality	Genome-fragment	9.93	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_3355	11779	No	NA	22	3	0	Low-quality	Genome-fragment	20.23	AAI-based (high-confidence)	0.0	1.0	
+contig_3391	56006	No	NA	58	14	0	Medium-quality	Genome-fragment	55.7	AAI-based (high-confidence)	0.0	1.02	
+contig_3407	15117	No	NA	14	0	4	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_3423	29095	No	NA	37	2	3	Medium-quality	Genome-fragment	50.39	AAI-based (medium-confidence)	0.0	1.0	
+contig_3433	26842	No	NA	36	8	2	Medium-quality	Genome-fragment	55.64	AAI-based (medium-confidence)	0.0	1.0	
+contig_3445	5882	No	NA	9	4	0	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_3468	20193	No	NA	32	6	2	Low-quality	Genome-fragment	47.78	AAI-based (high-confidence)	0.0	1.0	
+contig_3470	184760	No	NA	232	1	12	Medium-quality	Genome-fragment	66.0	HMM-based (lower-bound)	0.0	1.0	
+contig_3478	60667	No	NA	92	19	2	High-quality	High-quality	99.27	AAI-based (high-confidence)	0.0	1.0	
+contig_3487	26085	No	NA	40	6	0	Low-quality	Genome-fragment	47.32	AAI-based (high-confidence)	0.0	1.0	
+contig_3495	69179	No	NA	100	15	3	High-quality	High-quality	97.8	AAI-based (high-confidence)	0.0	1.0	
+contig_3521	54912	No	NA	107	21	0	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_3523	19592	No	NA	12	0	1	Low-quality	Genome-fragment	45.74	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_3577	12582	No	NA	6	0	4	Low-quality	Genome-fragment	4.13	AAI-based (medium-confidence)	0.0	1.17	no viral genes detected
+contig_3599	99546	No	NA	104	16	1	High-quality	High-quality	99.99	AAI-based (high-confidence)	0.0	1.0	
+contig_3602	7485	No	NA	7	3	0	Low-quality	Genome-fragment	16.62	AAI-based (medium-confidence)	0.0	1.0	
+contig_3650	15677	No	NA	19	0	2	Low-quality	Genome-fragment	23.72	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_3673	13215	No	NA	18	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_372	37198	No	NA	51	10	2	Low-quality	Genome-fragment	46.24	AAI-based (high-confidence)	0.0	1.0	
+contig_515	49817	Yes	45307	83	30	3	High-quality	High-quality	98.43	AAI-based (medium-confidence)	9.05	1.0	
+contig_535	7421	No	NA	8	0	1	Low-quality	Genome-fragment	11.01	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_584	6793	No	NA	12	2	2	Low-quality	Genome-fragment	6.11	AAI-based (medium-confidence)	0.0	1.0	
+contig_697	26672	No	NA	50	7	2	Medium-quality	Genome-fragment	54.68	AAI-based (high-confidence)	0.0	1.0	
+contig_717	9753	No	NA	14	4	0	Low-quality	Genome-fragment	26.62	AAI-based (high-confidence)	0.0	1.0	
+contig_774	101632	No	NA	147	31	13	High-quality	High-quality	96.92	HMM-based (lower-bound)	0.0	1.03	
+contig_786	4226	No	NA	8	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_792	6951	No	NA	9	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_842	11880	No	NA	13	2	1	Low-quality	Genome-fragment	24.36	AAI-based (high-confidence)	0.0	1.0	
+contig_887	61764	No	NA	88	24	2	High-quality	High-quality	99.36	AAI-based (high-confidence)	0.0	1.0	
+contig_889	23639	No	NA	37	8	0	Medium-quality	Genome-fragment	66.05	AAI-based (medium-confidence)	0.0	1.01	
+contig_977	5423	No	NA	5	0	1	Low-quality	Genome-fragment	5.14	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_994	40642	No	NA	56	8	0	Medium-quality	Genome-fragment	57.58	AAI-based (high-confidence)	0.0	1.0	
+contig_995	40241	No	NA	57	8	1	Medium-quality	Genome-fragment	57.03	AAI-based (high-confidence)	0.0	1.0	
+contig_1033|provirus_141_9681	9541	No	NA	17	2	1	Low-quality	Genome-fragment	8.08	AAI-based (high-confidence)	0.0	1.0	
+contig_1051|provirus_15112_51354	36243	No	NA	59	17	2	High-quality	High-quality	96.9	AAI-based (high-confidence)	0.0	1.0	
+contig_1059|provirus_74710_83040	8331	No	NA	13	6	0	Low-quality	Genome-fragment	26.57	AAI-based (high-confidence)	0.0	1.01	
+contig_1069|provirus_163889_173054	9166	Yes	1444	13	2	3	Low-quality	Genome-fragment	1.6	HMM-based (lower-bound)	84.25	1.0	
+contig_1072|provirus_454817_466848	12032	No	NA	21	2	0	Low-quality	Genome-fragment	31.11	AAI-based (high-confidence)	0.0	1.0	
+contig_1073|provirus_1_10375	10375	No	NA	20	3	1	Low-quality	Genome-fragment	26.86	AAI-based (high-confidence)	0.0	1.0	
+contig_1100|provirus_80974_102463	21490	Yes	16354	24	2	4	Low-quality	Genome-fragment	11.38	AAI-based (medium-confidence)	23.9	1.0	
+contig_1121|provirus_66624_133914	67291	Yes	63006	103	34	4	High-quality	High-quality	100.0	AAI-based (high-confidence)	6.37	1.0	
+contig_1187|provirus_449804_463032	13229	No	NA	7	0	1	Low-quality	Genome-fragment	25.32	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_1189|provirus_133088_149660	16573	No	NA	15	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_1189|provirus_912554_977528	64975	Yes	57261	86	13	8	High-quality	High-quality	99.74	AAI-based (high-confidence)	11.87	1.0	
+contig_1199|provirus_3_12881	12879	No	NA	25	0	3	Low-quality	Genome-fragment	27.56	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_12|provirus_2_54419	54418	Yes	45589	72	18	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	16.22	1.0	contig >1.5x longer than expected genome length
+contig_1208|provirus_56640_67427	10788	No	NA	15	0	2	Low-quality	Genome-fragment	1.83	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_1208|provirus_232145_247660	15516	No	NA	13	0	0	Low-quality	Genome-fragment	31.81	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_1209|provirus_596_33354	32759	No	NA	42	8	1	Medium-quality	Genome-fragment	76.48	AAI-based (medium-confidence)	0.0	1.0	
+contig_1209|provirus_162654_221460	58807	Yes	53146	72	13	4	High-quality	High-quality	91.04	AAI-based (high-confidence)	9.63	1.01	
+contig_1217|provirus_29_15696	15668	No	NA	20	1	0	Low-quality	Genome-fragment	9.6	AAI-based (medium-confidence)	0.0	1.0	
+contig_1268|provirus_119223_138832	19610	No	NA	23	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_1315|provirus_9298_23005	13708	No	NA	18	6	1	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_1345|provirus_340_14480	14141	No	NA	20	3	1	Low-quality	Genome-fragment	30.97	HMM-based (lower-bound)	0.0	1.0	
+contig_1388|provirus_3_8997	8995	No	NA	12	3	0	Low-quality	Genome-fragment	15.14	AAI-based (medium-confidence)	0.0	1.0	
+contig_1391|provirus_37266_73983	36718	No	NA	65	11	1	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.01	
+contig_1416|provirus_1_6127	6127	Yes	4449	12	5	3	Low-quality	Genome-fragment	14.68	AAI-based (high-confidence)	27.39	1.0	
+contig_1451|provirus_405834_500881	95048	No	NA	149	7	9	Medium-quality	Genome-fragment	72.75	HMM-based (lower-bound)	0.0	1.02	
+contig_1451|provirus_507031_620654	113624	Yes	109994	170	30	16	High-quality	High-quality	97.84	HMM-based (lower-bound)	3.19	1.0	
+contig_1451|provirus_725768_747359	21592	No	NA	25	16	1	Medium-quality	Genome-fragment	53.55	AAI-based (high-confidence)	0.0	1.0	
+contig_1481|provirus_20692_63381	42690	No	NA	65	12	3	Medium-quality	Genome-fragment	84.38	AAI-based (high-confidence)	0.0	1.0	
+contig_15|provirus_277987_285588	7602	No	NA	14	1	0	Low-quality	Genome-fragment	16.25	AAI-based (medium-confidence)	0.0	1.0	
+contig_1503|provirus_3_16051	16049	No	NA	23	2	4	Low-quality	Genome-fragment	11.37	HMM-based (lower-bound)	0.0	1.0	
+contig_1554|provirus_88951_135925	46975	No	NA	58	6	2	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_158|provirus_297760_352958	55199	No	NA	89	16	3	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_1582|provirus_67339_80697	13359	No	NA	17	2	2	Low-quality	Genome-fragment	8.03	HMM-based (lower-bound)	0.0	1.0	
+contig_16|provirus_455099_533320	78222	No	NA	105	19	6	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_1609|provirus_427059_446769	19711	No	NA	22	6	2	Low-quality	Genome-fragment	44.12	AAI-based (medium-confidence)	0.0	1.01	
+contig_1638|provirus_317_17283	16967	No	NA	24	0	1	Low-quality	Genome-fragment	25.16	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_166|provirus_789911_822652	32742	No	NA	49	14	2	High-quality	High-quality	93.98	AAI-based (high-confidence)	0.0	1.01	
+contig_1694|provirus_334_50199	49866	No	NA	55	8	2	High-quality	High-quality	100.0	AAI-based (medium-confidence)	0.0	1.0	
+contig_170|provirus_132062_285124	153063	No	NA	241	41	3	High-quality	High-quality	94.55	AAI-based (high-confidence)	0.0	1.0	
+contig_179|provirus_53988_105031	51044	No	NA	82	16	2	High-quality	High-quality	100.0	AAI-based (medium-confidence)	0.0	1.0	
+contig_1810|provirus_156912_166085	9174	No	NA	17	3	0	Low-quality	Genome-fragment	8.93	HMM-based (lower-bound)	0.0	1.0	
+contig_19|provirus_454550_493445	38896	No	NA	38	3	0	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_1906|provirus_15502_22856	7355	No	NA	12	3	0	Low-quality	Genome-fragment	10.92	HMM-based (lower-bound)	0.0	1.0	
+contig_197|provirus_1516623_1551787	35165	Yes	5505	29	2	8	Low-quality	Genome-fragment	8.61	HMM-based (lower-bound)	84.35	1.02	
+contig_197|provirus_1942944_2011882	68939	No	NA	71	0	7	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected
+contig_197|provirus_2707716_2737713	29998	No	NA	45	14	1	Medium-quality	Genome-fragment	79.79	AAI-based (high-confidence)	0.0	1.0	
+contig_198|provirus_230541_288388	57848	Yes	36882	68	21	10	High-quality	High-quality	96.22	AAI-based (high-confidence)	36.24	1.0	contig >1.5x longer than expected genome length
+contig_201|provirus_2497912_2547875	49964	Yes	40375	60	27	2	Medium-quality	Genome-fragment	84.93	AAI-based (high-confidence)	19.19	1.02	
+contig_2019|provirus_25101_58813	33713	No	NA	55	13	0	High-quality	High-quality	97.31	AAI-based (high-confidence)	0.0	1.0	
+contig_2024|provirus_16647_42109	25463	No	NA	32	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_205|provirus_229770_262720	32951	No	NA	49	14	0	High-quality	High-quality	96.34	AAI-based (high-confidence)	0.0	1.0	
+contig_2072|provirus_3_16664	16662	No	NA	29	12	0	Medium-quality	Genome-fragment	53.08	AAI-based (high-confidence)	0.0	1.0	
+contig_2091|provirus_2_35679	35678	No	NA	56	13	0	High-quality	High-quality	95.25	AAI-based (high-confidence)	0.0	1.0	
+contig_2200|provirus_70062_81402	11341	No	NA	20	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_2237|provirus_12793_36153	23361	Yes	9854	30	2	6	Low-quality	Genome-fragment	10.96	HMM-based (lower-bound)	57.82	1.0	
+contig_2245|provirus_1_105213	105213	No	NA	145	23	3	Medium-quality	Genome-fragment	74.24	AAI-based (high-confidence)	0.0	1.0	
+contig_2245|provirus_447581_484260	36680	Yes	34069	53	21	3	High-quality	High-quality	97.39	AAI-based (high-confidence)	7.12	1.0	
+contig_2282|provirus_1_18906	18906	No	NA	26	0	7	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_2290|provirus_27019_65154	38136	No	NA	59	25	0	High-quality	High-quality	90.16	AAI-based (high-confidence)	0.0	1.0	
+contig_230|provirus_17939_59261	41323	No	NA	56	1	12	Low-quality	Genome-fragment	26.74	HMM-based (lower-bound)	0.0	1.0	
+contig_2380|provirus_3255_19036	15782	No	NA	30	16	1	Low-quality	Genome-fragment	36.94	AAI-based (high-confidence)	0.0	1.0	
+contig_2428|provirus_382_31579	31198	No	NA	69	59	0	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_2480|provirus_10312_34696	24385	No	NA	34	0	7	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_2494|provirus_35183_51584	16402	No	NA	28	18	1	Low-quality	Genome-fragment	36.12	AAI-based (high-confidence)	0.0	1.0	
+contig_2510|provirus_2_13542	13541	Yes	8678	26	7	7	Low-quality	Genome-fragment	14.59	AAI-based (high-confidence)	35.91	1.0	
+contig_2647|provirus_4345_22272	17928	No	NA	44	2	0	Low-quality	Genome-fragment	21.77	AAI-based (medium-confidence)	0.0	1.0	
+contig_2648|provirus_2_14423	14422	No	NA	22	2	0	Low-quality	Genome-fragment	30.42	AAI-based (high-confidence)	0.0	1.0	
+contig_269|provirus_115068_185946	70879	Yes	56514	91	32	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	20.27	1.0	
+contig_269|provirus_280859_335644	54786	Yes	50589	90	27	3	High-quality	High-quality	100.0	AAI-based (high-confidence)	7.66	1.0	
+contig_2748|provirus_2_14292	14291	No	NA	33	5	0	Low-quality	Genome-fragment	28.49	AAI-based (high-confidence)	0.0	1.0	
+contig_2775|provirus_22_12450	12429	No	NA	19	4	0	Low-quality	Genome-fragment	11.67	HMM-based (lower-bound)	0.0	1.0	
+contig_2876|provirus_506_58131	57626	No	NA	71	28	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_2908|provirus_12663_40696	28034	No	NA	30	1	7	Low-quality	Genome-fragment	39.44	HMM-based (lower-bound)	0.0	1.01	
+contig_2913|provirus_26353_69056	42704	Yes	37554	71	16	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	12.06	1.0	
+contig_3|provirus_74335_122654	48320	Yes	43464	53	4	3	High-quality	High-quality	94.61	AAI-based (high-confidence)	10.05	1.0	
+contig_3198|provirus_3_28101	28099	No	NA	45	2	3	Medium-quality	Genome-fragment	65.6	AAI-based (high-confidence)	0.0	1.0	
+contig_3375|provirus_138_53750	53613	Yes	50212	74	21	2	High-quality	High-quality	100.0	AAI-based (high-confidence)	6.34	1.0	
+contig_3392|provirus_11052_55618	44567	No	NA	75	34	0	High-quality	High-quality	97.29	AAI-based (high-confidence)	0.0	1.0	
+contig_3412|provirus_60786_113414	52629	No	NA	80	27	0	High-quality	High-quality	98.66	AAI-based (high-confidence)	0.0	1.0	
+contig_3413|provirus_132482_180356	47875	No	NA	73	22	3	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_3425|provirus_111707_115650	3944	No	NA	8	1	0	Low-quality	Genome-fragment	10.15	AAI-based (high-confidence)	0.0	1.0	
+contig_3428|provirus_1_25695	25695	No	NA	35	7	2	Medium-quality	Genome-fragment	55.97	AAI-based (high-confidence)	0.0	1.0	
+contig_3467|provirus_108_8025	7918	No	NA	15	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_347|provirus_49130_58759	9630	No	NA	21	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_3480|provirus_11637_29656	18020	Yes	10219	14	2	4	Low-quality	Genome-fragment	6.04	AAI-based (medium-confidence)	43.29	1.0	
+contig_3485|provirus_53321_80424	27104	No	NA	40	14	1	Medium-quality	Genome-fragment	72.43	AAI-based (high-confidence)	0.0	1.0	
+contig_3505|provirus_1_10099	10099	No	NA	19	3	0	Low-quality	Genome-fragment	25.92	AAI-based (high-confidence)	0.0	1.01	
+contig_3588|provirus_40402_72832	32431	No	NA	34	3	1	Low-quality	Genome-fragment	29.2	AAI-based (medium-confidence)	0.0	1.0	
+contig_3588|provirus_84540_156240	71701	No	NA	97	8	4	Medium-quality	Genome-fragment	64.62	AAI-based (medium-confidence)	0.0	1.0	
+contig_3606|provirus_1_44694	44694	Yes	35281	64	14	5	Medium-quality	Genome-fragment	65.87	AAI-based (high-confidence)	21.06	1.01	
+contig_361|provirus_121483_148845	27363	Yes	22497	51	19	3	Medium-quality	Genome-fragment	59.71	AAI-based (high-confidence)	17.78	1.0	
+contig_3627|provirus_66_14565	14500	No	NA	26	7	0	Low-quality	Genome-fragment	29.45	AAI-based (medium-confidence)	0.0	1.0	
+contig_363|provirus_150264_219030	68767	No	NA	99	3	10	Low-quality	Genome-fragment	44.83	HMM-based (lower-bound)	0.0	1.0	
+contig_3630|provirus_10042_22448	12407	No	NA	18	5	0	Low-quality	Genome-fragment	30.48	AAI-based (medium-confidence)	0.0	1.0	
+contig_3674|provirus_17145_24369	7225	No	NA	10	2	0	Low-quality	Genome-fragment	17.45	AAI-based (medium-confidence)	0.0	1.0	
+contig_3694|provirus_3304_42808	39505	No	NA	69	20	2	Medium-quality	Genome-fragment	83.19	AAI-based (high-confidence)	0.0	1.0	
+contig_385|provirus_40298_91727	51430	Yes	30826	72	17	8	Medium-quality	Genome-fragment	81.17	AAI-based (high-confidence)	40.06	1.0	
+contig_438|provirus_295021_370532	75512	Yes	59509	105	29	5	High-quality	High-quality	98.61	AAI-based (high-confidence)	21.19	1.0	
+contig_454|provirus_17650_55387	37738	No	NA	41	4	9	Low-quality	Genome-fragment	45.11	HMM-based (lower-bound)	0.0	1.0	
+contig_454|provirus_122822_136844	14023	Yes	11273	13	3	2	Low-quality	Genome-fragment	27.43	AAI-based (high-confidence)	19.61	1.0	
+contig_466|provirus_23022_75407	52386	No	NA	89	19	4	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_470|provirus_15079_29772	14694	No	NA	29	6	0	Low-quality	Genome-fragment	41.05	AAI-based (high-confidence)	0.0	1.0	
+contig_518|provirus_8222_23705	15484	No	NA	28	5	0	Low-quality	Genome-fragment	25.0	AAI-based (medium-confidence)	0.0	1.0	
+contig_573|provirus_56070_70175	14106	No	NA	20	2	2	Low-quality	Genome-fragment	8.97	HMM-based (lower-bound)	0.0	1.0	
+contig_573|provirus_127276_158434	31159	No	NA	28	2	12	Low-quality	Genome-fragment	22.88	HMM-based (lower-bound)	0.0	1.01	
+contig_577|provirus_196155_228446	32292	No	NA	46	9	2	Medium-quality	Genome-fragment	54.54	HMM-based (lower-bound)	0.0	1.0	
+contig_632|provirus_58031_87071	29041	No	NA	52	19	4	Medium-quality	Genome-fragment	80.51	AAI-based (high-confidence)	0.0	1.0	
+contig_643|provirus_57392_110685	53294	No	NA	68	13	4	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_643|provirus_136500_186947	50448	No	NA	65	4	7	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+contig_643|provirus_287998_331105	43108	Yes	37704	48	4	5	Medium-quality	Genome-fragment	74.74	AAI-based (high-confidence)	12.54	1.03	
+contig_644|provirus_257494_294587	37094	No	NA	41	4	5	Medium-quality	Genome-fragment	62.5	AAI-based (high-confidence)	0.0	1.0	
+contig_644|provirus_315591_324839	9249	No	NA	11	0	2	Low-quality	Genome-fragment	14.53	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_645|provirus_3_13756	13754	No	NA	9	0	0	Low-quality	Genome-fragment	26.25	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+contig_651|provirus_529691_545460	15770	No	NA	22	1	1	Low-quality	Genome-fragment	8.55	HMM-based (lower-bound)	0.0	1.0	
+contig_668|provirus_45861_59125	13265	Yes	9319	20	2	3	Medium-quality	Genome-fragment	72.77	AAI-based (medium-confidence)	29.75	1.0	
+contig_676|provirus_57107_89676	32570	No	NA	41	14	2	Medium-quality	Genome-fragment	72.53	AAI-based (high-confidence)	0.0	1.0	
+contig_677|provirus_1_40695	40695	No	NA	80	11	0	High-quality	High-quality	92.32	AAI-based (high-confidence)	0.0	1.0	
+contig_7|provirus_108220_117966	9747	No	NA	10	3	0	Low-quality	Genome-fragment	23.91	AAI-based (high-confidence)	0.0	1.0	
+contig_7|provirus_315186_347109	31924	No	NA	38	3	4	Medium-quality	Genome-fragment	78.12	AAI-based (high-confidence)	0.0	1.0	
+contig_715|provirus_29224_128787	99564	No	NA	139	30	8	High-quality	High-quality	100.0	AAI-based (medium-confidence)	0.0	1.02	contig >1.5x longer than expected genome length
+contig_741|provirus_3_13209	13207	No	NA	23	3	2	Low-quality	Genome-fragment	30.84	AAI-based (medium-confidence)	0.0	1.0	
+contig_742|provirus_546_13936	13391	No	NA	24	1	2	Low-quality	Genome-fragment	11.99	HMM-based (lower-bound)	0.0	1.0	
+contig_742|provirus_340426_380560	40135	No	NA	60	9	3	Medium-quality	Genome-fragment	73.5	HMM-based (lower-bound)	0.0	1.0	
+contig_742|provirus_603555_617074	13520	No	NA	23	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+contig_748|provirus_57956_128500	70545	Yes	23949	51	4	16	Low-quality	Genome-fragment	37.76	AAI-based (high-confidence)	66.05	1.0	
+contig_787|provirus_36036_72562	36527	Yes	34566	58	15	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	5.37	1.01	
+contig_788|provirus_1_16496	16496	No	NA	25	5	1	Low-quality	Genome-fragment	42.74	AAI-based (high-confidence)	0.0	1.0	
+contig_794|provirus_2304_14201	11898	No	NA	22	4	1	Low-quality	Genome-fragment	19.08	HMM-based (lower-bound)	0.0	1.0	
+contig_849|provirus_818110_832175	14066	Yes	13341	21	10	2	Low-quality	Genome-fragment	33.06	AAI-based (high-confidence)	5.15	1.0	
+contig_849|provirus_996231_1062380	66150	No	NA	82	23	4	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.01	contig >1.5x longer than expected genome length
+contig_900|provirus_661_12985	12325	No	NA	21	4	2	Low-quality	Genome-fragment	32.94	AAI-based (high-confidence)	0.0	1.0	
+contig_914|provirus_56224_77941	21718	Yes	11882	31	5	6	Low-quality	Genome-fragment	19.25	AAI-based (medium-confidence)	45.29	1.01	
+contig_935|provirus_1_27337	27337	No	NA	54	13	1	Medium-quality	Genome-fragment	81.17	AAI-based (high-confidence)	0.0	1.0	
+contig_938|provirus_170757_183947	13191	No	NA	22	3	1	Low-quality	Genome-fragment	27.1	AAI-based (medium-confidence)	0.0	1.0	
+contig_940|provirus_13018_35178	22161	No	NA	36	10	0	Medium-quality	Genome-fragment	55.25	AAI-based (high-confidence)	0.0	1.0	
+contig_954|provirus_89376_105131	15756	No	NA	24	0	1	Low-quality	Genome-fragment	25.04	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_989|provirus_131852_146999	15148	No	NA	27	2	0	Low-quality	Genome-fragment	23.7	AAI-based (high-confidence)	0.0	1.21	
+contig_99|provirus_73112_85246	12135	No	NA	23	2	0	Medium-quality	Genome-fragment	63.68	AAI-based (high-confidence)	0.0	1.0	
+contig_99|provirus_293661_304153	10493	No	NA	14	0	2	Low-quality	Genome-fragment	27.04	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+contig_99|provirus_998765_1076896	78132	No	NA	131	33	0	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
