@@ -1,0 +1,2 @@
+total_provirus_records,valid_coordinate_records,missing_or_invalid_coordinates,length_mismatches,total_provirus_bp,mean_provirus_length_bp,median_provirus_length_bp,minimum_provirus_length_bp,maximum_provirus_length_bp
+140,140,0,0,4553090,32522.07,26399.5,3944,153063
