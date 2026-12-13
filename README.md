@@ -1068,7 +1068,7 @@ Short-read MEGAHIT assembly contigs were aligned against the long-read BLAST dat
 - Minimum query coverage: 90%
 - Total BLAST alignment records: 31,002
 
-**Output:** [alignments/short_to_long_blast.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/Stage9_Fragmentation/alignments)
+**Output:** [alignments/short_to_long_blast.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/alignments/short_to_long_blast.tsv)
 
 **iii. Provirus Coordinate Extraction**
 
