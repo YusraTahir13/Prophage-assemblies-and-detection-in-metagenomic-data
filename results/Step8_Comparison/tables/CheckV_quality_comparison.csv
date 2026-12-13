@@ -1,0 +1,11 @@
+assembly,quality,count,percentage
+Short-read,Complete,4,0.2366863905325444
+Short-read,High-quality,31,1.8343195266272188
+Short-read,Medium-quality,57,3.3727810650887577
+Short-read,Low-quality,1287,76.15384615384615
+Short-read,Not-determined,311,18.402366863905325
+Long-read,Complete,0,0.0
+Long-read,High-quality,56,23.52941176470588
+Long-read,Medium-quality,42,17.647058823529413
+Long-read,Low-quality,118,49.57983193277311
+Long-read,Not-determined,22,9.243697478991598

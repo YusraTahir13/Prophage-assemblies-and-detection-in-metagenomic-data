@@ -1,0 +1,7 @@
+assembly,topology,count
+Short-read,No terminal repeats,1608
+Short-read,Provirus,76
+Short-read,DTR,4
+Short-read,ITR,2
+Long-read,Provirus,140
+Long-read,No terminal repeats,98

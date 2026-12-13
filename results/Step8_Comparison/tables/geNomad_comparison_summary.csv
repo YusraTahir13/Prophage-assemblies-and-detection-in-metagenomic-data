@@ -1,0 +1,3 @@
+assembly,total_phage_predictions,provirus_predictions,provirus_percentage,median_length_bp,mean_length_bp
+Short-read,1690,76,4.497041420118343,2251.5,5722.098816568047
+Long-read,238,140,58.82352941176471,19690.5,30894.82773109244
