@@ -945,9 +945,9 @@ CheckV was used to assess the quality, completeness, and potential host contamin
 **Input files**
 
 - [results/geNomad_tool/Short_reads_geNomad/virus.fasta](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/geNomad_tool/Short_reads_geNomad/[%20virus%20fasta].fasta) (for short reads)
-- [results/geNomad_tool/long_reads_geNomad/virus.fasta] (for long reads)
+- [results/geNomad_tool/long_reads_geNomad/virus.fasta](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/geNomad_tool/long_reads_geNomad/virus%20fasta].fasta) (for long reads)
   
-**Output files**
+**Output directories**
 
 - [result/CheckV geNomad/Short_reads/]
 - [result/CheckV geNomad/Long_reads/]
