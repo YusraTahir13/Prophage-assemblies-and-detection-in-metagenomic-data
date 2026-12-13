@@ -1100,10 +1100,10 @@ A 95% coverage threshold was used for classification.
 | No BLAST overlap                  | 26          | 18.57%       |
 | Total                             |  140        | 100%         |
 
-Output files:
+**Output files:**
 
-- [fragmentation_analysis/provirus_fragmentation_details.csv]
-- [fragmentation_analysis/fragmentation_summary.csv]
+- [fragmentation_analysis/provirus_fragmentation_details.csv](
+- [fragmentation_analysis/fragmentation_summary.csv](
 
 **v. Detailed Coverage Analysis**
 
@@ -1130,13 +1130,13 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 - Combined coverage: 100%
 - Classification: Potential multi-contig fragmentation
 
-Overall Summary
+**Overall Summary**
 
-Stage 9 successfully analysed 140 long-read-derived prophage regions using short-read assembly alignments. The analysis identified 18 regions with at least 95% single-contig coverage and 20 additional regions with potential multi-contig fragmentation, where combined coverage reached at least 95%.
+- This stage successfully analysed 140 long-read-derived prophage regions using short-read assembly alignments. The analysis identified 18 regions with at least 95% single-contig coverage and 20 additional regions with potential multi-contig fragmentation, where combined coverage reached at least 95%.
 
-Most regions (76/140) showed partial combined coverage, while 26 regions had no overlapping BLAST alignments.
+- Most regions (76/140) showed partial combined coverage, while 26 regions had no overlapping BLAST alignments.
 
-These results describe assembly-contig alignment and coverage patterns. They do not independently establish biological fragmentation or represent raw sequencing read depth.
+- These results describe assembly-contig alignment and coverage patterns. They do not independently establish biological fragmentation or represent raw sequencing read depth.
 
 
 
