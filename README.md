@@ -1068,7 +1068,7 @@ Short-read MEGAHIT assembly contigs were aligned against the long-read BLAST dat
 - Minimum query coverage: 90%
 - Total BLAST alignment records: 31,002
 
-**Output:** [alignments/short_to_long_blast.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/alignments/short_to_long_blast.tsv)
+**Output file:** [alignments/short_to_long_blast.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/alignments/short_to_long_blast.tsv)
 
 **iii. Provirus Coordinate Extraction**
 
@@ -1102,7 +1102,7 @@ A 95% coverage threshold was used for classification.
 
 **Output files:**
 
-- [fragmentation_analysis/provirus_fragmentation_details.csv](
+- [fragmentation_analysis/provirus_fragmentation_details.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/provirus_fragmentation_details.csv)
 - [fragmentation_analysis/fragmentation_summary.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/fragmentation_summary.csv)
 
 **v. Detailed Coverage Analysis**
@@ -1116,7 +1116,7 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 |Uncovered bases (%)           | 46.85%   |42.02%    |
 |Matching contigs per region   | 5.24     | 2        |
 
-**Output files:** Stage9_5/tables/fragmentation_summary_all_140.csv, all_alignment_details.csv, two figures (9.5A and 9.5B), and Stage9_5_analysis_notes.txt.
+**Output files:** [Stage9_5/tables/figures](
 
 - [Figure_9_5A_fragmentation_overview.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5A_fragmentation_overview.pdf)
 
