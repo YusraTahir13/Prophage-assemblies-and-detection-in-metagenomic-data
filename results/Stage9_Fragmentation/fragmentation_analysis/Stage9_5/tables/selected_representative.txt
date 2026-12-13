@@ -1,0 +1,5 @@
+Selected prophage: contig_573|provirus_127276_158434
+Reason: Best potential multi-contig fragmentation example.
+Classification: Potential multi-contig fragmentation
+Best single-contig coverage: 34.21%
+Combined coverage: 100.00%
