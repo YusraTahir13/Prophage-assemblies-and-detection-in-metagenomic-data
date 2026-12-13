@@ -950,7 +950,7 @@ CheckV was used to assess the quality, completeness, and potential host contamin
 **Output directories**
 
 - [result/CheckV geNomad/Short_reads/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/CheckV%20geNomad/Short_reads) (for short reads)
-- [result/CheckV geNomad/Long_reads/]
+- [result/CheckV geNomad/Long_reads/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/CheckV%20geNomad/Long_reads) (for long reads)
 
 **Results**
 
