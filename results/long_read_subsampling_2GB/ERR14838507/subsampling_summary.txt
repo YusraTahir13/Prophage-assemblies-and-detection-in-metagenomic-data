@@ -1,0 +1,33 @@
+STEP 36: REPRODUCIBLE ONT RANDOM READ SUBSAMPLING
+============================================================
+Sample: ERR14838507
+Metadata input: /mnt/d/Metagenomics/D02_T2_pilot/results/long_read_subsampling/ERR14838507/metadata/read_qual_ERR14838507.tsv
+Source FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/results/host_removal_ONT_long_reads/reads_ERR14838507.fastq.gz
+
+INPUT METADATA
+Total reads: 6,309,145
+Total bases: 31,892,219,489
+
+SUBSAMPLING RESULTS
+Target bases: 2,000,000,000
+Selected reads: 395,514
+Selected bases: 1,999,999,560
+Difference below target: 440
+Selected yield (Gb): 2.000000
+
+METHOD
+Selection algorithm: NumPy random permutation
+Random seed: 42
+NumPy version: 2.5.3
+Selection rule: Do not exceed target bases
+Quality filtering: None
+Quality column: Not used for selection
+Selected ID order: Random selection order
+
+OUTPUT
+Selected read IDs: /mnt/d/Metagenomics/D02_T2_pilot/results/long_read_subsampling_2GB/ERR14838507/selected_read_ids.txt
+Log file: /mnt/d/Metagenomics/D02_T2_pilot/logs/36_ont_subsampling_20261125_150724.log
+
+NOTE
+Selected bases may be slightly below the target.
+FASTQ extraction will be performed separately in STEP 27.

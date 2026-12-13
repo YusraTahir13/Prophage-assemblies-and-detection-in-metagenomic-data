@@ -1,0 +1,29 @@
+STEP 37: ONT SUBSAMPLED FASTQ EXTRACTION
+============================================================
+
+Sample: ERR14838507
+
+INPUT
+Source FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/results/host_removal_ONT_long_reads/reads_ERR14838507.fastq.gz
+Selected read IDs: /mnt/d/Metagenomics/D02_T2_pilot/results/long_read_subsampling_2GB/ERR14838507/selected_read_ids.txt
+
+EXTRACTION
+Method: seqtk subseq
+seqtk version: Usage:   seqtk <command> <arguments>
+Selected IDs: 395514
+
+OUTPUT
+Extracted FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/results/long_read_subsampling_2GB/ERR14838507/reads_ERR14838507_subsampled.fastq.gz
+Extracted reads: 395514
+Extracted bases: 1999999560
+Extracted yield (Gb): 2.000000
+
+VALIDATION
+Input gzip integrity: PASS
+Output gzip integrity: PASS
+Read count validation: PASS
+Total bases validation: PASS
+
+STEP 37 STATUS: SUCCESSFUL
+Execution date: Wed Nov 25 16:13:40 CET 2026
+Log file: /mnt/d/Metagenomics/D02_T2_pilot/logs/37_ont_extraction_20261125_152214.log

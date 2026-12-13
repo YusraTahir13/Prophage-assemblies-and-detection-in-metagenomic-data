@@ -1,0 +1,35 @@
+STEP 38: ONT 2GB SUBSAMPLED FASTQ VERIFICATION
+============================================================
+
+Sample: ERR14838507
+
+FILES
+Source FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/results/host_removal_ONT_long_reads/reads_ERR14838507.fastq.gz
+Selected IDs: /mnt/d/Metagenomics/D02_T2_pilot/results/long_read_subsampling_2GB/ERR14838507/selected_read_ids.txt
+Subsampled FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/results/long_read_subsampling_2GB/ERR14838507/reads_ERR14838507_subsampled.fastq.gz
+
+RESULTS
+Expected reads: 395514
+Observed reads: 395514
+Expected bases: 1999999560
+Observed bases: 1999999560
+
+ID VERIFICATION
+Selected ID count: 395514
+Unique selected IDs: 395514
+Extracted ID count: 395514
+Unique extracted IDs: 395514
+Selected and extracted IDs: EXACT MATCH
+
+VALIDATION
+Source gzip integrity: PASS
+Subsampled gzip integrity: PASS
+Read count: PASS
+Total bases: PASS
+Selected ID uniqueness: PASS
+Extracted ID uniqueness: PASS
+Selected vs extracted IDs: PASS
+
+STEP 38 STATUS: SUCCESSFUL
+Execution date: Wed Nov 25 17:02:36 CET 2026
+Log file: /mnt/d/Metagenomics/D02_T2_pilot/logs/38_ont_verification_2GB_20261125_164412.log
