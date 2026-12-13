@@ -934,19 +934,27 @@ The analysis also detected conjugation-related genes, and AMR-associated annotat
 
 ## Stage 7: Evaluate viral quality and refine boundaries
 
-CheckV was used to evaluate the quality, completeness, and contamination of viral contigs identified through the geNomad short-read and their corresponding long-read metagenomic workflow. The analysis aimed to identify complete and high-quality viral genomes and assess the reliability of the recovered viral sequences.
+CheckV was used to assess the quality, completeness, and potential host contamination of viral contigs recovered from the geNomad-based short-read and corresponding long-read metagenomic workflows. The analysis was performed using the CheckV end-to-end workflow on the Galaxy Europe platform to identify complete and high-quality viral genomes and evaluate the reliability of the recovered sequences.
 
-Input files
+**Tool used**
+- CheckV end-to-end (Version 1.0.3+galaxy0; Galaxy Europe)
 
-Virus.FASTA File
+**Reference Dataset**
+- CheckV reference data (Version 1.5; built-in Galaxy database)
 
-CheckV reference database
+**Input files**
 
-Output files
+- [results/geNomad_tool/Short_reads_geNomad/virus.fasta] (for short reads)
+- [results/geNomad_tool/long_reads_geNomad/virus.fasta] (for long reads)
+  
+**Output files**
 
-Results
+- [result/CheckV geNomad/Short_reads/]
+- [result/CheckV geNomad/Long_reads/]
 
-Viral and Proviral Sequences
+**Results**
+
+**Viral and Proviral Sequences**
 
 | Sequence Type                     |Number of Sequences (SR) |Number of Sequences (LR) |
 | ----------------------------------|-------------------------|-------------------------|
@@ -954,9 +962,9 @@ Viral and Proviral Sequences
 | Proviral sequences                | 73                      |  37                     |   
 | Total                             | 1,690                   |  238                    |
 
-Overall Quality and MIUVIG Classification
+**Overall Quality and MIUVIG Classification**
 
-- A total of 1,690 viral contigs for short-reads and a total of 238 viral contigs for long-reads were assessed by CheckV.
+- A total of **1,690** viral contigs for short-reads and a total of **238** viral contigs for long-reads were assessed by CheckV.
 
 | Quality Category                     |CheckV (SR Contigs) | MIUVIG (SR Contigs) | CheckV (LR Contigs) | MIUVIG (LR Contigs) |
 |--------------------------------------|--------------------|---------------------|---------------------|---------------------|
@@ -968,7 +976,7 @@ Overall Quality and MIUVIG Classification
 |Genome-fragment                       | -                  |  1,655 (97.93%)     |    -                | 182 (76.47%)        |
 |Total                                 | 1,690              |  1,690              | 238                 | 238                 |
 
-- The majority of the assessed viral contigs were classified as low-quality, while 31 were classified as high-quality and four as complete for short-reads. However, 56 high-quality viral contigs in the long-read dataset, with generally higher completeness estimates than the short-read dataset according to the CheckV quality classification
+- The majority of the assessed viral contigs were classified as low-quality, while **31** were classified as high-quality and four as complete for short-reads. However, **56** high-quality viral contigs in the long-read dataset, with generally higher completeness estimates than the short-read dataset according to the CheckV quality classification.
 
 - The MIUVIG classification identified 35 high-quality genomes, whereas most sequences were categorized as genome fragments for short-reads.
 
