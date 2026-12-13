@@ -1,0 +1,49 @@
+============================================================
+HOST REMOVAL FASTQ EXTRACTION SUMMARY
+============================================================
+
+Sample: ERR14838507
+Date: Sun Nov 15 18:28:35 CET 2026
+
+INPUT FILES
+SAM: /mnt/d/Metagenomics/D02_T2_pilot/results/host_removal_ONT_long_reads/ERR14838507.host_alignment.sam
+
+OUTPUT FILES
+Extracted FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/results/host_removal_ONT_long_reads/reads_ERR14838507.fastq.gz
+Summary report: /mnt/d/Metagenomics/D02_T2_pilot/results/host_removal_ONT_long_reads/18_ERR14838507_host_removal_fastq_extraction_summary.txt
+Log file: /mnt/d/Metagenomics/D02_T2_pilot/logs/18_ERR14838507_host_removal_fastq_extraction_20261115_130949.log
+
+SOFTWARE VERSIONS
+samtools 1.16.1
+Minimap2: 2.26-r1175
+
+SAM ALIGNMENT RECORD COUNTS
+Total records: 6309145
+Mapped records: 0 (0.00%)
+Unmapped records: 6309145 (100.00%)
+Primary records: 6309145
+Primary mapped records: 0
+Primary unmapped records: 6309145
+Secondary records: 0
+Supplementary records: 0
+
+EXTRACTED FASTQ
+FASTQ reads: 6309145
+Gzip/FASTQ validation: PASSED
+
+EXTRACTION METHOD
+samtools fastq --threads 3 -n -f 4
+
+IMPORTANT NOTES
+Counts above are SAM alignment-record counts, not necessarily
+unique original read counts.
+samtools fastq default filtering excludes secondary and
+supplementary records from FASTQ output.
+Unmapped-record extraction alone does not prove that all
+extracted reads are free of human-derived sequence.
+A positive-control alignment should be performed separately
+to verify the reference and alignment setup.
+
+============================================================
+END OF REPORT
+============================================================
