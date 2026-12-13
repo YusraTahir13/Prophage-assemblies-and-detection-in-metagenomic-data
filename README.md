@@ -1056,17 +1056,19 @@ A nucleotide BLAST database was created using the long-read MetaFlye assembly (a
 - Total database length: 160,654,155 bp
 - BLAST+ version: 2.2.31+
 
-Output: BLAST_database/long_read_assembly_db
+**Output file:** [BLAST_database/long_read_assembly_db](
 
 **ii. Short-Read to Long-Read Alignment**
 
 Short-read MEGAHIT assembly contigs were aligned against the long-read BLAST database using blastn.
 
+**Criteria**
+
 - Minimum sequence identity: 99%
 - Minimum query coverage: 90%
 - Total BLAST alignment records: 31,002
 
-Output: alignments/short_to_long_blast.tsv
+**Output:** [alignments/short_to_long_blast.tsv](
 
 **iii. Provirus Coordinate Extraction**
 
@@ -1080,9 +1082,9 @@ Provirus regions were extracted from the geNomad virus summary using the Proviru
 - Mean length: 32,522.07 bp
 - Median length: 26,399.5 bp
 
-Outputs:
-- provirus_regions/long_read_provirus_coordinates.csv
-- provirus_regions/long_read_provirus_summary.csv
+**Output files:**
+- [provirus_regions/long_read_provirus_coordinates.csv](
+- [provirus_regions/long_read_provirus_summary.csv](
 
 **iv. Provirus Fragmentation Assessment**
 
@@ -1098,10 +1100,10 @@ A 95% coverage threshold was used for classification.
 | No BLAST overlap                  | 26          | 18.57%       |
 | Total                             |  140        | 100%         |
 
-Outputs:
+Output files:
 
-- fragmentation_analysis/provirus_fragmentation_details.csv
-- fragmentation_analysis/fragmentation_summary.csv
+- [fragmentation_analysis/provirus_fragmentation_details.csv](
+- [fragmentation_analysis/fragmentation_summary.csv](
 
 **v. Detailed Coverage Analysis**
 
@@ -1114,7 +1116,7 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 |Uncovered bases (%)           | 46.85%   |42.02%    |
 |Matching contigs per region   | 5.24     | 2        |
 
-Outputs: Stage9_5/tables/fragmentation_summary_all_140.csv, all_alignment_details.csv, two figures (9.5A and 9.5B), and Stage9_5_analysis_notes.txt.
+**Output files:** Stage9_5/tables/fragmentation_summary_all_140.csv, all_alignment_details.csv, two figures (9.5A and 9.5B), and Stage9_5_analysis_notes.txt.
 
 **Representative example:**
 
@@ -1124,6 +1126,8 @@ contig_573|provirus_127276_158434
 - Best single-contig coverage: 34.21%
 - Combined coverage: 100%
 - Classification: Potential multi-contig fragmentation
+
+[Figure contig_573|provirus_127276_158434](
 
 Overall Summary
 
