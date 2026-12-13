@@ -991,7 +991,7 @@ The long-read dataset showed a mean completeness of 50.76% and a median complete
 
 ## Stage 8: Short-read vs Long-read Phage Prediction Comparison
 
-This Stage focused on comparing bacteriophage prediction results obtained from Short-read and Long-read metagenomic assemblies using geNomad and CheckV.
+This Stage focused on comparing phage prediction results obtained from Short-read and Long-read metagenomic assemblies using geNomad and CheckV.
 
 The primary objective was to evaluate differences in phage detection, integrated prophage identification, phage-region length distributions, and viral genome quality between the two sequencing approaches.
 
