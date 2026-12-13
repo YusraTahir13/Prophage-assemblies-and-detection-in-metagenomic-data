@@ -1,0 +1,141 @@
+provirus_id,contig_id,provirus_start,provirus_end,provirus_length_bp,number_of_blast_alignments,number_of_short_read_contigs,combined_covered_bp,combined_coverage_pct,max_single_contig_covered_bp,max_single_contig_coverage_pct,classification
+contig_2647|provirus_4345_22272,contig_2647,4345,22272,17928,6,6,12381,69.06,4396,24.52,Partial coverage <95%
+contig_2494|provirus_35183_51584,contig_2494,35183,51584,16402,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_2428|provirus_382_31579,contig_2428,382,31579,31198,8,8,17978,57.63,13541,43.4,Partial coverage <95%
+contig_3375|provirus_138_53750,contig_3375,138,53750,53613,3,3,52277,97.51,44063,82.19,Potentially fragmented
+contig_1391|provirus_37266_73983,contig_1391,37266,73983,36718,3,3,1266,3.45,999,2.72,Partial coverage <95%
+contig_1906|provirus_15502_22856,contig_1906,15502,22856,7355,1,1,527,7.17,527,7.17,Partial coverage <95%
+contig_1187|provirus_449804_463032,contig_1187,449804,463032,13229,3,3,1244,9.4,761,5.75,Partial coverage <95%
+contig_2380|provirus_3255_19036,contig_2380,3255,19036,15782,1,1,602,3.81,602,3.81,Partial coverage <95%
+contig_1073|provirus_1_10375,contig_1073,1,10375,10375,4,4,5628,54.25,2903,27.98,Partial coverage <95%
+contig_3467|provirus_108_8025,contig_3467,108,8025,7918,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_205|provirus_229770_262720,contig_205,229770,262720,32951,8,8,32846,99.68,17282,52.45,Potentially fragmented
+contig_166|provirus_789911_822652,contig_166,789911,822652,32742,1,1,304,0.93,304,0.93,Partial coverage <95%
+contig_1451|provirus_725768_747359,contig_1451,725768,747359,21592,2,2,2753,12.75,2566,11.88,Partial coverage <95%
+contig_2091|provirus_2_35679,contig_2091,2,35679,35678,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_1481|provirus_20692_63381,contig_1481,20692,63381,42690,8,8,2221,5.2,937,2.19,Partial coverage <95%
+contig_3505|provirus_1_10099,contig_3505,1,10099,10099,1,1,2693,26.67,2693,26.67,Partial coverage <95%
+contig_940|provirus_13018_35178,contig_940,13018,35178,22161,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_3694|provirus_3304_42808,contig_3694,3304,42808,39505,2,2,843,2.13,701,1.77,Partial coverage <95%
+contig_794|provirus_2304_14201,contig_794,2304,14201,11898,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_1209|provirus_596_33354,contig_1209,596,33354,32759,11,11,11561,35.29,8564,26.14,Partial coverage <95%
+contig_3392|provirus_11052_55618,contig_3392,11052,55618,44567,2,2,22393,50.25,21806,48.93,Partial coverage <95%
+contig_3485|provirus_53321_80424,contig_3485,53321,80424,27104,1,1,27104,100.0,27104,100.0,Single-contig coverage >=95%
+contig_1209|provirus_162654_221460,contig_1209,162654,221460,58807,11,11,4183,7.11,2159,3.67,Partial coverage <95%
+contig_2072|provirus_3_16664,contig_2072,3,16664,16662,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_3413|provirus_132482_180356,contig_3413,132482,180356,47875,1,1,46610,97.36,46610,97.36,Single-contig coverage >=95%
+contig_1208|provirus_232145_247660,contig_1208,232145,247660,15516,3,3,4549,29.32,2596,16.73,Partial coverage <95%
+contig_787|provirus_36036_72562,contig_787,36036,72562,36527,3,3,15445,42.28,14182,38.83,Partial coverage <95%
+contig_1345|provirus_340_14480,contig_1345,340,14480,14141,2,2,1417,10.02,1102,7.79,Partial coverage <95%
+contig_2290|provirus_27019_65154,contig_2290,27019,65154,38136,1,1,38136,100.0,38136,100.0,Single-contig coverage >=95%
+contig_676|provirus_57107_89676,contig_676,57107,89676,32570,11,11,32520,99.85,13669,41.97,Potentially fragmented
+contig_644|provirus_257494_294587,contig_644,257494,294587,37094,21,21,19411,52.33,9529,25.69,Partial coverage <95%
+contig_632|provirus_58031_87071,contig_632,58031,87071,29041,4,4,22164,76.32,20616,70.99,Partial coverage <95%
+contig_954|provirus_89376_105131,contig_954,89376,105131,15756,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_677|provirus_1_40695,contig_677,1,40695,40695,11,11,23059,56.66,9154,22.49,Partial coverage <95%
+contig_2913|provirus_26353_69056,contig_2913,26353,69056,42704,2,2,42574,99.7,34610,81.05,Potentially fragmented
+contig_643|provirus_57392_110685,contig_643,57392,110685,53294,4,4,24600,46.16,15853,29.75,Partial coverage <95%
+contig_3412|provirus_60786_113414,contig_3412,60786,113414,52629,8,8,47024,89.35,29670,56.38,Partial coverage <95%
+contig_741|provirus_3_13209,contig_741,3,13209,13207,1,1,9322,70.58,9322,70.58,Partial coverage <95%
+contig_1416|provirus_1_6127,contig_1416,1,6127,6127,1,1,301,4.91,301,4.91,Partial coverage <95%
+contig_3|provirus_74335_122654,contig_3,74335,122654,48320,3,3,47138,97.55,44823,92.76,Potentially fragmented
+contig_99|provirus_998765_1076896,contig_99,998765,1076896,78132,1,1,58045,74.29,58045,74.29,Partial coverage <95%
+contig_170|provirus_132062_285124,contig_170,132062,285124,153063,1,1,151503,98.98,151503,98.98,Single-contig coverage >=95%
+contig_788|provirus_1_16496,contig_788,1,16496,16496,1,1,5034,30.52,5034,30.52,Partial coverage <95%
+contig_1694|provirus_334_50199,contig_1694,334,50199,49866,13,13,49348,98.96,22583,45.29,Potentially fragmented
+contig_438|provirus_295021_370532,contig_438,295021,370532,75512,9,9,56373,74.65,40349,53.43,Partial coverage <95%
+contig_3425|provirus_111707_115650,contig_3425,111707,115650,3944,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_2648|provirus_2_14423,contig_2648,2,14423,14422,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_742|provirus_340426_380560,contig_742,340426,380560,40135,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_19|provirus_454550_493445,contig_19,454550,493445,38896,4,4,36541,93.95,32781,84.28,Partial coverage <95%
+contig_2245|provirus_447581_484260,contig_2245,447581,484260,36680,1,1,36680,100.0,36680,100.0,Single-contig coverage >=95%
+contig_1121|provirus_66624_133914,contig_1121,66624,133914,67291,2,2,67291,100.0,67291,100.0,Single-contig coverage >=95%
+contig_1059|provirus_74710_83040,contig_1059,74710,83040,8331,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_3198|provirus_3_28101,contig_3198,3,28101,28099,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_16|provirus_455099_533320,contig_16,455099,533320,78222,15,15,64443,82.38,52353,66.93,Partial coverage <95%
+contig_470|provirus_15079_29772,contig_470,15079,29772,14694,5,5,11706,79.67,4090,27.83,Partial coverage <95%
+contig_1554|provirus_88951_135925,contig_1554,88951,135925,46975,32,32,32307,68.77,7687,16.36,Partial coverage <95%
+contig_2876|provirus_506_58131,contig_2876,506,58131,57626,1,1,212,0.37,212,0.37,Partial coverage <95%
+contig_1051|provirus_15112_51354,contig_1051,15112,51354,36243,1,1,374,1.03,374,1.03,Partial coverage <95%
+contig_900|provirus_661_12985,contig_900,661,12985,12325,6,6,5795,47.02,2510,20.37,Partial coverage <95%
+contig_742|provirus_546_13936,contig_742,546,13936,13391,1,1,9989,74.59,9989,74.59,Partial coverage <95%
+contig_361|provirus_121483_148845,contig_361,121483,148845,27363,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_1072|provirus_454817_466848,contig_1072,454817,466848,12032,5,5,5216,43.35,1715,14.25,Partial coverage <95%
+contig_2245|provirus_1_105213,contig_2245,1,105213,105213,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_2775|provirus_22_12450,contig_2775,22,12450,12429,2,2,11559,93.0,7369,59.29,Partial coverage <95%
+contig_7|provirus_108220_117966,contig_7,108220,117966,9747,1,1,9747,100.0,9747,100.0,Single-contig coverage >=95%
+contig_179|provirus_53988_105031,contig_179,53988,105031,51044,10,10,49270,96.52,25390,49.74,Potentially fragmented
+contig_2748|provirus_2_14292,contig_2748,2,14292,14291,3,3,9760,68.29,4431,31.01,Partial coverage <95%
+contig_197|provirus_2707716_2737713,contig_197,2707716,2737713,29998,1,1,29998,100.0,29998,100.0,Single-contig coverage >=95%
+contig_1069|provirus_163889_173054,contig_1069,163889,173054,9166,1,1,9166,100.0,9166,100.0,Single-contig coverage >=95%
+contig_269|provirus_280859_335644,contig_269,280859,335644,54786,9,9,41652,76.03,20316,37.08,Partial coverage <95%
+contig_2019|provirus_25101_58813,contig_2019,25101,58813,33713,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_12|provirus_2_54419,contig_12,2,54419,54418,20,20,45358,83.35,36789,67.6,Partial coverage <95%
+contig_849|provirus_818110_832175,contig_849,818110,832175,14066,1,1,14066,100.0,14066,100.0,Single-contig coverage >=95%
+contig_935|provirus_1_27337,contig_935,1,27337,27337,20,20,15563,56.93,1947,7.12,Partial coverage <95%
+contig_645|provirus_3_13756,contig_645,3,13756,13754,4,4,13754,100.0,12462,90.61,Potentially fragmented
+contig_198|provirus_230541_288388,contig_198,230541,288388,57848,13,13,56610,97.86,37457,64.75,Potentially fragmented
+contig_466|provirus_23022_75407,contig_466,23022,75407,52386,1,1,1813,3.46,1813,3.46,Partial coverage <95%
+contig_643|provirus_136500_186947,contig_643,136500,186947,50448,33,33,34166,67.73,9373,18.58,Partial coverage <95%
+contig_385|provirus_40298_91727,contig_385,40298,91727,51430,1,1,12396,24.1,12396,24.1,Partial coverage <95%
+contig_849|provirus_996231_1062380,contig_849,996231,1062380,66150,4,4,23836,36.03,19379,29.3,Partial coverage <95%
+contig_3588|provirus_40402_72832,contig_3588,40402,72832,32431,1,1,32431,100.0,32431,100.0,Single-contig coverage >=95%
+contig_1189|provirus_912554_977528,contig_1189,912554,977528,64975,20,20,55336,85.17,29365,45.19,Partial coverage <95%
+contig_99|provirus_73112_85246,contig_99,73112,85246,12135,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_1033|provirus_141_9681,contig_1033,141,9681,9541,1,1,1291,13.53,1291,13.53,Partial coverage <95%
+contig_158|provirus_297760_352958,contig_158,297760,352958,55199,10,10,54463,98.67,41573,75.31,Potentially fragmented
+contig_3480|provirus_11637_29656,contig_3480,11637,29656,18020,1,1,18020,100.0,18020,100.0,Single-contig coverage >=95%
+contig_3627|provirus_66_14565,contig_3627,66,14565,14500,1,1,4821,33.25,4821,33.25,Partial coverage <95%
+contig_3588|provirus_84540_156240,contig_3588,84540,156240,71701,1,1,71701,100.0,71701,100.0,Single-contig coverage >=95%
+contig_347|provirus_49130_58759,contig_347,49130,58759,9630,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_989|provirus_131852_146999,contig_989,131852,146999,15148,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_914|provirus_56224_77941,contig_914,56224,77941,21718,12,12,15062,69.35,5532,25.47,Partial coverage <95%
+contig_748|provirus_57956_128500,contig_748,57956,128500,70545,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_201|provirus_2497912_2547875,contig_201,2497912,2547875,49964,2,2,2421,4.85,2133,4.27,Partial coverage <95%
+contig_3630|provirus_10042_22448,contig_3630,10042,22448,12407,1,1,573,4.62,573,4.62,Partial coverage <95%
+contig_3674|provirus_17145_24369,contig_3674,17145,24369,7225,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_15|provirus_277987_285588,contig_15,277987,285588,7602,1,1,7602,100.0,7602,100.0,Single-contig coverage >=95%
+contig_269|provirus_115068_185946,contig_269,115068,185946,70879,8,8,33013,46.58,19181,27.06,Partial coverage <95%
+contig_1582|provirus_67339_80697,contig_1582,67339,80697,13359,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_577|provirus_196155_228446,contig_577,196155,228446,32292,11,11,22186,68.7,11308,35.02,Partial coverage <95%
+contig_454|provirus_122822_136844,contig_454,122822,136844,14023,2,2,14023,100.0,13295,94.81,Potentially fragmented
+contig_99|provirus_293661_304153,contig_99,293661,304153,10493,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_1451|provirus_507031_620654,contig_1451,507031,620654,113624,6,6,109721,96.56,45272,39.84,Potentially fragmented
+contig_3428|provirus_1_25695,contig_3428,1,25695,25695,20,20,14990,58.34,6521,25.38,Partial coverage <95%
+contig_1315|provirus_9298_23005,contig_1315,9298,23005,13708,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_7|provirus_315186_347109,contig_7,315186,347109,31924,22,22,27207,85.22,17230,53.97,Partial coverage <95%
+contig_1609|provirus_427059_446769,contig_1609,427059,446769,19711,2,2,15674,79.52,11450,58.09,Partial coverage <95%
+contig_938|provirus_170757_183947,contig_938,170757,183947,13191,10,10,12859,97.48,4133,31.33,Potentially fragmented
+contig_643|provirus_287998_331105,contig_643,287998,331105,43108,11,9,20560,47.69,5729,13.29,Partial coverage <95%
+contig_644|provirus_315591_324839,contig_644,315591,324839,9249,3,3,1771,19.15,1365,14.76,Partial coverage <95%
+contig_2510|provirus_2_13542,contig_2510,2,13542,13541,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_668|provirus_45861_59125,contig_668,45861,59125,13265,1,1,13265,100.0,13265,100.0,Single-contig coverage >=95%
+contig_651|provirus_529691_545460,contig_651,529691,545460,15770,1,1,15770,100.0,15770,100.0,Single-contig coverage >=95%
+contig_573|provirus_56070_70175,contig_573,56070,70175,14106,3,3,763,5.41,301,2.13,Partial coverage <95%
+contig_1208|provirus_56640_67427,contig_1208,56640,67427,10788,1,1,10788,100.0,10788,100.0,Single-contig coverage >=95%
+contig_715|provirus_29224_128787,contig_715,29224,128787,99564,20,18,95889,96.31,33690,33.84,Potentially fragmented
+contig_1199|provirus_3_12881,contig_1199,3,12881,12879,1,1,7226,56.11,7226,56.11,Partial coverage <95%
+contig_1217|provirus_29_15696,contig_1217,29,15696,15668,5,5,15668,100.0,11204,71.51,Potentially fragmented
+contig_1638|provirus_317_17283,contig_1638,317,17283,16967,3,3,11070,65.24,10840,63.89,Partial coverage <95%
+contig_1388|provirus_3_8997,contig_1388,3,8997,8995,1,1,8536,94.9,8536,94.9,Partial coverage <95%
+contig_197|provirus_1516623_1551787,contig_197,1516623,1551787,35165,7,7,27860,79.23,19333,54.98,Partial coverage <95%
+contig_1810|provirus_156912_166085,contig_1810,156912,166085,9174,5,5,8573,93.45,7067,77.03,Partial coverage <95%
+contig_2908|provirus_12663_40696,contig_2908,12663,40696,28034,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_3606|provirus_1_44694,contig_3606,1,44694,44694,20,20,15674,35.07,5384,12.05,Partial coverage <95%
+contig_2024|provirus_16647_42109,contig_2024,16647,42109,25463,3,3,22281,87.5,18542,72.82,Partial coverage <95%
+contig_1100|provirus_80974_102463,contig_1100,80974,102463,21490,10,10,19821,92.23,17175,79.92,Partial coverage <95%
+contig_2480|provirus_10312_34696,contig_2480,10312,34696,24385,2,2,1118,4.58,1118,4.58,Partial coverage <95%
+contig_454|provirus_17650_55387,contig_454,17650,55387,37738,18,18,37011,98.07,25181,66.73,Potentially fragmented
+contig_230|provirus_17939_59261,contig_230,17939,59261,41323,30,30,23221,56.19,8261,19.99,Partial coverage <95%
+contig_1268|provirus_119223_138832,contig_1268,119223,138832,19610,3,3,18637,95.04,12319,62.82,Potentially fragmented
+contig_1451|provirus_405834_500881,contig_1451,405834,500881,95048,19,16,93427,98.29,23012,24.21,Potentially fragmented
+contig_197|provirus_1942944_2011882,contig_197,1942944,2011882,68939,1,1,67324,97.66,67324,97.66,Single-contig coverage >=95%
+contig_518|provirus_8222_23705,contig_518,8222,23705,15484,10,10,7841,50.64,1499,9.68,Partial coverage <95%
+contig_363|provirus_150264_219030,contig_363,150264,219030,68767,5,5,41954,61.01,16395,23.84,Partial coverage <95%
+contig_573|provirus_127276_158434,contig_573,127276,158434,31159,20,20,31159,100.0,10661,34.21,Potentially fragmented
+contig_2200|provirus_70062_81402,contig_2200,70062,81402,11341,6,6,9044,79.75,2952,26.03,Partial coverage <95%
+contig_2282|provirus_1_18906,contig_2282,1,18906,18906,4,4,10063,53.23,8326,44.04,Partial coverage <95%
+contig_2237|provirus_12793_36153,contig_2237,12793,36153,23361,10,10,17136,73.35,5393,23.09,Partial coverage <95%
+contig_742|provirus_603555_617074,contig_742,603555,617074,13520,0,0,0,0.0,0,0.0,No BLAST overlap
+contig_1503|provirus_3_16051,contig_1503,3,16051,16049,7,7,11570,72.09,7325,45.64,Partial coverage <95%
+contig_1189|provirus_133088_149660,contig_1189,133088,149660,16573,4,4,16573,100.0,15506,93.56,Potentially fragmented

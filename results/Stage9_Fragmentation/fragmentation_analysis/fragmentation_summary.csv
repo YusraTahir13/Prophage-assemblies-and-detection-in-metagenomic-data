@@ -1,0 +1,5 @@
+classification,number_of_provirus_regions
+Single-contig coverage >=95%,18
+Potentially fragmented,20
+Partial coverage <95%,76
+No BLAST overlap,26
