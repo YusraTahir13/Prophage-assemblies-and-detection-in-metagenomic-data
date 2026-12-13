@@ -1084,7 +1084,7 @@ Provirus regions were extracted from the geNomad virus summary using the Proviru
 
 **Output files:**
 - [provirus_regions/long_read_provirus_coordinates.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/provirus_regions/long_read_provirus_coordinates.csv)
-- [provirus_regions/long_read_provirus_summary.csv](
+- [provirus_regions/long_read_provirus_summary.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/provirus_regions/long_read_provirus_summary.csv)
 
 **iv. Provirus Fragmentation Assessment**
 
@@ -1102,8 +1102,8 @@ A 95% coverage threshold was used for classification.
 
 Output files:
 
-- [fragmentation_analysis/provirus_fragmentation_details.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/provirus_regions/long_read_provirus_coordinates.csv)
-- [fragmentation_analysis/fragmentation_summary.csv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/provirus_regions/long_read_provirus_summary.csv)
+- [fragmentation_analysis/provirus_fragmentation_details.csv]
+- [fragmentation_analysis/fragmentation_summary.csv]
 
 **v. Detailed Coverage Analysis**
 
@@ -1122,9 +1122,8 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 - [Figure_9_5B_representative_alignment.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
 
-[**Representative example (contig_573|provirus_127276_158434)**](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
+[i. **Representative example (contig_573|provirus_127276_158434)**](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
 
-contig_573|provirus_127276_158434
 - Prophage length: 31,159 bp
 - Matching short-read contigs: 20
 - Best single-contig coverage: 34.21%
