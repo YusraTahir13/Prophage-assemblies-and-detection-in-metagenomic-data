@@ -1003,8 +1003,8 @@ The primary objective was to evaluate differences in phage detection, integrated
 
 **Input files:**
 
-- results/geNomad_tool/Short_reads_geNomad/[virus summary].tabular
-- results/geNomad_tool/long_reads_geNomad/virus summary.tabular
+- [results/geNomad_tool/Short_reads_geNomad/virus summary.tabular](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/geNomad_tool/Short_reads_geNomad/[virus%20summary].tabular)
+- [results/geNomad_tool/long_reads_geNomad/virus summary.tabular](
 - [results/CheckV geNomad/Short_reads/Quality summary.tabular](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/CheckV%20geNomad/Short_reads/[Quality%20summary].tabular)
 - [results/CheckV geNomad/Long_reads/Quality summary.tabular](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/CheckV%20geNomad/Long_reads/[%20Quality%20summary].tabular)
 
