@@ -952,8 +952,6 @@ CheckV was used to assess the quality, completeness, and potential host contamin
 - [result/CheckV geNomad/Short_reads/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/CheckV%20geNomad/Short_reads) (for short reads)
 - [result/CheckV geNomad/Long_reads/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/CheckV%20geNomad/Long_reads) (for long reads)
 
-**Results**
-
 **Viral and Proviral Sequences**
 
 | Sequence Type                     |Number of Sequences (SR) |Number of Sequences (LR) |
@@ -962,19 +960,21 @@ CheckV was used to assess the quality, completeness, and potential host contamin
 | Proviral sequences                | 73                      |  37                     |   
 | Total                             | 1,690                   |  238                    |
 
+**Results**
+
 **Overall Quality and MIUVIG Classification**
 
 - A total of **1,690** viral contigs for short-reads and a total of **238** viral contigs for long-reads were assessed by CheckV.
 
-| Quality Category                     |CheckV (SR Contigs) | MIUVIG (SR Contigs) | CheckV (LR Contigs) | MIUVIG (LR Contigs) |
+| Quality Category                     |CheckV (SR Contigs) | CheckV (LR Contigs) | MIUVIG (SR Contigs) | MIUVIG (LR Contigs) |
 |--------------------------------------|--------------------|---------------------|---------------------|---------------------|
-|High-quality                          | 31 (1.83%)         | 35 (2.07%)          | 56 (23.53%)         | 56 (23.53%)         |
-|Medium-quality                        | 57 (3.37%)         |  -                  | 42 (17.65%)         |  -                  |
-|Low-quality                           | 1,287(76.15%))     |  -                  | 118 (49.58%)        |  -                  |
-|Not-determined                        | 311 (18.40%)       |  -                  | 22 (9.24% )         |  -                  |
-|Complete                              | 4 (0.24%)          |  -                  |    -                |  -                  |
-|Genome-fragment                       | -                  |  1,655 (97.93%)     |    -                | 182 (76.47%)        |
-|Total                                 | 1,690              |  1,690              | 238                 | 238                 |
+|High-quality                          | 31 (1.83%)         | 56 (23.53%)         | 35 (2.07%)          | 56 (23.53%)         |
+|Medium-quality                        | 57 (3.37%)         | 42 (17.65%)         |  -                  |   -                 |
+|Low-quality                           | 1,287(76.15%))     | 118 (49.58%)        |  -                  |   -                 |
+|Not-determined                        | 311 (18.40%)       | 22 (9.24% )         |  -                  |   -                 |
+|Complete                              | 4 (0.24%)          |    -                |  -                  |   -                 |
+|Genome-fragment                       | -                  |    -                | 1,655 (97.93%)      |  182 (76.47%)       |
+|Total                                 | 1,690              | 238                 | 1,690               |  238                |
 
 - The majority of the assessed viral contigs were classified as low-quality, while **31** were classified as high-quality and four as complete for short-reads. However, **56** high-quality viral contigs in the long-read dataset, with generally higher completeness estimates than the short-read dataset according to the CheckV quality classification.
 
