@@ -1,0 +1,1691 @@
+contig_id	contig_length	provirus	proviral_length	gene_count	viral_genes	host_genes	checkv_quality	miuvig_quality	completeness	completeness_method	contamination	kmer_freq	warnings
+k141_115115	5387	No	NA	5	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_115118	10227	No	NA	8	2	0	Low-quality	Genome-fragment	9.2	AAI-based (medium-confidence)	0.0	1.0	
+k141_115147	839	No	NA	3	1	0	Low-quality	Genome-fragment	2.19	AAI-based (high-confidence)	0.0	1.0	
+k141_115152	2872	No	NA	3	0	3	Low-quality	Genome-fragment	1.6	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_123	5108	No	NA	5	0	1	Low-quality	Genome-fragment	4.8	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_57823	1365	No	NA	2	0	0	Low-quality	Genome-fragment	2.88	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_57887	3373	No	NA	3	0	1	Low-quality	Genome-fragment	7.0	AAI-based (medium-confidence)	0.0	1.01	no viral genes detected
+k141_57913	370	No	NA	1	1	0	Low-quality	Genome-fragment	0.97	AAI-based (high-confidence)	0.0	1.0	
+k141_57920	713	No	NA	1	0	0	Low-quality	Genome-fragment	1.66	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_200	23172	No	NA	44	7	1	Low-quality	Genome-fragment	32.62	AAI-based (high-confidence)	0.0	1.0	
+k141_115386	751	No	NA	1	1	0	Low-quality	Genome-fragment	0.52	HMM-based (lower-bound)	0.0	1.0	
+k141_329	3730	No	NA	7	0	0	Low-quality	Genome-fragment	9.71	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_58142	936	No	NA	2	0	0	Low-quality	Genome-fragment	2.18	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_366	9529	No	NA	15	3	1	Low-quality	Genome-fragment	15.94	AAI-based (high-confidence)	0.0	1.0	
+k141_115494	12843	No	NA	15	1	0	Low-quality	Genome-fragment	6.97	HMM-based (lower-bound)	0.0	1.0	
+k141_58159	2766	No	NA	9	0	0	Low-quality	Genome-fragment	2.65	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_115567	4063	No	NA	1	0	0	Low-quality	Genome-fragment	5.1	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_58174	13802	No	NA	15	1	1	Low-quality	Genome-fragment	18.67	AAI-based (high-confidence)	0.0	1.0	
+k141_58179	2107	No	NA	3	2	0	Low-quality	Genome-fragment	4.52	AAI-based (high-confidence)	0.0	1.0	
+k141_115589	1153	No	NA	2	0	0	Low-quality	Genome-fragment	2.33	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_58231	495	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_446	1508	No	NA	3	1	0	Low-quality	Genome-fragment	2.22	AAI-based (high-confidence)	0.0	1.0	
+k141_58258	539	No	NA	2	1	0	Low-quality	Genome-fragment	0.82	AAI-based (high-confidence)	0.0	1.0	
+k141_58317	2850	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_115634	3037	No	NA	3	2	0	Low-quality	Genome-fragment	3.32	HMM-based (lower-bound)	0.0	1.0	
+k141_58335	5454	No	NA	6	5	0	Low-quality	Genome-fragment	6.94	AAI-based (high-confidence)	0.0	1.0	
+k141_515	3213	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_58346	4276	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_529	421	No	NA	2	1	0	Low-quality	Genome-fragment	1.02	AAI-based (medium-confidence)	0.0	1.0	
+k141_617	961	No	NA	2	2	0	Low-quality	Genome-fragment	2.48	AAI-based (medium-confidence)	0.0	1.0	
+k141_696	22511	No	NA	28	13	0	Medium-quality	Genome-fragment	58.18	AAI-based (high-confidence)	0.0	1.0	
+k141_115772	434	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_723	1022	No	NA	4	2	0	Low-quality	Genome-fragment	2.17	AAI-based (medium-confidence)	0.0	1.0	
+k141_765	479	No	NA	2	1	0	Low-quality	Genome-fragment	2.22	AAI-based (high-confidence)	0.0	1.0	
+k141_58591	719	No	NA	1	1	0	Low-quality	Genome-fragment	1.56	AAI-based (medium-confidence)	0.0	1.0	
+k141_58608	3648	No	NA	6	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_848	322	No	NA	1	1	0	Low-quality	Genome-fragment	2.75	AAI-based (medium-confidence)	0.0	1.0	
+k141_58677	459	No	NA	1	1	0	Low-quality	Genome-fragment	1.41	AAI-based (high-confidence)	0.0	1.0	
+k141_934	1447	No	NA	1	1	0	Low-quality	Genome-fragment	2.78	AAI-based (high-confidence)	0.0	1.0	
+k141_58786	5112	No	NA	17	2	0	Low-quality	Genome-fragment	4.05	HMM-based (lower-bound)	0.0	1.0	
+k141_116076	4339	No	NA	7	1	0	Low-quality	Genome-fragment	5.63	AAI-based (medium-confidence)	0.0	1.0	
+k141_1103	5402	Yes	4217	6	3	1	Low-quality	Genome-fragment	29.97	AAI-based (high-confidence)	21.94	1.0	
+k141_116153	3279	No	NA	4	2	0	Low-quality	Genome-fragment	7.87	AAI-based (high-confidence)	0.0	1.0	
+k141_58842	976	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_116156	1510	No	NA	2	2	0	Low-quality	Genome-fragment	3.54	AAI-based (high-confidence)	0.0	1.0	
+k141_58869	2329	No	NA	6	4	0	Low-quality	Genome-fragment	4.81	HMM-based (lower-bound)	0.0	1.0	
+k141_58889	2920	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_1169	4058	No	NA	6	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_58986	990	No	NA	2	1	0	Low-quality	Genome-fragment	2.05	HMM-based (lower-bound)	0.0	1.0	
+k141_59025	954	No	NA	2	2	0	Low-quality	Genome-fragment	2.3	AAI-based (high-confidence)	0.0	1.0	
+k141_116406	397	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_1269	1271	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.04	no viral genes detected
+k141_116466	4676	No	NA	6	3	0	Low-quality	Genome-fragment	6.13	HMM-based (lower-bound)	0.0	1.0	
+k141_116482	3209	Yes	1882	6	1	1	Low-quality	Genome-fragment	3.58	HMM-based (lower-bound)	41.35	1.0	
+k141_1407	2619	No	NA	3	2	0	Low-quality	Genome-fragment	3.91	HMM-based (lower-bound)	0.0	1.0	
+k141_116621	3295	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_116662	406	No	NA	1	1	0	Low-quality	Genome-fragment	0.6	HMM-based (lower-bound)	0.0	1.0	
+k141_59099	3402	No	NA	5	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_59174	1050	No	NA	2	0	0	Low-quality	Genome-fragment	2.49	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_59181	2531	No	NA	4	0	0	Low-quality	Genome-fragment	5.88	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_1655	5333	No	NA	7	0	0	Low-quality	Genome-fragment	3.53	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_59275	504	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_1720	3151	No	NA	7	0	0	Low-quality	Genome-fragment	7.02	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_116989	10018	No	NA	9	3	1	Low-quality	Genome-fragment	27.99	AAI-based (medium-confidence)	0.0	1.0	
+k141_1968	7854	No	NA	18	0	1	Low-quality	Genome-fragment	21.42	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_59621	8689	No	NA	12	2	0	Low-quality	Genome-fragment	7.84	AAI-based (high-confidence)	0.0	1.0	
+k141_1979	4104	No	NA	4	0	1	Low-quality	Genome-fragment	2.14	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_117086	4637	No	NA	7	2	0	Low-quality	Genome-fragment	11.0	AAI-based (high-confidence)	0.0	1.0	
+k141_2005	18247	No	NA	21	0	4	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_117114	4981	No	NA	4	0	1	Low-quality	Genome-fragment	7.81	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_59745	1956	No	NA	5	4	0	Low-quality	Genome-fragment	2.48	AAI-based (high-confidence)	0.0	1.0	
+k141_2094	9415	No	NA	12	6	0	Low-quality	Genome-fragment	20.38	AAI-based (high-confidence)	0.0	1.0	
+k141_2173	618	No	NA	1	0	0	Low-quality	Genome-fragment	0.87	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_2206	5753	No	NA	4	1	0	Low-quality	Genome-fragment	6.76	AAI-based (medium-confidence)	0.0	1.0	
+k141_2207	3246	No	NA	6	1	0	Low-quality	Genome-fragment	8.35	AAI-based (high-confidence)	0.0	1.0	
+k141_117265	2959	No	NA	4	1	0	Low-quality	Genome-fragment	5.76	AAI-based (high-confidence)	0.0	1.0	
+k141_59761	5830	No	NA	10	5	0	Low-quality	Genome-fragment	14.65	AAI-based (high-confidence)	0.0	1.0	
+k141_2321	7834	No	NA	11	1	2	Low-quality	Genome-fragment	7.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_2340	5698	No	NA	7	4	0	Low-quality	Genome-fragment	5.45	AAI-based (high-confidence)	0.0	1.0	
+k141_117377	1205	No	NA	3	3	0	Low-quality	Genome-fragment	3.71	AAI-based (high-confidence)	0.0	1.01	
+k141_117378	1124	No	NA	2	1	0	Low-quality	Genome-fragment	1.64	HMM-based (lower-bound)	0.0	1.0	
+k141_2379	345	No	NA	2	1	0	Low-quality	Genome-fragment	0.85	AAI-based (medium-confidence)	0.0	1.0	
+k141_2393	2368	No	NA	6	0	0	Low-quality	Genome-fragment	3.35	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_117508	422	No	NA	2	1	0	Low-quality	Genome-fragment	0.78	HMM-based (lower-bound)	0.0	1.0	
+k141_2445	1298	No	NA	2	2	0	Low-quality	Genome-fragment	1.99	AAI-based (high-confidence)	0.0	1.0	
+k141_2454	3715	Yes	2753	8	1	1	Low-quality	Genome-fragment	4.62	AAI-based (high-confidence)	25.9	1.0	
+k141_2494	416	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_2499	1142	No	NA	2	0	0	Low-quality	Genome-fragment	2.25	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_2502	2066	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_117607	316	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_117630	946	No	NA	3	1	0	Low-quality	Genome-fragment	2.52	AAI-based (high-confidence)	0.0	1.0	
+k141_2606	18116	No	NA	17	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_117736	760	No	NA	3	2	0	Low-quality	Genome-fragment	1.15	HMM-based (lower-bound)	0.0	1.0	
+k141_2624	20503	No	NA	26	2	0	Low-quality	Genome-fragment	17.37	AAI-based (high-confidence)	0.0	1.0	
+k141_117748	1817	No	NA	2	2	0	Low-quality	Genome-fragment	3.84	AAI-based (high-confidence)	0.0	1.0	
+k141_2656	534	No	NA	2	0	0	Low-quality	Genome-fragment	0.82	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_2955	4902	No	NA	10	3	0	Low-quality	Genome-fragment	8.21	AAI-based (high-confidence)	0.0	1.0	
+k141_2969	2825	No	NA	5	2	0	Low-quality	Genome-fragment	5.89	AAI-based (high-confidence)	0.0	1.0	
+k141_2975	3329	No	NA	4	2	0	Low-quality	Genome-fragment	6.92	AAI-based (medium-confidence)	0.0	1.0	
+k141_3024	4622	No	NA	10	9	0	Low-quality	Genome-fragment	15.21	AAI-based (high-confidence)	0.0	1.0	
+k141_3025	3745	No	NA	6	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_3035	9895	No	NA	19	6	0	Low-quality	Genome-fragment	15.48	AAI-based (high-confidence)	0.0	1.0	
+k141_3080	891	No	NA	3	0	0	Low-quality	Genome-fragment	2.06	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_3082	601	No	NA	1	1	0	Low-quality	Genome-fragment	1.41	AAI-based (high-confidence)	0.0	1.0	
+k141_60515	6977	No	NA	8	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_60562	8411	No	NA	7	2	0	Low-quality	Genome-fragment	22.22	AAI-based (medium-confidence)	0.0	1.0	
+k141_60634	4080	No	NA	12	1	0	Low-quality	Genome-fragment	8.52	AAI-based (high-confidence)	0.0	1.0	
+k141_60706	674	No	NA	1	1	0	Low-quality	Genome-fragment	1.66	AAI-based (medium-confidence)	0.0	1.0	
+k141_3175	1784	No	NA	2	0	1	Low-quality	Genome-fragment	2.86	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_118153	5258	No	NA	8	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_60788	303	No	NA	1	0	0	Low-quality	Genome-fragment	0.6	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_3255	4974	No	NA	7	5	0	High-quality	High-quality	99.39	AAI-based (high-confidence)	0.0	1.0	
+k141_118190	10661	No	NA	10	1	2	Low-quality	Genome-fragment	11.97	HMM-based (lower-bound)	0.0	1.0	
+k141_118211	408	No	NA	2	1	0	Low-quality	Genome-fragment	0.29	AAI-based (medium-confidence)	0.0	1.0	
+k141_60849	2331	No	NA	4	3	0	Low-quality	Genome-fragment	4.96	AAI-based (medium-confidence)	0.0	1.0	
+k141_118325	678	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_60946	2401	No	NA	2	2	0	Low-quality	Genome-fragment	7.91	AAI-based (high-confidence)	0.0	1.0	
+k141_118375	8221	No	NA	7	0	1	Low-quality	Genome-fragment	12.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_60979	791	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_61082	2319	No	NA	8	3	0	Low-quality	Genome-fragment	4.92	AAI-based (high-confidence)	0.0	1.0	
+k141_61108	21170	No	NA	20	12	1	Medium-quality	Genome-fragment	60.57	AAI-based (medium-confidence)	0.0	1.0	
+k141_118513	8980	Yes	5063	11	4	2	Low-quality	Genome-fragment	8.63	AAI-based (high-confidence)	43.62	1.0	
+k141_118600	21240	No	NA	15	0	7	Low-quality	Genome-fragment	12.83	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_61179	846	No	NA	1	1	0	Low-quality	Genome-fragment	2.25	AAI-based (high-confidence)	0.0	1.0	
+k141_3594	819	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_61232	8826	No	NA	11	4	0	Low-quality	Genome-fragment	19.96	HMM-based (lower-bound)	0.0	1.0	
+k141_3600	33027	No	NA	29	3	0	Medium-quality	Genome-fragment	87.17	AAI-based (high-confidence)	0.0	1.0	
+k141_3639	3402	No	NA	6	4	0	Low-quality	Genome-fragment	3.29	AAI-based (high-confidence)	0.0	1.0	
+k141_3713	1093	No	NA	2	1	0	Low-quality	Genome-fragment	2.31	AAI-based (medium-confidence)	0.0	1.0	
+k141_3820	1313	No	NA	1	1	0	Low-quality	Genome-fragment	2.22	HMM-based (lower-bound)	0.0	1.0	
+k141_118747	2643	No	NA	5	1	0	Low-quality	Genome-fragment	6.03	AAI-based (medium-confidence)	0.0	1.0	
+k141_118779	13426	No	NA	16	10	0	Low-quality	Genome-fragment	28.2	AAI-based (high-confidence)	0.0	1.0	
+k141_3927	4100	No	NA	7	1	3	Low-quality	Genome-fragment	10.05	AAI-based (medium-confidence)	0.0	1.0	
+k141_61490	410	No	NA	1	0	0	Low-quality	Genome-fragment	0.99	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_61545	3272	No	NA	8	1	0	Low-quality	Genome-fragment	10.07	AAI-based (high-confidence)	0.0	1.01	
+k141_118993	2893	No	NA	8	6	0	Low-quality	Genome-fragment	6.44	AAI-based (high-confidence)	0.0	1.0	
+k141_119067	3517	Yes	1003	5	1	1	Low-quality	Genome-fragment	1.31	AAI-based (medium-confidence)	71.48	1.0	
+k141_61825	2877	No	NA	3	1	0	Low-quality	Genome-fragment	1.89	AAI-based (high-confidence)	0.0	1.0	
+k141_119104	3076	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_4201	382	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_119179	410	No	NA	1	1	0	Low-quality	Genome-fragment	0.85	AAI-based (medium-confidence)	0.0	1.0	
+k141_62037	442	No	NA	2	1	0	Low-quality	Genome-fragment	0.82	HMM-based (lower-bound)	0.0	1.0	
+k141_62052	483	No	NA	1	1	0	Low-quality	Genome-fragment	0.84	AAI-based (medium-confidence)	0.0	1.0	
+k141_62094	3845	No	NA	9	7	0	Low-quality	Genome-fragment	7.89	AAI-based (high-confidence)	0.0	1.0	
+k141_62103	3935	No	NA	4	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_4371	1760	No	NA	5	1	0	Low-quality	Genome-fragment	3.15	AAI-based (medium-confidence)	0.0	1.0	
+k141_62271	2903	No	NA	7	2	0	Low-quality	Genome-fragment	7.53	AAI-based (high-confidence)	0.0	1.0	
+k141_4485	5156	No	NA	5	0	1	Low-quality	Genome-fragment	13.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_62308	16201	No	NA	20	1	3	Low-quality	Genome-fragment	18.64	HMM-based (lower-bound)	0.0	1.0	
+k141_62322	979	No	NA	2	2	0	Low-quality	Genome-fragment	1.5	AAI-based (high-confidence)	0.0	1.0	
+k141_62343	5729	No	NA	7	3	0	Low-quality	Genome-fragment	12.75	AAI-based (high-confidence)	0.0	1.0	
+k141_4609	499	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_4629	6007	No	NA	11	1	0	Low-quality	Genome-fragment	9.09	HMM-based (lower-bound)	0.0	1.0	
+k141_119610	8280	No	NA	7	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected
+k141_4655	4117	No	NA	7	3	0	Low-quality	Genome-fragment	11.5	AAI-based (medium-confidence)	0.0	1.0	
+k141_4660	11440	No	NA	23	0	1	Low-quality	Genome-fragment	26.71	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_119696	924	No	NA	1	1	0	Low-quality	Genome-fragment	18.68	AAI-based (medium-confidence)	0.0	1.0	
+k141_62471	651	No	NA	1	0	0	Low-quality	Genome-fragment	1.31	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_4762	1491	No	NA	3	2	0	Low-quality	Genome-fragment	2.81	AAI-based (medium-confidence)	0.0	1.0	
+k141_119772	9101	No	NA	16	0	3	Low-quality	Genome-fragment	5.89	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_119804	831	No	NA	2	0	0	Low-quality	Genome-fragment	1.96	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_62489	36951	Yes	33257	51	21	3	High-quality	High-quality	93.89	AAI-based (high-confidence)	10.0	1.0	
+k141_62498	612	No	NA	1	1	0	Low-quality	Genome-fragment	1.41	AAI-based (high-confidence)	0.0	1.0	
+k141_62513	325	No	NA	1	1	0	Low-quality	Genome-fragment	0.27	HMM-based (lower-bound)	0.0	1.0	
+k141_119809	1559	No	NA	2	0	0	Low-quality	Genome-fragment	2.21	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_62562	1970	No	NA	4	3	0	Low-quality	Genome-fragment	4.7	AAI-based (medium-confidence)	0.0	1.0	
+k141_4823	31243	No	NA	46	13	0	Medium-quality	Genome-fragment	60.29	AAI-based (high-confidence)	0.0	1.0	
+k141_62648	7115	No	NA	10	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_62668	10397	No	NA	11	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_4928	3869	No	NA	11	1	0	Low-quality	Genome-fragment	6.91	AAI-based (high-confidence)	0.0	1.0	
+k141_62735	3153	No	NA	6	0	0	Low-quality	Genome-fragment	7.02	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_120053	5368	Yes	3641	9	1	2	Low-quality	Genome-fragment	2.29	HMM-based (lower-bound)	32.17	1.0	
+k141_120056	1418	Yes	807	3	1	1	Low-quality	Genome-fragment	1.64	AAI-based (high-confidence)	43.09	1.0	
+k141_5237	4408	No	NA	4	3	0	Low-quality	Genome-fragment	7.22	AAI-based (high-confidence)	0.0	1.0	
+k141_5252	3349	No	NA	8	0	0	Low-quality	Genome-fragment	2.6	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_120349	2638	No	NA	1	0	1	Low-quality	Genome-fragment	1.36	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_5342	3006	No	NA	4	1	0	Low-quality	Genome-fragment	6.17	AAI-based (medium-confidence)	0.0	1.0	
+k141_63066	7106	No	NA	4	2	0	Low-quality	Genome-fragment	6.15	HMM-based (lower-bound)	0.0	1.07	low-confidence ITR
+k141_63157	16395	No	NA	19	1	3	Low-quality	Genome-fragment	8.6	HMM-based (lower-bound)	0.0	1.0	
+k141_120585	466	No	NA	1	1	0	Low-quality	Genome-fragment	0.87	HMM-based (lower-bound)	0.0	1.0	
+k141_120592	5335	No	NA	11	2	0	Low-quality	Genome-fragment	9.92	AAI-based (high-confidence)	0.0	1.0	
+k141_120665	445	No	NA	2	0	0	Low-quality	Genome-fragment	1.16	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_120727	1364	No	NA	2	1	0	Low-quality	Genome-fragment	3.43	AAI-based (medium-confidence)	0.0	1.0	
+k141_63372	6437	No	NA	10	0	0	Low-quality	Genome-fragment	12.98	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_120783	610	No	NA	2	2	0	Low-quality	Genome-fragment	1.5	AAI-based (high-confidence)	0.0	1.0	
+k141_63488	5700	No	NA	7	0	1	Low-quality	Genome-fragment	10.75	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_5693	641	No	NA	1	1	0	Low-quality	Genome-fragment	1.55	AAI-based (medium-confidence)	0.0	1.0	
+k141_5709	8594	No	NA	10	6	0	Low-quality	Genome-fragment	21.4	AAI-based (high-confidence)	0.0	1.0	
+k141_5729	1049	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_5747	29076	Yes	24093	40	19	3	Medium-quality	Genome-fragment	66.94	AAI-based (high-confidence)	17.14	1.0	
+k141_5774	406	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_63717	2965	No	NA	7	7	0	Low-quality	Genome-fragment	9.78	AAI-based (high-confidence)	0.0	1.0	
+k141_63718	1565	No	NA	4	4	0	Low-quality	Genome-fragment	5.16	AAI-based (high-confidence)	0.0	1.0	
+k141_5865	6484	No	NA	3	1	0	Low-quality	Genome-fragment	5.61	HMM-based (lower-bound)	0.0	1.01	
+k141_5907	387	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_5992	3590	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_5999	7201	No	NA	15	1	1	Low-quality	Genome-fragment	19.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_63944	336	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_64020	3837	No	NA	4	0	0	Low-quality	Genome-fragment	9.46	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_121302	3001	No	NA	3	1	0	Low-quality	Genome-fragment	1.99	AAI-based (high-confidence)	0.0	1.0	
+k141_6055	614	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_121315	1758	No	NA	2	1	0	Low-quality	Genome-fragment	1.21	HMM-based (lower-bound)	0.0	1.0	
+k141_6085	334	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_121333	1488	No	NA	3	1	0	Low-quality	Genome-fragment	3.73	AAI-based (high-confidence)	0.0	1.0	
+k141_6140	940	No	NA	3	0	0	Low-quality	Genome-fragment	1.85	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_6153	6603	No	NA	7	2	1	Low-quality	Genome-fragment	8.21	AAI-based (high-confidence)	0.0	1.0	
+k141_64204	6617	No	NA	14	3	0	Low-quality	Genome-fragment	3.32	HMM-based (lower-bound)	0.0	1.0	
+k141_121425	1874	No	NA	4	2	0	Low-quality	Genome-fragment	1.99	HMM-based (lower-bound)	0.0	1.0	
+k141_6245	51974	No	NA	92	31	1	Medium-quality	Genome-fragment	62.22	AAI-based (high-confidence)	0.0	1.0	
+k141_121548	2988	No	NA	3	3	0	Low-quality	Genome-fragment	3.78	AAI-based (high-confidence)	0.0	1.0	
+k141_6384	1206	No	NA	1	1	0	Low-quality	Genome-fragment	2.9	AAI-based (high-confidence)	0.0	1.0	
+k141_6410	2343	No	NA	4	3	0	Low-quality	Genome-fragment	5.69	AAI-based (medium-confidence)	0.0	1.0	
+k141_6453	3535	No	NA	10	0	0	Low-quality	Genome-fragment	3.38	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_6469	2912	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_6494	8542	No	NA	13	11	0	Low-quality	Genome-fragment	18.25	AAI-based (high-confidence)	0.0	1.0	
+k141_6522	3508	No	NA	4	3	0	Low-quality	Genome-fragment	4.95	AAI-based (high-confidence)	0.0	1.0	
+k141_6546	785	No	NA	1	1	0	Low-quality	Genome-fragment	1.47	HMM-based (lower-bound)	0.0	1.0	
+k141_64458	1894	No	NA	6	4	0	Low-quality	Genome-fragment	4.03	AAI-based (high-confidence)	0.0	1.0	
+k141_6578	3978	No	NA	11	0	0	Low-quality	Genome-fragment	6.25	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_121705	2526	No	NA	4	0	0	Low-quality	Genome-fragment	4.2	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_6626	1266	No	NA	2	1	0	Low-quality	Genome-fragment	3.78	AAI-based (high-confidence)	0.0	1.0	
+k141_121745	11936	No	NA	22	7	0	Low-quality	Genome-fragment	22.39	AAI-based (high-confidence)	0.0	1.0	
+k141_64521	1825	No	NA	4	0	0	Low-quality	Genome-fragment	3.06	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_64528	15412	No	NA	20	6	1	Low-quality	Genome-fragment	43.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_6701	1761	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_121870	519	No	NA	2	0	0	Low-quality	Genome-fragment	0.96	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_64596	1549	No	NA	2	1	0	Low-quality	Genome-fragment	2.4	AAI-based (high-confidence)	0.0	1.0	
+k141_6785	1158	No	NA	2	2	0	Low-quality	Genome-fragment	2.07	HMM-based (lower-bound)	0.0	1.0	
+k141_121901	1290	No	NA	2	1	0	Low-quality	Genome-fragment	1.19	HMM-based (lower-bound)	0.0	1.0	
+k141_121909	2526	No	NA	6	2	0	Low-quality	Genome-fragment	5.17	HMM-based (lower-bound)	0.0	1.0	
+k141_64661	435	No	NA	1	1	0	Low-quality	Genome-fragment	0.66	HMM-based (lower-bound)	0.0	1.0	
+k141_64719	973	No	NA	2	2	0	Low-quality	Genome-fragment	1.18	HMM-based (lower-bound)	0.0	1.0	
+k141_122009	8769	Yes	4455	10	1	1	Low-quality	Genome-fragment	2.99	HMM-based (lower-bound)	49.2	1.0	
+k141_122050	7421	No	NA	8	1	0	Low-quality	Genome-fragment	6.69	AAI-based (high-confidence)	0.0	1.0	
+k141_122148	4043	No	NA	5	2	0	Low-quality	Genome-fragment	4.8	AAI-based (high-confidence)	0.0	1.0	
+k141_64901	960	No	NA	1	1	0	Low-quality	Genome-fragment	0.85	HMM-based (lower-bound)	0.0	1.0	
+k141_7081	2827	No	NA	7	0	1	Low-quality	Genome-fragment	6.74	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_64939	602	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_122283	1628	No	NA	3	2	0	Low-quality	Genome-fragment	2.76	AAI-based (medium-confidence)	0.0	1.0	
+k141_122298	658	No	NA	1	1	0	Low-quality	Genome-fragment	0.37	HMM-based (lower-bound)	0.0	1.0	
+k141_64985	12932	No	NA	16	1	1	Low-quality	Genome-fragment	9.56	AAI-based (medium-confidence)	0.0	1.0	
+k141_65027	5640	No	NA	4	0	4	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_65132	923	No	NA	3	0	0	Low-quality	Genome-fragment	1.71	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_65150	11795	No	NA	14	0	2	Low-quality	Genome-fragment	17.84	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_65204	3341	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_122513	2024	No	NA	1	1	0	Low-quality	Genome-fragment	5.1	AAI-based (medium-confidence)	0.0	1.0	
+k141_65224	2865	No	NA	4	0	0	Low-quality	Genome-fragment	6.92	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_7400	951	No	NA	2	1	0	Low-quality	Genome-fragment	0.71	HMM-based (lower-bound)	0.0	1.0	
+k141_65351	4877	No	NA	10	0	2	Low-quality	Genome-fragment	13.15	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_7417	9649	No	NA	14	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_65377	1789	No	NA	5	2	0	Low-quality	Genome-fragment	3.0	AAI-based (high-confidence)	0.0	1.0	
+k141_65390	332	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_7540	348	No	NA	1	1	0	Low-quality	Genome-fragment	1.09	AAI-based (high-confidence)	0.0	1.0	
+k141_65486	3291	No	NA	5	0	0	Low-quality	Genome-fragment	7.41	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_122779	466	No	NA	1	1	0	Low-quality	Genome-fragment	1.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_7686	4486	No	NA	2	2	0	Low-quality	Genome-fragment	9.55	AAI-based (high-confidence)	0.0	1.0	
+k141_65519	1563	No	NA	2	0	0	Low-quality	Genome-fragment	2.56	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_122879	5177	No	NA	9	1	0	Low-quality	Genome-fragment	10.57	AAI-based (high-confidence)	0.0	1.0	
+k141_122906	541	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_65585	610	No	NA	1	0	0	Low-quality	Genome-fragment	1.07	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_122953	17303	Yes	1577	18	2	8	Low-quality	Genome-fragment	1.33	AAI-based (medium-confidence)	90.89	1.0	
+k141_7958	3951	No	NA	5	2	0	Low-quality	Genome-fragment	8.23	AAI-based (high-confidence)	0.0	1.0	
+k141_65712	1477	No	NA	2	1	0	Low-quality	Genome-fragment	2.4	HMM-based (lower-bound)	0.0	1.0	
+k141_65713	575	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_8093	3223	No	NA	3	0	1	Low-quality	Genome-fragment	2.06	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_123136	1491	No	NA	2	0	0	Low-quality	Genome-fragment	3.04	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_123184	792	No	NA	2	0	0	Low-quality	Genome-fragment	1.63	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_65933	7268	No	NA	10	9	0	Low-quality	Genome-fragment	15.46	AAI-based (high-confidence)	0.0	1.0	
+k141_66051	5962	Yes	4746	7	3	2	Low-quality	Genome-fragment	10.92	AAI-based (high-confidence)	20.4	1.0	
+k141_66081	2510	No	NA	1	0	1	Low-quality	Genome-fragment	1.52	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_66204	2806	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_8364	317	No	NA	1	0	0	Low-quality	Genome-fragment	0.84	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_8385	10423	No	NA	11	1	2	Low-quality	Genome-fragment	7.01	HMM-based (lower-bound)	0.0	1.0	
+k141_8463	2785	No	NA	5	4	0	Low-quality	Genome-fragment	6.34	AAI-based (high-confidence)	0.0	1.0	
+k141_8469	2792	No	NA	5	0	0	Low-quality	Genome-fragment	3.68	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_8472	7005	No	NA	6	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_66398	8275	No	NA	10	1	3	Low-quality	Genome-fragment	9.58	AAI-based (medium-confidence)	0.0	1.0	
+k141_8508	3850	No	NA	3	2	0	Low-quality	Genome-fragment	6.61	HMM-based (lower-bound)	0.0	1.0	
+k141_66554	343	No	NA	1	0	0	Low-quality	Genome-fragment	0.71	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_123716	543	No	NA	1	1	0	Low-quality	Genome-fragment	1.88	AAI-based (high-confidence)	0.0	1.0	
+k141_8773	5522	Yes	4085	8	3	1	Low-quality	Genome-fragment	10.44	AAI-based (high-confidence)	26.02	1.0	
+k141_8778	2748	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_66647	2660	No	NA	5	0	0	Low-quality	Genome-fragment	5.33	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_8840	2283	No	NA	3	1	0	Low-quality	Genome-fragment	4.19	HMM-based (lower-bound)	0.0	1.0	
+k141_123798	2869	No	NA	5	0	0	Low-quality	Genome-fragment	7.4	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_66745	1414	No	NA	2	2	0	Low-quality	Genome-fragment	3.01	AAI-based (medium-confidence)	0.0	1.0	
+k141_8996	627	No	NA	1	1	0	Low-quality	Genome-fragment	1.55	AAI-based (medium-confidence)	0.0	1.0	
+k141_66812	1448	No	NA	3	1	0	Low-quality	Genome-fragment	3.84	AAI-based (high-confidence)	0.0	1.0	
+k141_66830	2546	No	NA	1	0	0	Low-quality	Genome-fragment	1.69	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_66864	1457	No	NA	3	2	0	Low-quality	Genome-fragment	2.29	AAI-based (high-confidence)	0.0	1.0	
+k141_9050	1445	No	NA	2	1	0	Low-quality	Genome-fragment	2.8	AAI-based (high-confidence)	0.0	1.0	
+k141_9079	4652	Yes	981	6	1	2	Low-quality	Genome-fragment	2.32	AAI-based (high-confidence)	78.91	1.0	
+k141_123957	421	No	NA	1	1	0	Low-quality	Genome-fragment	0.27	HMM-based (lower-bound)	0.0	1.0	
+k141_66939	2641	No	NA	3	3	0	Low-quality	Genome-fragment	6.38	AAI-based (medium-confidence)	0.0	1.0	
+k141_67072	2661	No	NA	7	1	0	Low-quality	Genome-fragment	5.41	AAI-based (medium-confidence)	0.0	1.0	
+k141_124002	442	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_67090	600	No	NA	1	1	0	Low-quality	Genome-fragment	1.58	AAI-based (medium-confidence)	0.0	1.0	
+k141_124130	44203	No	NA	63	20	0	High-quality	High-quality	90.36	AAI-based (high-confidence)	0.0	1.0	
+k141_9396	19334	Yes	4229	19	2	6	Low-quality	Genome-fragment	6.62	HMM-based (lower-bound)	78.13	1.01	
+k141_67335	3389	No	NA	4	1	0	Low-quality	Genome-fragment	8.34	AAI-based (high-confidence)	0.0	1.0	
+k141_67364	8319	No	NA	12	5	0	Low-quality	Genome-fragment	23.24	AAI-based (medium-confidence)	0.0	1.0	
+k141_124367	37245	No	NA	52	26	0	Medium-quality	Genome-fragment	60.92	AAI-based (high-confidence)	0.0	1.0	
+k141_67440	6659	No	NA	15	0	0	Low-quality	Genome-fragment	12.51	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_124385	3248	No	NA	5	3	0	Low-quality	Genome-fragment	4.56	AAI-based (medium-confidence)	0.0	1.0	
+k141_124421	3106	Yes	798	2	1	1	Low-quality	Genome-fragment	0.57	HMM-based (lower-bound)	74.31	1.0	
+k141_67666	3056	No	NA	3	0	1	Low-quality	Genome-fragment	4.3	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_67715	1697	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_67799	2238	No	NA	5	2	0	Low-quality	Genome-fragment	3.56	AAI-based (high-confidence)	0.0	1.0	
+k141_67810	1101	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_9997	515	No	NA	1	1	0	Low-quality	Genome-fragment	0.85	AAI-based (medium-confidence)	0.0	1.0	
+k141_124563	7335	No	NA	5	2	0	Low-quality	Genome-fragment	8.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_124570	3124	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_10034	3838	No	NA	8	1	0	Low-quality	Genome-fragment	5.43	AAI-based (high-confidence)	0.0	1.0	
+k141_10043	9811	No	NA	10	3	0	Low-quality	Genome-fragment	24.0	AAI-based (high-confidence)	0.0	1.0	
+k141_124619	719	No	NA	1	0	1	Low-quality	Genome-fragment	0.38	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_67911	1563	No	NA	5	0	0	Low-quality	Genome-fragment	2.84	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_124638	5831	No	NA	7	1	0	Low-quality	Genome-fragment	5.1	HMM-based (lower-bound)	0.0	1.0	
+k141_67963	465	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_124702	1456	No	NA	2	2	0	Low-quality	Genome-fragment	4.21	AAI-based (high-confidence)	0.0	1.0	
+k141_68068	808	No	NA	1	1	0	Low-quality	Genome-fragment	2.07	AAI-based (high-confidence)	0.0	1.0	
+k141_68127	7736	No	NA	8	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_10181	1033	No	NA	2	1	0	Low-quality	Genome-fragment	2.37	AAI-based (high-confidence)	0.0	1.0	
+k141_124841	727	No	NA	3	1	0	Low-quality	Genome-fragment	1.64	AAI-based (medium-confidence)	0.0	1.0	
+k141_68135	16587	No	NA	13	0	6	Not-determined	Genome-fragment	NA	NA	0.0	1.03	no viral genes detected
+k141_125039	991	No	NA	2	0	1	Low-quality	Genome-fragment	1.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_125044	3762	No	NA	4	1	0	Low-quality	Genome-fragment	5.75	AAI-based (high-confidence)	0.0	1.0	
+k141_10241	3843	No	NA	4	4	0	Low-quality	Genome-fragment	6.37	AAI-based (high-confidence)	0.0	1.0	
+k141_10319	1207	No	NA	2	1	0	Low-quality	Genome-fragment	3.34	AAI-based (high-confidence)	0.0	1.0	
+k141_10321	598	No	NA	2	1	0	Low-quality	Genome-fragment	0.8	AAI-based (high-confidence)	0.0	1.0	
+k141_10350	3801	No	NA	6	0	0	Low-quality	Genome-fragment	9.4	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_125152	7915	No	NA	7	5	0	Low-quality	Genome-fragment	19.37	AAI-based (high-confidence)	0.0	1.0	
+k141_125268	1204	No	NA	2	1	0	Low-quality	Genome-fragment	2.19	AAI-based (high-confidence)	0.0	1.0	
+k141_125275	11344	No	NA	15	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_125447	2838	No	NA	9	2	0	Low-quality	Genome-fragment	7.51	AAI-based (high-confidence)	0.0	1.0	
+k141_68375	518	No	NA	1	0	0	Low-quality	Genome-fragment	1.07	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_10595	2018	No	NA	2	2	0	Low-quality	Genome-fragment	3.24	HMM-based (lower-bound)	0.0	1.0	
+k141_125565	1475	No	NA	2	0	0	Low-quality	Genome-fragment	2.92	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_10645	5323	No	NA	7	4	0	Low-quality	Genome-fragment	11.75	AAI-based (high-confidence)	0.0	1.0	
+k141_68691	39531	No	NA	58	30	0	High-quality	High-quality	93.93	AAI-based (medium-confidence)	0.0	1.0	
+k141_125746	760	No	NA	1	0	0	Low-quality	Genome-fragment	1.68	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_10866	873	No	NA	3	2	0	Low-quality	Genome-fragment	2.71	AAI-based (high-confidence)	0.0	1.0	
+k141_10884	10964	Yes	5416	15	6	3	Low-quality	Genome-fragment	9.29	AAI-based (high-confidence)	50.6	1.0	
+k141_68856	4860	No	NA	12	1	0	Low-quality	Genome-fragment	8.69	AAI-based (high-confidence)	0.0	1.02	
+k141_68916	2961	No	NA	3	3	0	Low-quality	Genome-fragment	6.31	AAI-based (high-confidence)	0.0	1.0	
+k141_68922	2913	No	NA	3	0	0	Low-quality	Genome-fragment	5.86	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_68931	11306	No	NA	24	6	0	Low-quality	Genome-fragment	19.77	HMM-based (lower-bound)	0.0	1.0	
+k141_11016	35642	No	NA	53	15	2	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+k141_68970	2837	No	NA	5	0	0	Low-quality	Genome-fragment	6.62	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_125981	567	No	NA	1	1	0	Low-quality	Genome-fragment	1.48	AAI-based (high-confidence)	0.0	1.0	
+k141_69031	669	No	NA	2	0	0	Low-quality	Genome-fragment	0.45	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_11040	87764	No	NA	99	28	6	Medium-quality	Genome-fragment	74.34	AAI-based (high-confidence)	0.0	1.0	
+k141_69097	4290	No	NA	6	2	0	Low-quality	Genome-fragment	10.02	AAI-based (high-confidence)	0.0	1.0	
+k141_69164	937	No	NA	3	1	0	Low-quality	Genome-fragment	1.78	AAI-based (medium-confidence)	0.0	1.0	
+k141_69185	473	No	NA	1	1	0	Low-quality	Genome-fragment	0.88	HMM-based (lower-bound)	0.0	1.0	
+k141_69231	27971	No	NA	26	0	7	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_69272	7231	No	NA	12	1	0	Low-quality	Genome-fragment	12.52	AAI-based (high-confidence)	0.0	1.0	
+k141_126260	721	No	NA	2	2	0	Low-quality	Genome-fragment	2.6	AAI-based (high-confidence)	0.0	1.0	
+k141_126293	599	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_11225	494	No	NA	1	1	0	Low-quality	Genome-fragment	0.8	AAI-based (medium-confidence)	0.0	1.0	
+k141_69348	1929	No	NA	3	1	0	Low-quality	Genome-fragment	3.71	AAI-based (high-confidence)	0.0	1.0	
+k141_11307	28333	Yes	24585	28	23	2	Medium-quality	Genome-fragment	68.53	AAI-based (high-confidence)	13.23	1.0	
+k141_11372	1203	No	NA	4	4	0	Low-quality	Genome-fragment	2.89	AAI-based (medium-confidence)	0.0	1.0	
+k141_126567	449	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_69506	502	No	NA	1	1	0	Low-quality	Genome-fragment	1.1	HMM-based (lower-bound)	0.0	1.0	
+k141_126574	332	No	NA	1	1	0	Low-quality	Genome-fragment	0.27	HMM-based (lower-bound)	0.0	1.0	
+k141_11471	575	No	NA	2	1	0	Low-quality	Genome-fragment	1.82	AAI-based (medium-confidence)	0.0	1.0	
+k141_126717	650	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_126752	7277	No	NA	12	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_69814	733	No	NA	2	1	0	Low-quality	Genome-fragment	1.43	AAI-based (medium-confidence)	0.0	1.0	
+k141_126795	2021	No	NA	3	0	0	Low-quality	Genome-fragment	2.51	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_11701	96089	No	NA	94	15	2	High-quality	High-quality	96.36	AAI-based (high-confidence)	0.0	1.0	
+k141_11925	8720	No	NA	13	7	0	Low-quality	Genome-fragment	24.66	AAI-based (high-confidence)	0.0	1.0	
+k141_69991	385	No	NA	1	1	0	Low-quality	Genome-fragment	0.25	AAI-based (medium-confidence)	0.0	1.0	
+k141_11998	2699	No	NA	3	3	0	Low-quality	Genome-fragment	7.92	AAI-based (high-confidence)	0.0	1.0	
+k141_127090	4199	No	NA	5	2	0	Low-quality	Genome-fragment	8.25	AAI-based (high-confidence)	0.0	1.0	
+k141_70081	1398	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_12058	5010	Yes	4057	9	2	1	Low-quality	Genome-fragment	6.06	AAI-based (high-confidence)	19.02	1.0	
+k141_12110	566	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_70242	3777	No	NA	6	2	0	Low-quality	Genome-fragment	8.1	AAI-based (high-confidence)	0.0	1.0	
+k141_12188	13540	No	NA	28	27	0	Low-quality	Genome-fragment	44.6	AAI-based (high-confidence)	0.0	1.0	
+k141_70250	4348	No	NA	4	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_127238	3594	No	NA	7	0	0	Low-quality	Genome-fragment	5.38	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_70398	975	No	NA	2	1	0	Low-quality	Genome-fragment	1.56	AAI-based (high-confidence)	0.0	1.0	
+k141_70413	5505	No	NA	9	6	0	Low-quality	Genome-fragment	13.39	AAI-based (high-confidence)	0.0	1.0	
+k141_70482	549	No	NA	1	1	0	Low-quality	Genome-fragment	1.12	AAI-based (medium-confidence)	0.0	1.0	
+k141_12438	1439	No	NA	4	2	0	Low-quality	Genome-fragment	3.44	AAI-based (high-confidence)	0.0	1.0	
+k141_127451	4111	No	NA	11	1	0	Low-quality	Genome-fragment	5.47	AAI-based (high-confidence)	0.0	1.0	
+k141_70635	1435	No	NA	3	0	0	Low-quality	Genome-fragment	1.3	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_70646	5481	No	NA	8	2	0	Low-quality	Genome-fragment	5.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_127527	4309	No	NA	10	4	0	Low-quality	Genome-fragment	2.63	HMM-based (lower-bound)	0.0	1.0	
+k141_127561	667	No	NA	2	1	0	Low-quality	Genome-fragment	1.27	AAI-based (medium-confidence)	0.0	1.0	
+k141_12699	378	No	NA	1	1	0	Low-quality	Genome-fragment	0.62	HMM-based (lower-bound)	0.0	1.0	
+k141_70788	5902	No	NA	6	0	2	Low-quality	Genome-fragment	10.29	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_12735	2596	Yes	1056	4	1	1	Low-quality	Genome-fragment	1.84	AAI-based (medium-confidence)	59.32	1.0	
+k141_70943	1293	No	NA	2	1	0	Low-quality	Genome-fragment	4.26	AAI-based (high-confidence)	0.0	1.0	
+k141_71010	1612	No	NA	2	1	0	Low-quality	Genome-fragment	24.67	AAI-based (high-confidence)	0.0	1.0	
+k141_12976	33596	No	NA	41	22	1	Medium-quality	Genome-fragment	70.83	AAI-based (high-confidence)	0.0	1.0	
+k141_127908	1175	No	NA	3	1	0	Low-quality	Genome-fragment	2.38	AAI-based (medium-confidence)	0.0	1.0	
+k141_13011	570	No	NA	1	1	0	Low-quality	Genome-fragment	1.14	AAI-based (high-confidence)	0.0	1.0	
+k141_71125	3368	No	NA	7	1	0	Low-quality	Genome-fragment	29.19	AAI-based (high-confidence)	0.0	1.0	
+k141_71134	6160	No	NA	8	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_127973	4395	No	NA	16	2	0	Low-quality	Genome-fragment	5.59	AAI-based (medium-confidence)	0.0	1.0	
+k141_13062	5725	No	NA	8	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_71163	1057	No	NA	1	1	0	Low-quality	Genome-fragment	1.71	AAI-based (high-confidence)	0.0	1.0	
+k141_13263	526	No	NA	2	1	0	Low-quality	Genome-fragment	1.31	HMM-based (lower-bound)	0.0	1.0	
+k141_128193	3726	No	NA	9	1	0	Low-quality	Genome-fragment	7.19	AAI-based (medium-confidence)	0.0	1.0	
+k141_128228	5403	No	NA	9	4	0	Low-quality	Genome-fragment	9.99	AAI-based (high-confidence)	0.0	1.0	
+k141_128440	574	No	NA	1	1	0	Low-quality	Genome-fragment	1.33	AAI-based (high-confidence)	0.0	1.0	
+k141_128575	382	No	NA	1	1	0	Low-quality	Genome-fragment	0.66	HMM-based (lower-bound)	0.0	1.0	
+k141_128615	741	No	NA	2	2	0	Low-quality	Genome-fragment	1.92	AAI-based (high-confidence)	0.0	1.0	
+k141_71793	424	No	NA	1	0	0	Low-quality	Genome-fragment	0.96	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_128728	7026	No	NA	14	2	1	Low-quality	Genome-fragment	18.21	AAI-based (high-confidence)	0.0	1.0	
+k141_128810	13256	No	NA	10	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_71896	2664	No	NA	3	2	0	Low-quality	Genome-fragment	5.04	AAI-based (high-confidence)	0.0	1.0	
+k141_13529	7420	No	NA	11	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_13542	29669	No	NA	42	21	0	Medium-quality	Genome-fragment	55.6	AAI-based (high-confidence)	0.0	1.0	
+k141_71983	1777	No	NA	6	1	0	Low-quality	Genome-fragment	4.46	AAI-based (high-confidence)	0.0	1.0	
+k141_72008	5584	No	NA	9	1	0	Low-quality	Genome-fragment	3.75	HMM-based (lower-bound)	0.0	1.0	
+k141_72025	5383	No	NA	18	3	0	Low-quality	Genome-fragment	11.97	AAI-based (high-confidence)	0.0	1.0	
+k141_129091	705	No	NA	1	1	0	Low-quality	Genome-fragment	1.48	AAI-based (medium-confidence)	0.0	1.0	
+k141_72193	1436	No	NA	2	2	0	Low-quality	Genome-fragment	1.95	AAI-based (high-confidence)	0.0	1.0	
+k141_13712	556	No	NA	2	1	0	Low-quality	Genome-fragment	0.46	HMM-based (lower-bound)	0.0	1.0	
+k141_72323	2657	No	NA	2	2	0	Low-quality	Genome-fragment	5.9	AAI-based (high-confidence)	0.0	1.0	
+k141_13742	689	No	NA	2	1	0	Low-quality	Genome-fragment	1.34	AAI-based (high-confidence)	0.0	1.0	
+k141_72399	2610	No	NA	3	2	0	Low-quality	Genome-fragment	5.79	AAI-based (high-confidence)	0.0	1.0	
+k141_72413	3308	No	NA	6	1	0	Low-quality	Genome-fragment	8.88	AAI-based (high-confidence)	0.0	1.0	
+k141_72424	2783	No	NA	9	1	0	Low-quality	Genome-fragment	5.22	AAI-based (high-confidence)	0.0	1.0	
+k141_13830	1520	No	NA	2	1	0	Low-quality	Genome-fragment	2.29	HMM-based (lower-bound)	0.0	1.0	
+k141_72465	3633	No	NA	3	1	0	Low-quality	Genome-fragment	8.4	AAI-based (high-confidence)	0.0	1.0	
+k141_129460	4337	No	NA	13	1	0	Low-quality	Genome-fragment	2.87	AAI-based (high-confidence)	0.0	1.0	
+k141_72514	2602	No	NA	5	2	0	Low-quality	Genome-fragment	3.23	AAI-based (high-confidence)	0.0	1.0	
+k141_72561	3209	No	NA	5	0	0	Low-quality	Genome-fragment	2.5	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_14079	290	No	NA	1	1	0	Low-quality	Genome-fragment	0.83	AAI-based (high-confidence)	0.0	1.0	
+k141_72794	428	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_72804	446	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_72817	1031	No	NA	1	0	0	Low-quality	Genome-fragment	2.08	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_14106	831	No	NA	2	0	0	Low-quality	Genome-fragment	1.82	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_14205	284	No	NA	1	0	0	Low-quality	Genome-fragment	0.67	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_14228	1639	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_14280	525	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_73013	816	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_73030	465	No	NA	1	1	0	Low-quality	Genome-fragment	1.28	AAI-based (high-confidence)	0.0	1.0	
+k141_14388	3264	No	NA	5	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_14393	3360	No	NA	5	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_14396	1936	No	NA	1	1	0	Low-quality	Genome-fragment	2.3	AAI-based (medium-confidence)	0.0	1.0	
+k141_14455	353	No	NA	1	1	0	Low-quality	Genome-fragment	0.52	HMM-based (lower-bound)	0.0	1.0	
+k141_73260	805	No	NA	3	3	0	Low-quality	Genome-fragment	2.16	AAI-based (high-confidence)	0.0	1.0	
+k141_129968	36450	No	NA	33	3	3	Medium-quality	Genome-fragment	85.1	AAI-based (high-confidence)	0.0	1.0	
+k141_14536	380	No	NA	1	1	0	Low-quality	Genome-fragment	0.62	HMM-based (lower-bound)	0.0	1.0	
+k141_14537	380	No	NA	1	1	0	Low-quality	Genome-fragment	0.62	HMM-based (lower-bound)	0.0	1.0	
+k141_130018	1147	No	NA	3	2	0	Low-quality	Genome-fragment	2.26	AAI-based (medium-confidence)	0.0	1.0	
+k141_130036	471	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_14689	4093	No	NA	9	4	0	Low-quality	Genome-fragment	10.83	AAI-based (high-confidence)	0.0	1.0	
+k141_14710	3352	No	NA	6	2	0	Low-quality	Genome-fragment	2.18	AAI-based (high-confidence)	0.0	1.0	
+k141_14840	3092	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_73533	11985	No	NA	13	3	0	Low-quality	Genome-fragment	17.05	AAI-based (high-confidence)	0.0	1.0	
+k141_130342	2121	No	NA	7	7	0	Low-quality	Genome-fragment	6.14	AAI-based (high-confidence)	0.0	1.0	
+k141_73588	1570	No	NA	4	2	0	Low-quality	Genome-fragment	1.95	AAI-based (high-confidence)	0.0	1.0	
+k141_73598	2681	No	NA	3	2	0	Low-quality	Genome-fragment	6.95	AAI-based (high-confidence)	0.0	1.0	
+k141_73673	1312	No	NA	3	0	0	Low-quality	Genome-fragment	3.07	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_130539	330	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_130578	2946	No	NA	2	0	0	Low-quality	Genome-fragment	3.41	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_15253	548	No	NA	1	0	0	Low-quality	Genome-fragment	1.28	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_15288	5691	No	NA	7	0	3	Low-quality	Genome-fragment	2.6	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_130662	379	No	NA	1	1	0	Low-quality	Genome-fragment	0.7	HMM-based (lower-bound)	0.0	1.0	
+k141_15372	4823	No	NA	6	1	0	Low-quality	Genome-fragment	9.5	AAI-based (medium-confidence)	0.0	1.0	
+k141_15379	1387	No	NA	3	1	0	Low-quality	Genome-fragment	0.96	HMM-based (lower-bound)	0.0	1.0	
+k141_15389	16165	No	NA	15	0	4	Low-quality	Genome-fragment	14.96	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_73791	61755	No	NA	88	24	2	High-quality	High-quality	99.34	AAI-based (high-confidence)	0.0	1.0	
+k141_15453	4352	No	NA	6	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_15491	11018	No	NA	10	4	1	Low-quality	Genome-fragment	27.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_15570	50121	No	NA	57	24	1	Medium-quality	Genome-fragment	78.18	AAI-based (high-confidence)	0.0	1.0	
+k141_15642	914	No	NA	1	1	0	Low-quality	Genome-fragment	2.16	AAI-based (medium-confidence)	0.0	1.0	
+k141_130830	424	No	NA	2	1	0	Low-quality	Genome-fragment	1.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_74143	5071	No	NA	2	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_74232	1063	No	NA	4	4	0	Low-quality	Genome-fragment	3.16	AAI-based (high-confidence)	0.0	1.0	
+k141_74370	627	No	NA	2	2	0	Low-quality	Genome-fragment	1.23	AAI-based (high-confidence)	0.0	1.0	
+k141_74386	631	No	NA	1	1	0	Low-quality	Genome-fragment	1.52	AAI-based (medium-confidence)	0.0	1.0	
+k141_74396	1192	No	NA	2	2	0	Low-quality	Genome-fragment	2.51	AAI-based (high-confidence)	0.0	1.0	
+k141_131096	486	No	NA	1	1	0	Low-quality	Genome-fragment	1.04	AAI-based (high-confidence)	0.0	1.0	
+k141_15986	6738	No	NA	5	0	1	Low-quality	Genome-fragment	6.33	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_74489	826	No	NA	2	0	0	Low-quality	Genome-fragment	1.56	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_74526	6432	No	NA	12	1	0	Low-quality	Genome-fragment	3.39	HMM-based (lower-bound)	0.0	1.0	
+k141_131273	40349	No	NA	54	24	1	Medium-quality	Genome-fragment	66.86	AAI-based (high-confidence)	0.0	1.0	
+k141_131274	744	No	NA	1	1	0	Low-quality	Genome-fragment	1.8	AAI-based (medium-confidence)	0.0	1.0	
+k141_131311	367	No	NA	1	1	0	Low-quality	Genome-fragment	0.55	HMM-based (lower-bound)	0.0	1.0	
+k141_131376	3613	No	NA	2	0	1	Low-quality	Genome-fragment	3.39	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_74727	1207	No	NA	1	1	0	Low-quality	Genome-fragment	2.56	AAI-based (high-confidence)	0.0	1.0	
+k141_16209	1056	No	NA	2	2	0	Low-quality	Genome-fragment	1.31	HMM-based (lower-bound)	0.0	1.0	
+k141_131382	12796	No	NA	22	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_16271	308	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_16373	3404	Yes	1665	7	1	2	Low-quality	Genome-fragment	4.22	AAI-based (medium-confidence)	51.09	1.0	
+k141_16412	47775	No	NA	74	19	0	Medium-quality	Genome-fragment	88.11	AAI-based (high-confidence)	0.0	1.0	
+k141_16431	327	No	NA	1	1	0	Low-quality	Genome-fragment	0.5	HMM-based (lower-bound)	0.0	1.0	
+k141_131552	496	No	NA	1	1	0	Low-quality	Genome-fragment	0.69	AAI-based (medium-confidence)	0.0	1.0	
+k141_131621	3807	No	NA	5	2	0	Low-quality	Genome-fragment	9.68	AAI-based (high-confidence)	0.0	1.0	
+k141_16488	2812	No	NA	5	1	0	Low-quality	Genome-fragment	7.41	AAI-based (medium-confidence)	0.0	1.0	
+k141_16492	732	No	NA	1	1	0	Low-quality	Genome-fragment	1.86	AAI-based (high-confidence)	0.0	1.0	
+k141_16656	509	No	NA	1	0	0	Low-quality	Genome-fragment	1.04	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_74945	624	No	NA	1	1	0	Low-quality	Genome-fragment	1.93	AAI-based (high-confidence)	0.0	1.0	
+k141_16693	1033	No	NA	3	0	0	Low-quality	Genome-fragment	1.81	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_16725	1273	No	NA	2	1	0	Low-quality	Genome-fragment	2.8	AAI-based (high-confidence)	0.0	1.0	
+k141_75042	333	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_75118	429	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_16864	6939	Yes	5328	8	1	1	Low-quality	Genome-fragment	4.9	AAI-based (high-confidence)	23.22	1.0	
+k141_131850	1366	No	NA	2	0	0	Low-quality	Genome-fragment	2.61	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_75204	1151	No	NA	3	3	0	Low-quality	Genome-fragment	2.64	AAI-based (high-confidence)	0.0	1.0	
+k141_131939	4147	No	NA	5	3	0	Low-quality	Genome-fragment	3.97	AAI-based (high-confidence)	0.0	1.0	
+k141_132023	21496	No	NA	32	9	2	Medium-quality	Genome-fragment	60.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_16936	1797	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_75304	2094	No	NA	4	0	0	Low-quality	Genome-fragment	4.75	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_16967	419	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_17010	5593	No	NA	8	1	0	Low-quality	Genome-fragment	8.37	HMM-based (lower-bound)	0.0	1.0	
+k141_132313	2584	No	NA	2	1	0	Low-quality	Genome-fragment	4.83	AAI-based (high-confidence)	0.0	1.0	
+k141_75345	200417	No	NA	244	1	16	Medium-quality	Genome-fragment	71.6	HMM-based (lower-bound)	0.0	1.0	
+k141_75346	5215	No	NA	6	0	5	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_132370	3840	No	NA	5	0	0	Low-quality	Genome-fragment	6.06	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_17129	671	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_75402	646	No	NA	1	1	0	Low-quality	Genome-fragment	1.29	AAI-based (high-confidence)	0.0	1.0	
+k141_75475	542	No	NA	1	1	0	Low-quality	Genome-fragment	1.14	HMM-based (lower-bound)	0.0	1.0	
+k141_17178	771	No	NA	1	1	0	Low-quality	Genome-fragment	1.71	AAI-based (high-confidence)	0.0	1.0	
+k141_17185	2561	No	NA	3	0	0	Low-quality	Genome-fragment	3.93	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_17194	748	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_132558	27753	No	NA	29	1	7	Low-quality	Genome-fragment	17.41	HMM-based (lower-bound)	0.0	1.0	
+k141_132565	1145	No	NA	3	1	0	Low-quality	Genome-fragment	2.28	AAI-based (medium-confidence)	0.0	1.0	
+k141_132643	528	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_132658	2251	No	NA	4	0	0	Low-quality	Genome-fragment	2.8	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_17374	545	No	NA	2	0	0	Low-quality	Genome-fragment	1.4	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_132730	14927	Yes	11724	18	9	3	Low-quality	Genome-fragment	31.01	AAI-based (medium-confidence)	21.46	1.0	
+k141_75777	6919	No	NA	6	0	5	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_17383	556	No	NA	1	1	0	Low-quality	Genome-fragment	0.91	HMM-based (lower-bound)	0.0	1.0	
+k141_132880	13272	No	NA	18	2	1	Low-quality	Genome-fragment	22.91	AAI-based (medium-confidence)	0.0	1.0	
+k141_132909	625	No	NA	3	1	0	Low-quality	Genome-fragment	1.47	AAI-based (high-confidence)	0.0	1.0	
+k141_75901	4223	No	NA	5	0	1	Low-quality	Genome-fragment	3.87	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_132942	6228	No	NA	5	0	0	Low-quality	Genome-fragment	4.13	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_17650	2701	No	NA	6	0	0	Low-quality	Genome-fragment	2.59	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_17706	663	No	NA	1	1	0	Low-quality	Genome-fragment	1.03	HMM-based (lower-bound)	0.0	1.0	
+k141_133013	855	No	NA	2	1	0	Low-quality	Genome-fragment	1.29	HMM-based (lower-bound)	0.0	1.0	
+k141_17751	4817	No	NA	11	0	0	Low-quality	Genome-fragment	7.42	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_76286	720	No	NA	2	0	0	Low-quality	Genome-fragment	1.53	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_18127	866	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_18240	8949	No	NA	11	3	1	Low-quality	Genome-fragment	20.02	AAI-based (high-confidence)	0.0	1.0	
+k141_18261	2468	No	NA	3	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_76439	2617	No	NA	6	1	0	Low-quality	Genome-fragment	1.0	HMM-based (lower-bound)	0.0	1.0	
+k141_18305	13963	No	NA	22	8	0	Low-quality	Genome-fragment	33.36	AAI-based (high-confidence)	0.0	1.0	
+k141_18333	2736	No	NA	5	0	0	Low-quality	Genome-fragment	4.7	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_18405	5157	No	NA	8	3	0	Low-quality	Genome-fragment	12.96	AAI-based (high-confidence)	0.0	1.0	
+k141_18469	1641	No	NA	2	2	0	Low-quality	Genome-fragment	2.55	AAI-based (medium-confidence)	0.0	1.0	
+k141_18518	479	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_133646	1322	No	NA	1	0	0	Low-quality	Genome-fragment	3.56	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_133655	2573	No	NA	6	1	0	Low-quality	Genome-fragment	6.91	AAI-based (high-confidence)	0.0	1.0	
+k141_18554	559	No	NA	2	2	0	Low-quality	Genome-fragment	1.58	AAI-based (high-confidence)	0.0	1.0	
+k141_133704	1411	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_133715	2625	No	NA	6	0	0	Low-quality	Genome-fragment	2.51	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_76565	5256	No	NA	11	3	0	Low-quality	Genome-fragment	7.96	HMM-based (lower-bound)	0.0	1.0	
+k141_18592	1080	No	NA	2	2	0	Low-quality	Genome-fragment	1.33	HMM-based (lower-bound)	0.0	1.0	
+k141_18612	1110	No	NA	1	1	0	Low-quality	Genome-fragment	2.59	AAI-based (medium-confidence)	0.0	1.0	
+k141_18623	3832	No	NA	10	1	0	Low-quality	Genome-fragment	11.31	AAI-based (high-confidence)	0.0	1.0	
+k141_18654	1067	No	NA	3	1	0	Low-quality	Genome-fragment	2.61	AAI-based (medium-confidence)	0.0	1.0	
+k141_76645	8324	No	NA	13	0	1	Low-quality	Genome-fragment	7.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_133914	1119	No	NA	3	0	0	Low-quality	Genome-fragment	3.1	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_134031	1296	No	NA	3	1	0	Low-quality	Genome-fragment	2.81	AAI-based (high-confidence)	0.0	1.0	
+k141_76779	732	No	NA	3	0	0	Low-quality	Genome-fragment	1.34	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_76800	2229	No	NA	4	1	0	Low-quality	Genome-fragment	4.08	AAI-based (high-confidence)	0.0	1.0	
+k141_18724	1960	No	NA	3	2	0	Low-quality	Genome-fragment	3.15	HMM-based (lower-bound)	0.0	1.0	
+k141_76810	6268	Yes	3705	9	1	1	Low-quality	Genome-fragment	7.42	HMM-based (lower-bound)	40.89	1.0	
+k141_18772	3214	No	NA	6	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_134195	4304	No	NA	3	0	1	Low-quality	Genome-fragment	4.04	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_18847	2886	No	NA	3	1	0	Low-quality	Genome-fragment	4.65	AAI-based (high-confidence)	0.0	1.0	
+k141_18851	2900	No	NA	3	0	0	Low-quality	Genome-fragment	4.85	AAI-based (high-confidence)	0.0	1.01	no viral genes detected
+k141_18936	410	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_77056	2557	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_134411	2593	No	NA	6	0	0	Low-quality	Genome-fragment	6.39	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_19063	21792	No	NA	29	13	0	Low-quality	Genome-fragment	47.58	AAI-based (high-confidence)	0.0	1.0	
+k141_77089	1522	No	NA	3	2	0	Low-quality	Genome-fragment	4.66	AAI-based (medium-confidence)	0.0	1.0	
+k141_19087	2101	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_77134	8071	No	NA	13	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_19116	8507	No	NA	13	5	0	Low-quality	Genome-fragment	19.58	AAI-based (high-confidence)	0.0	1.0	
+k141_19149	2919	No	NA	7	0	0	Low-quality	Genome-fragment	2.79	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_19194	481	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_19231	13077	Yes	2112	9	1	6	Low-quality	Genome-fragment	1.13	AAI-based (high-confidence)	83.85	1.0	
+k141_134629	972	No	NA	2	1	0	Low-quality	Genome-fragment	2.94	AAI-based (high-confidence)	0.0	1.0	
+k141_19340	7367	No	NA	10	1	0	Low-quality	Genome-fragment	11.6	AAI-based (medium-confidence)	0.0	1.0	
+k141_19370	6108	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_77412	3120	No	NA	7	0	0	Low-quality	Genome-fragment	4.38	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_77454	434	No	NA	1	1	0	Low-quality	Genome-fragment	1.2	AAI-based (medium-confidence)	0.0	1.0	
+k141_77462	4175	No	NA	7	3	0	Low-quality	Genome-fragment	9.74	AAI-based (medium-confidence)	0.0	1.0	
+k141_134739	19655	No	NA	19	0	8	Low-quality	Genome-fragment	19.88	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_77522	669	No	NA	1	0	0	Low-quality	Genome-fragment	1.35	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_134851	630	No	NA	1	1	0	Low-quality	Genome-fragment	0.38	HMM-based (lower-bound)	0.0	1.0	
+k141_77610	10596	No	NA	16	10	0	Low-quality	Genome-fragment	22.28	AAI-based (high-confidence)	0.0	1.0	
+k141_19646	650	No	NA	3	2	0	Low-quality	Genome-fragment	1.44	AAI-based (high-confidence)	0.0	1.0	
+k141_19678	3770	No	NA	4	0	0	Low-quality	Genome-fragment	5.77	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_19786	479	No	NA	2	1	0	Low-quality	Genome-fragment	1.13	AAI-based (high-confidence)	0.0	1.0	
+k141_134945	2491	No	NA	2	2	0	Low-quality	Genome-fragment	4.15	AAI-based (high-confidence)	0.0	1.0	
+k141_77798	10370	No	NA	19	2	2	Low-quality	Genome-fragment	24.51	AAI-based (medium-confidence)	0.0	1.0	
+k141_20018	430	No	NA	1	1	0	Low-quality	Genome-fragment	1.01	HMM-based (lower-bound)	0.0	1.0	
+k141_135098	6194	No	NA	6	0	0	Low-quality	Genome-fragment	8.23	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_77876	863	No	NA	2	0	0	Low-quality	Genome-fragment	2.04	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_135122	46749	No	NA	72	22	2	High-quality	High-quality	99.32	AAI-based (high-confidence)	0.0	1.0	
+k141_20192	3355	No	NA	3	0	0	Low-quality	Genome-fragment	7.64	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_78097	465	No	NA	2	1	0	Low-quality	Genome-fragment	1.06	AAI-based (high-confidence)	0.0	1.0	
+k141_78113	762	No	NA	1	1	0	Low-quality	Genome-fragment	1.26	HMM-based (lower-bound)	0.0	1.0	
+k141_78127	5653	No	NA	9	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_78255	3294	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_135601	448	No	NA	1	1	0	Low-quality	Genome-fragment	0.53	HMM-based (lower-bound)	0.0	1.0	
+k141_20399	657	No	NA	2	0	0	Low-quality	Genome-fragment	2.5	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_135634	443	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_20480	3791	No	NA	3	0	1	Low-quality	Genome-fragment	3.54	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_135771	2387	No	NA	3	1	0	Low-quality	Genome-fragment	5.03	AAI-based (high-confidence)	0.0	1.0	
+k141_136006	596	No	NA	2	2	0	Low-quality	Genome-fragment	1.26	AAI-based (medium-confidence)	0.0	1.0	
+k141_78548	789	No	NA	2	1	0	Low-quality	Genome-fragment	1.23	AAI-based (high-confidence)	0.0	1.0	
+k141_20781	2847	No	NA	5	2	0	Low-quality	Genome-fragment	3.4	AAI-based (medium-confidence)	0.0	1.0	
+k141_20810	3923	No	NA	6	1	0	Low-quality	Genome-fragment	6.74	AAI-based (high-confidence)	0.0	1.0	
+k141_20844	391	No	NA	1	0	0	Low-quality	Genome-fragment	0.86	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_136108	7015	No	NA	7	0	0	Low-quality	Genome-fragment	18.05	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_21051	325	No	NA	1	0	0	Low-quality	Genome-fragment	0.57	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_136230	4016	No	NA	8	6	0	Low-quality	Genome-fragment	8.61	AAI-based (medium-confidence)	0.0	1.0	
+k141_78879	655	No	NA	2	1	0	Low-quality	Genome-fragment	1.61	AAI-based (high-confidence)	0.0	1.0	
+k141_78949	707	No	NA	1	1	0	Low-quality	Genome-fragment	0.49	HMM-based (lower-bound)	0.0	1.0	
+k141_78955	762	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_21167	3093	No	NA	5	1	0	Low-quality	Genome-fragment	5.79	AAI-based (high-confidence)	0.0	1.0	
+k141_79020	3499	No	NA	6	2	0	Low-quality	Genome-fragment	5.94	AAI-based (medium-confidence)	0.0	1.0	
+k141_79048	2502	No	NA	3	2	0	Low-quality	Genome-fragment	6.6	AAI-based (high-confidence)	0.0	1.0	
+k141_136330	1895	No	NA	3	2	0	Low-quality	Genome-fragment	5.01	AAI-based (high-confidence)	0.0	1.0	
+k141_79061	26160	No	NA	40	3	3	Low-quality	Genome-fragment	16.47	HMM-based (lower-bound)	0.0	1.01	
+k141_79100	483	No	NA	1	0	0	Low-quality	Genome-fragment	1.17	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_79106	3835	Yes	2317	8	1	1	Low-quality	Genome-fragment	0.61	HMM-based (lower-bound)	39.58	1.0	
+k141_21292	574	No	NA	1	1	0	Low-quality	Genome-fragment	0.68	HMM-based (lower-bound)	0.0	1.0	
+k141_136423	547	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_79161	5079	No	NA	6	0	2	Low-quality	Genome-fragment	9.34	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_136450	2669	No	NA	4	1	0	Low-quality	Genome-fragment	5.17	AAI-based (high-confidence)	0.0	1.0	
+k141_136542	6376	No	NA	7	0	5	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_21419	534	No	NA	1	1	0	Low-quality	Genome-fragment	1.65	AAI-based (high-confidence)	0.0	1.0	
+k141_136580	3093	No	NA	3	0	1	Low-quality	Genome-fragment	5.88	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_79429	645	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_21495	3819	No	NA	1	0	1	Low-quality	Genome-fragment	1.6	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_136748	880	No	NA	3	0	0	Low-quality	Genome-fragment	1.37	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_79541	4511	No	NA	6	0	1	Low-quality	Genome-fragment	2.16	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_136851	1266	No	NA	2	0	0	Low-quality	Genome-fragment	3.01	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_136871	11446	No	NA	12	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected
+k141_136884	1371	No	NA	4	3	0	Low-quality	Genome-fragment	3.48	AAI-based (medium-confidence)	0.0	1.0	
+k141_136943	2825	No	NA	7	0	0	Low-quality	Genome-fragment	6.06	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_79674	499	No	NA	2	2	0	Low-quality	Genome-fragment	1.65	AAI-based (high-confidence)	0.0	1.0	
+k141_79678	2092	No	NA	7	7	0	Low-quality	Genome-fragment	6.89	AAI-based (high-confidence)	0.0	1.0	
+k141_79743	2489	No	NA	3	0	0	Low-quality	Genome-fragment	4.28	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_137028	558	No	NA	2	0	0	Low-quality	Genome-fragment	1.23	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_79894	3981	No	NA	6	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_79902	2915	No	NA	6	1	0	Low-quality	Genome-fragment	8.62	AAI-based (high-confidence)	0.0	1.0	
+k141_79913	3308	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_79959	5211	No	NA	8	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_137156	18694	No	NA	31	11	2	Low-quality	Genome-fragment	49.38	AAI-based (medium-confidence)	0.0	1.0	
+k141_80097	428	No	NA	1	1	0	Low-quality	Genome-fragment	1.34	AAI-based (high-confidence)	0.0	1.0	
+k141_80102	4653	No	NA	5	0	0	Low-quality	Genome-fragment	7.05	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_80104	2995	No	NA	5	0	0	Low-quality	Genome-fragment	4.9	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_137252	2558	No	NA	3	0	0	Low-quality	Genome-fragment	2.36	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_137256	6945	No	NA	8	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_80197	3763	No	NA	5	1	0	Low-quality	Genome-fragment	8.92	AAI-based (high-confidence)	0.0	1.0	
+k141_80240	510	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_137411	1391	No	NA	2	0	0	Low-quality	Genome-fragment	2.19	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_22311	7160	Yes	3875	8	1	1	Low-quality	Genome-fragment	2.43	HMM-based (lower-bound)	45.88	1.0	
+k141_80361	225	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_80362	322	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_80434	3691	No	NA	8	0	1	Low-quality	Genome-fragment	8.62	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_137708	309	No	NA	1	1	0	Low-quality	Genome-fragment	0.86	AAI-based (high-confidence)	0.0	1.0	
+k141_137728	965	No	NA	2	2	0	Low-quality	Genome-fragment	2.25	AAI-based (high-confidence)	0.0	1.0	
+k141_137736	960	No	NA	2	2	0	Low-quality	Genome-fragment	2.7	AAI-based (high-confidence)	0.0	1.0	
+k141_137754	634	No	NA	1	1	0	Low-quality	Genome-fragment	1.44	AAI-based (high-confidence)	0.0	1.0	
+k141_137836	340	No	NA	1	0	0	Low-quality	Genome-fragment	0.48	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_22594	617	No	NA	2	1	0	Low-quality	Genome-fragment	0.73	HMM-based (lower-bound)	0.0	1.0	
+k141_80578	558	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_22704	714	No	NA	2	2	0	Low-quality	Genome-fragment	1.4	AAI-based (high-confidence)	0.0	1.0	
+k141_22730	1067	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_138008	2829	No	NA	4	3	0	Low-quality	Genome-fragment	2.86	AAI-based (high-confidence)	0.0	1.0	
+k141_22830	1972	No	NA	2	2	0	Low-quality	Genome-fragment	5.34	AAI-based (high-confidence)	0.0	1.0	
+k141_138114	3012	No	NA	4	1	0	Low-quality	Genome-fragment	1.9	HMM-based (lower-bound)	0.0	1.0	
+k141_138159	638	No	NA	2	1	0	Low-quality	Genome-fragment	0.81	AAI-based (medium-confidence)	0.0	1.0	
+k141_138207	5690	No	NA	6	1	0	Low-quality	Genome-fragment	8.5	HMM-based (lower-bound)	0.0	1.0	
+k141_80755	3448	No	NA	6	6	0	Low-quality	Genome-fragment	5.53	AAI-based (high-confidence)	0.0	1.0	
+k141_80757	7585	No	NA	11	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_138270	5126	No	NA	7	2	0	Low-quality	Genome-fragment	12.14	AAI-based (high-confidence)	0.0	1.0	
+k141_138389	903	No	NA	2	1	0	Low-quality	Genome-fragment	2.11	AAI-based (medium-confidence)	0.0	1.0	
+k141_138390	225	No	NA	1	1	0	Low-quality	Genome-fragment	0.28	HMM-based (lower-bound)	0.0	1.0	
+k141_23023	1134	No	NA	3	2	0	Low-quality	Genome-fragment	2.53	AAI-based (high-confidence)	0.0	1.0	
+k141_80952	1956	No	NA	4	0	0	Low-quality	Genome-fragment	4.44	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_23108	1817	No	NA	5	0	0	Low-quality	Genome-fragment	3.72	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_138550	1961	No	NA	2	2	0	Low-quality	Genome-fragment	4.63	AAI-based (high-confidence)	0.0	1.0	
+k141_23254	6253	No	NA	13	1	0	Low-quality	Genome-fragment	3.76	AAI-based (high-confidence)	0.0	1.0	
+k141_81099	5285	Yes	1588	5	1	2	Low-quality	Genome-fragment	1.84	HMM-based (lower-bound)	69.95	1.0	
+k141_81173	3322	Yes	1830	9	1	1	Low-quality	Genome-fragment	2.27	AAI-based (high-confidence)	44.91	1.0	
+k141_23441	922	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_138812	7257	No	NA	15	4	0	Low-quality	Genome-fragment	18.83	AAI-based (medium-confidence)	0.0	1.0	
+k141_138904	497	No	NA	1	0	0	Low-quality	Genome-fragment	0.75	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_138913	1524	No	NA	4	2	0	Low-quality	Genome-fragment	2.41	HMM-based (lower-bound)	0.0	1.0	
+k141_23538	427	No	NA	1	1	0	Low-quality	Genome-fragment	0.35	HMM-based (lower-bound)	0.0	1.0	
+k141_138933	2739	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_81516	491	No	NA	1	1	0	Low-quality	Genome-fragment	0.91	HMM-based (lower-bound)	0.0	1.0	
+k141_81525	484	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_81526	476	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_81539	7530	No	NA	7	1	0	Low-quality	Genome-fragment	17.25	AAI-based (medium-confidence)	0.0	1.01	
+k141_23627	1219	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_23767	6520	No	NA	10	7	0	Low-quality	Genome-fragment	9.25	AAI-based (high-confidence)	0.0	1.0	
+k141_139034	768	No	NA	1	1	0	Low-quality	Genome-fragment	1.65	AAI-based (high-confidence)	0.0	1.0	
+k141_139048	3127	No	NA	7	3	0	Low-quality	Genome-fragment	6.81	AAI-based (high-confidence)	0.0	1.0	
+k141_139069	968	No	NA	1	1	0	Low-quality	Genome-fragment	2.12	AAI-based (high-confidence)	0.0	1.0	
+k141_139120	2029	No	NA	2	1	0	Low-quality	Genome-fragment	1.97	HMM-based (lower-bound)	0.0	1.02	
+k141_139138	648	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_23881	937	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_81949	3184	No	NA	3	1	0	Low-quality	Genome-fragment	6.68	AAI-based (high-confidence)	0.0	1.0	
+k141_81951	4490	No	NA	7	3	0	Low-quality	Genome-fragment	35.11	AAI-based (high-confidence)	0.0	1.0	
+k141_23892	27633	No	NA	22	0	8	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_139525	412	No	NA	1	1	0	Low-quality	Genome-fragment	0.66	AAI-based (high-confidence)	0.0	1.0	
+k141_24148	614	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_139576	4850	No	NA	9	4	0	Low-quality	Genome-fragment	7.66	HMM-based (lower-bound)	0.0	1.0	
+k141_139607	604	No	NA	2	1	0	Low-quality	Genome-fragment	0.37	HMM-based (lower-bound)	0.0	1.0	
+k141_82303	4378	No	NA	12	2	0	Low-quality	Genome-fragment	8.73	AAI-based (high-confidence)	0.0	1.0	
+k141_82342	373	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_82405	6015	No	NA	12	1	0	Low-quality	Genome-fragment	12.96	AAI-based (high-confidence)	0.0	1.0	
+k141_82415	353	No	NA	2	1	0	Low-quality	Genome-fragment	0.62	AAI-based (high-confidence)	0.0	1.0	
+k141_24331	22087	No	NA	35	16	0	Medium-quality	Genome-fragment	61.37	AAI-based (high-confidence)	0.0	1.0	
+k141_139882	761	No	NA	2	2	0	Low-quality	Genome-fragment	0.94	HMM-based (lower-bound)	0.0	1.0	
+k141_24532	3141	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_82834	4645	No	NA	9	3	0	Low-quality	Genome-fragment	5.7	HMM-based (lower-bound)	0.0	1.0	
+k141_82885	2912	No	NA	5	0	0	Low-quality	Genome-fragment	1.92	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_24627	343	No	NA	1	1	0	Low-quality	Genome-fragment	0.48	HMM-based (lower-bound)	0.0	1.0	
+k141_24658	668	No	NA	1	1	0	Low-quality	Genome-fragment	1.49	HMM-based (lower-bound)	0.0	1.0	
+k141_82970	585	No	NA	2	1	0	Low-quality	Genome-fragment	1.18	AAI-based (medium-confidence)	0.0	1.0	
+k141_140212	729	No	NA	2	1	0	Low-quality	Genome-fragment	1.6	AAI-based (high-confidence)	0.0	1.0	
+k141_24729	4055	No	NA	8	0	0	Low-quality	Genome-fragment	7.55	AAI-based (high-confidence)	0.0	1.01	no viral genes detected
+k141_140242	1269	No	NA	3	1	0	Low-quality	Genome-fragment	0.77	HMM-based (lower-bound)	0.0	1.0	
+k141_140243	41642	No	NA	56	19	3	Medium-quality	Genome-fragment	88.87	AAI-based (high-confidence)	0.0	1.0	
+k141_140314	538	No	NA	1	1	0	Low-quality	Genome-fragment	1.49	AAI-based (medium-confidence)	0.0	1.0	
+k141_83150	546	No	NA	1	1	0	Low-quality	Genome-fragment	1.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_24894	1076	No	NA	2	2	0	Low-quality	Genome-fragment	2.87	AAI-based (high-confidence)	0.0	1.0	
+k141_24919	514	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_25016	3478	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_140566	16232	No	NA	18	10	0	Low-quality	Genome-fragment	38.21	AAI-based (high-confidence)	0.0	1.0	
+k141_25034	12426	No	NA	20	0	3	Low-quality	Genome-fragment	29.01	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_83374	3133	No	NA	7	1	0	Low-quality	Genome-fragment	4.29	AAI-based (high-confidence)	0.0	1.0	
+k141_25080	1285	No	NA	2	2	0	Low-quality	Genome-fragment	1.53	AAI-based (high-confidence)	0.0	1.0	
+k141_83427	602	No	NA	1	0	0	Low-quality	Genome-fragment	1.3	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_25163	354	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_25196	11542	No	NA	12	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_140842	4353	No	NA	5	0	0	Low-quality	Genome-fragment	7.24	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_25297	7461	No	NA	10	0	0	Low-quality	Genome-fragment	16.77	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_25406	365	No	NA	1	1	0	Low-quality	Genome-fragment	0.3	HMM-based (lower-bound)	0.0	1.0	
+k141_140962	657	No	NA	2	0	0	Low-quality	Genome-fragment	1.73	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_25461	9767	No	NA	10	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_141016	4358	No	NA	4	1	0	Low-quality	Genome-fragment	3.97	HMM-based (lower-bound)	0.0	1.0	
+k141_141108	578	No	NA	1	1	0	Low-quality	Genome-fragment	0.86	HMM-based (lower-bound)	0.0	1.0	
+k141_141175	358	No	NA	2	0	0	Low-quality	Genome-fragment	0.77	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_25653	574	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_141334	604	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_83873	445	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_83877	1127	No	NA	3	1	0	Low-quality	Genome-fragment	2.58	AAI-based (high-confidence)	0.0	1.0	
+k141_141375	138407	No	NA	179	27	5	High-quality	High-quality	97.75	AAI-based (high-confidence)	0.0	1.0	
+k141_83995	1299	No	NA	1	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_84010	4034	No	NA	4	0	0	Low-quality	Genome-fragment	7.38	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_26006	2892	No	NA	3	1	0	Low-quality	Genome-fragment	1.41	HMM-based (lower-bound)	0.0	1.0	
+k141_84195	1123	No	NA	2	1	0	Low-quality	Genome-fragment	1.08	AAI-based (medium-confidence)	0.0	1.0	
+k141_84231	4584	No	NA	7	0	1	Low-quality	Genome-fragment	8.82	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_141718	7365	No	NA	14	0	1	Low-quality	Genome-fragment	19.01	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_141743	3352	No	NA	5	1	0	Low-quality	Genome-fragment	5.64	AAI-based (high-confidence)	0.0	1.0	
+k141_84293	1584	No	NA	2	2	0	Low-quality	Genome-fragment	1.81	AAI-based (high-confidence)	0.0	1.0	
+k141_26192	384	No	NA	1	1	0	Low-quality	Genome-fragment	0.97	HMM-based (lower-bound)	0.0	1.0	
+k141_141805	2252	No	NA	5	0	0	Low-quality	Genome-fragment	3.17	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_26207	1588	No	NA	3	0	0	Low-quality	Genome-fragment	3.38	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_141919	25384	No	NA	33	16	0	Medium-quality	Genome-fragment	51.15	AAI-based (medium-confidence)	0.0	1.0	
+k141_84430	3566	No	NA	5	0	3	Low-quality	Genome-fragment	2.91	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_142036	903	No	NA	2	1	0	Low-quality	Genome-fragment	1.12	AAI-based (high-confidence)	0.0	1.0	
+k141_84504	595	No	NA	3	0	0	Low-quality	Genome-fragment	0.62	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_142052	2921	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_84517	1450	No	NA	1	0	0	Low-quality	Genome-fragment	3.52	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_84544	450	No	NA	2	1	0	Low-quality	Genome-fragment	0.92	AAI-based (high-confidence)	0.0	1.0	
+k141_26469	2815	No	NA	3	1	0	Low-quality	Genome-fragment	8.13	AAI-based (high-confidence)	0.0	1.0	
+k141_26518	2833	No	NA	6	1	0	Low-quality	Genome-fragment	1.71	HMM-based (lower-bound)	0.0	1.0	
+k141_142172	1544	No	NA	1	1	0	Low-quality	Genome-fragment	4.14	AAI-based (medium-confidence)	0.0	1.0	
+k141_142195	5084	No	NA	6	3	0	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+k141_142316	1462	No	NA	1	1	0	Low-quality	Genome-fragment	3.41	AAI-based (high-confidence)	0.0	1.0	
+k141_142332	2075	No	NA	3	2	0	Low-quality	Genome-fragment	2.67	HMM-based (lower-bound)	0.0	1.0	
+k141_84779	7245	No	NA	9	3	0	Low-quality	Genome-fragment	10.16	AAI-based (high-confidence)	0.0	1.0	
+k141_142348	2057	No	NA	4	0	0	Low-quality	Genome-fragment	3.33	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_26597	639	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_142516	8949	No	NA	14	2	1	Low-quality	Genome-fragment	5.94	AAI-based (high-confidence)	0.0	1.0	
+k141_26608	1014	No	NA	2	1	0	Low-quality	Genome-fragment	1.88	HMM-based (lower-bound)	0.0	1.0	
+k141_84942	2573	No	NA	5	0	0	Low-quality	Genome-fragment	5.24	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_84950	2532	No	NA	5	0	0	Low-quality	Genome-fragment	3.68	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_84971	1046	No	NA	2	1	0	Low-quality	Genome-fragment	1.09	AAI-based (medium-confidence)	0.0	1.0	
+k141_85008	593	No	NA	1	1	0	Low-quality	Genome-fragment	1.37	AAI-based (high-confidence)	0.0	1.0	
+k141_142732	1299	No	NA	2	2	0	Low-quality	Genome-fragment	2.95	AAI-based (medium-confidence)	0.0	1.0	
+k141_85027	4871	No	NA	3	1	0	Low-quality	Genome-fragment	3.22	AAI-based (high-confidence)	0.0	1.0	
+k141_26671	2061	No	NA	5	2	0	Low-quality	Genome-fragment	5.92	AAI-based (high-confidence)	0.0	1.0	
+k141_85041	3186	No	NA	5	0	0	Low-quality	Genome-fragment	4.51	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_85044	584	No	NA	2	1	0	Low-quality	Genome-fragment	1.29	AAI-based (medium-confidence)	0.0	1.0	
+k141_85055	1883	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_85066	405	No	NA	1	0	0	Low-quality	Genome-fragment	1.05	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_26764	2050	No	NA	4	3	0	Low-quality	Genome-fragment	2.68	AAI-based (high-confidence)	0.0	1.0	
+k141_142764	3633	No	NA	8	3	0	Low-quality	Genome-fragment	9.04	AAI-based (high-confidence)	0.0	1.0	
+k141_142781	430	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_142856	2718	No	NA	3	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_85278	1351	No	NA	3	0	0	Low-quality	Genome-fragment	3.77	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_142890	5169	No	NA	8	0	1	Low-quality	Genome-fragment	11.28	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_85473	19495	No	NA	39	5	0	Low-quality	Genome-fragment	24.25	AAI-based (high-confidence)	0.0	1.0	
+k141_27210	7728	No	NA	18	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_27237	700	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_85652	680	No	NA	1	1	0	Low-quality	Genome-fragment	1.57	AAI-based (high-confidence)	0.0	1.0	
+k141_85664	2469	No	NA	3	3	0	Low-quality	Genome-fragment	5.34	AAI-based (high-confidence)	0.0	1.0	
+k141_27437	3192	No	NA	2	2	0	Low-quality	Genome-fragment	4.91	AAI-based (high-confidence)	0.0	1.0	
+k141_85856	686	No	NA	1	0	0	Low-quality	Genome-fragment	1.27	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_85914	211	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_143564	3322	No	NA	4	1	0	Low-quality	Genome-fragment	2.19	AAI-based (high-confidence)	0.0	1.0	
+k141_143613	308	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_86052	2888	No	NA	3	2	0	Low-quality	Genome-fragment	7.81	AAI-based (medium-confidence)	0.0	1.0	
+k141_86103	3655	No	NA	1	0	0	Low-quality	Genome-fragment	3.53	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_27703	440	No	NA	2	0	0	Low-quality	Genome-fragment	0.76	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_86168	591	No	NA	2	1	0	Low-quality	Genome-fragment	0.88	HMM-based (lower-bound)	0.0	1.0	
+k141_27790	2797	No	NA	3	1	0	Low-quality	Genome-fragment	5.79	AAI-based (high-confidence)	0.0	1.0	
+k141_27840	4656	No	NA	10	4	0	Low-quality	Genome-fragment	7.48	AAI-based (high-confidence)	0.0	1.0	
+k141_86286	7724	No	NA	10	0	1	Low-quality	Genome-fragment	8.22	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_27879	4456	No	NA	5	5	0	Low-quality	Genome-fragment	14.68	AAI-based (high-confidence)	0.0	1.0	
+k141_86401	5727	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_27952	922	No	NA	2	1	0	Low-quality	Genome-fragment	1.39	HMM-based (lower-bound)	0.0	1.0	
+k141_27958	3635	No	NA	8	2	0	Low-quality	Genome-fragment	7.72	AAI-based (high-confidence)	0.0	1.0	
+k141_28013	501	No	NA	1	1	0	Low-quality	Genome-fragment	0.89	AAI-based (medium-confidence)	0.0	1.0	
+k141_143950	548	No	NA	2	0	0	Low-quality	Genome-fragment	1.28	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_86742	1601	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_86770	2933	No	NA	5	0	0	Low-quality	Genome-fragment	1.91	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_28295	9780	No	NA	18	2	1	Low-quality	Genome-fragment	16.77	AAI-based (high-confidence)	0.0	1.0	
+k141_28354	13289	No	NA	9	1	1	Low-quality	Genome-fragment	20.32	AAI-based (medium-confidence)	0.0	1.0	
+k141_28440	34990	Yes	28036	50	15	4	Medium-quality	Genome-fragment	76.24	AAI-based (high-confidence)	19.87	1.0	
+k141_86990	2876	No	NA	7	1	0	Low-quality	Genome-fragment	6.05	AAI-based (high-confidence)	0.0	1.0	
+k141_144308	39593	No	NA	57	23	1	High-quality	High-quality	92.53	AAI-based (high-confidence)	0.0	1.0	
+k141_144339	6738	No	NA	10	3	1	Low-quality	Genome-fragment	8.38	AAI-based (high-confidence)	0.0	1.0	
+k141_144440	3229	Yes	2698	10	2	1	Low-quality	Genome-fragment	1.72	HMM-based (lower-bound)	16.44	1.0	
+k141_87120	10200	No	NA	18	5	0	Low-quality	Genome-fragment	25.16	AAI-based (high-confidence)	0.0	1.0	
+k141_87147	12302	No	NA	14	0	8	Low-quality	Genome-fragment	5.44	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_28794	3129	No	NA	1	1	0	Low-quality	Genome-fragment	6.94	AAI-based (high-confidence)	0.0	1.0	
+k141_28799	1950	No	NA	5	1	0	Low-quality	Genome-fragment	3.2	AAI-based (high-confidence)	0.0	1.0	
+k141_28816	883	No	NA	1	1	0	Low-quality	Genome-fragment	2.24	AAI-based (medium-confidence)	0.0	1.0	
+k141_144505	356948	No	NA	363	17	36	High-quality	High-quality	98.19	HMM-based (lower-bound)	0.0	1.0	
+k141_28849	363	No	NA	1	0	0	Low-quality	Genome-fragment	0.54	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_28911	2740	No	NA	9	0	0	Low-quality	Genome-fragment	4.41	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_87340	23035	No	NA	31	5	1	Low-quality	Genome-fragment	32.6	AAI-based (high-confidence)	0.0	1.0	
+k141_29056	1334	No	NA	2	1	0	Low-quality	Genome-fragment	3.43	AAI-based (high-confidence)	0.0	1.0	
+k141_29066	28200	No	NA	21	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_29077	375	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_29126	457	No	NA	1	1	0	Low-quality	Genome-fragment	1.24	AAI-based (high-confidence)	0.0	1.0	
+k141_144641	428	No	NA	1	0	0	Low-quality	Genome-fragment	0.96	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_144674	2486	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_144688	6522	No	NA	8	2	0	Low-quality	Genome-fragment	15.66	AAI-based (high-confidence)	0.0	1.0	
+k141_29173	52488	No	NA	80	19	1	Complete	High-quality	100.0	DTR (high-confidence)	0.0	1.0	
+k141_29189	9507	No	NA	7	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_29202	7010	No	NA	4	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_87640	457	No	NA	2	1	0	Low-quality	Genome-fragment	1.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_144796	3845	No	NA	9	1	0	Low-quality	Genome-fragment	5.45	AAI-based (high-confidence)	0.0	1.0	
+k141_87803	663	No	NA	1	1	0	Low-quality	Genome-fragment	2.0	AAI-based (high-confidence)	0.0	1.0	
+k141_29486	39684	No	NA	51	7	1	Medium-quality	Genome-fragment	81.7	AAI-based (high-confidence)	0.0	1.0	
+k141_29495	10833	No	NA	11	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_145054	776	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_88023	2576	No	NA	3	0	1	Low-quality	Genome-fragment	2.45	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_88041	595	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_88201	985	No	NA	2	1	0	Low-quality	Genome-fragment	2.18	AAI-based (medium-confidence)	0.0	1.0	
+k141_29632	1834	No	NA	5	0	0	Low-quality	Genome-fragment	4.52	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_88316	650	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_88358	3229	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_88377	5625	No	NA	12	6	1	Low-quality	Genome-fragment	7.0	AAI-based (high-confidence)	0.0	1.0	
+k141_88379	19416	Yes	12560	28	2	5	Low-quality	Genome-fragment	7.29	HMM-based (lower-bound)	35.31	1.0	
+k141_145274	454	No	NA	1	1	0	Low-quality	Genome-fragment	0.84	HMM-based (lower-bound)	0.0	1.0	
+k141_29735	4521	No	NA	11	1	0	Low-quality	Genome-fragment	5.53	AAI-based (high-confidence)	0.0	1.0	
+k141_29765	525	No	NA	1	1	0	Low-quality	Genome-fragment	8.31	AAI-based (high-confidence)	0.0	1.0	
+k141_145386	1148	No	NA	1	1	0	Low-quality	Genome-fragment	2.55	AAI-based (high-confidence)	0.0	1.0	
+k141_88581	1558	No	NA	2	0	0	Low-quality	Genome-fragment	3.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_145439	1092	No	NA	3	3	0	Low-quality	Genome-fragment	3.6	AAI-based (high-confidence)	0.0	1.0	
+k141_29896	7757	No	NA	3	0	2	Low-quality	Genome-fragment	3.22	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_88650	2494	No	NA	3	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_145479	6119	No	NA	6	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_29936	2800	No	NA	5	1	0	Low-quality	Genome-fragment	4.37	AAI-based (medium-confidence)	0.0	1.0	
+k141_145552	6318	No	NA	9	1	0	Low-quality	Genome-fragment	4.18	AAI-based (high-confidence)	0.0	1.0	
+k141_30032	6819	No	NA	14	6	0	Low-quality	Genome-fragment	17.2	AAI-based (high-confidence)	0.0	1.0	
+k141_88731	4767	No	NA	9	2	0	Low-quality	Genome-fragment	10.35	AAI-based (high-confidence)	0.0	1.0	
+k141_88738	324	No	NA	1	0	0	Low-quality	Genome-fragment	0.72	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_145752	519	No	NA	2	0	0	Low-quality	Genome-fragment	1.14	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_145776	533	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_88815	871	No	NA	2	2	0	Low-quality	Genome-fragment	1.84	AAI-based (medium-confidence)	0.0	1.0	
+k141_30251	1525	No	NA	3	2	0	Low-quality	Genome-fragment	3.91	AAI-based (high-confidence)	0.0	1.0	
+k141_30268	1573	No	NA	3	0	0	Low-quality	Genome-fragment	4.39	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_145855	343	No	NA	1	1	0	Low-quality	Genome-fragment	0.95	AAI-based (high-confidence)	0.0	1.0	
+k141_145901	3569	No	NA	7	0	0	Low-quality	Genome-fragment	3.3	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_88906	719	No	NA	1	1	0	Low-quality	Genome-fragment	1.79	AAI-based (medium-confidence)	0.0	1.0	
+k141_145918	499	No	NA	2	2	0	Low-quality	Genome-fragment	1.47	AAI-based (high-confidence)	0.0	1.0	
+k141_30357	2080	No	NA	2	2	0	Low-quality	Genome-fragment	5.67	AAI-based (medium-confidence)	0.0	1.0	
+k141_88947	1340	No	NA	2	2	0	Low-quality	Genome-fragment	3.26	AAI-based (high-confidence)	0.0	1.0	
+k141_88960	3677	No	NA	5	1	0	Low-quality	Genome-fragment	6.05	AAI-based (medium-confidence)	0.0	1.0	
+k141_88965	400	No	NA	1	0	0	Low-quality	Genome-fragment	0.4	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_89010	386	No	NA	2	0	0	Low-quality	Genome-fragment	0.99	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_89014	5694	No	NA	4	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_146064	692	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_146109	319	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_30415	416	No	NA	2	1	0	Low-quality	Genome-fragment	1.28	HMM-based (lower-bound)	0.0	1.0	
+k141_30416	1165	No	NA	2	1	0	Low-quality	Genome-fragment	3.84	AAI-based (high-confidence)	0.0	1.0	
+k141_89072	27659	No	NA	32	9	1	Medium-quality	Genome-fragment	55.84	AAI-based (high-confidence)	0.0	1.0	
+k141_30439	506	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_30484	2842	No	NA	4	4	0	Low-quality	Genome-fragment	9.36	AAI-based (high-confidence)	0.0	1.0	
+k141_146326	731	No	NA	1	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_30659	1292	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_89228	3079	No	NA	5	0	2	Low-quality	Genome-fragment	7.16	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_146428	2965	No	NA	3	3	0	Low-quality	Genome-fragment	7.64	AAI-based (high-confidence)	0.0	1.0	
+k141_89282	5041	No	NA	7	1	0	Low-quality	Genome-fragment	4.54	AAI-based (high-confidence)	0.0	1.0	
+k141_30759	560	No	NA	2	1	0	Low-quality	Genome-fragment	1.09	AAI-based (medium-confidence)	0.0	1.0	
+k141_30900	19377	No	NA	18	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_146638	359	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_30978	2196	No	NA	3	0	0	Low-quality	Genome-fragment	2.1	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_89509	2068	No	NA	2	1	0	Low-quality	Genome-fragment	3.25	AAI-based (medium-confidence)	0.0	1.0	
+k141_146679	3207	No	NA	2	0	1	Low-quality	Genome-fragment	1.66	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_146727	2101	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_146765	3200	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_31144	1362	No	NA	3	2	0	Low-quality	Genome-fragment	1.32	AAI-based (high-confidence)	0.0	1.0	
+k141_31182	7489	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_89623	8372	No	NA	4	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_146864	2728	No	NA	9	2	0	Low-quality	Genome-fragment	6.22	AAI-based (high-confidence)	0.0	1.0	
+k141_89718	983	No	NA	2	1	0	Low-quality	Genome-fragment	1.38	HMM-based (lower-bound)	0.0	1.0	
+k141_89896	9072	No	NA	14	2	1	Low-quality	Genome-fragment	11.28	AAI-based (high-confidence)	0.0	1.0	
+k141_89979	2809	No	NA	5	0	0	Low-quality	Genome-fragment	5.84	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_89985	4145	No	NA	6	0	0	Low-quality	Genome-fragment	8.08	AAI-based (high-confidence)	0.0	1.02	no viral genes detected
+k141_90136	623	No	NA	1	0	0	Low-quality	Genome-fragment	1.44	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_31565	392	No	NA	1	0	0	Low-quality	Genome-fragment	6.87	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_147221	2713	No	NA	5	0	0	Low-quality	Genome-fragment	2.99	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_147406	398	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_90515	6305	No	NA	5	0	0	Low-quality	Genome-fragment	9.82	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_31793	12117	No	NA	15	8	0	Low-quality	Genome-fragment	28.71	HMM-based (lower-bound)	0.0	1.0	
+k141_147637	403	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_90687	541	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_32074	914	No	NA	1	1	0	Low-quality	Genome-fragment	1.37	HMM-based (lower-bound)	0.0	1.0	
+k141_32235	680	No	NA	2	1	0	Low-quality	Genome-fragment	0.44	HMM-based (lower-bound)	0.0	1.0	
+k141_32274	421	No	NA	1	1	0	Low-quality	Genome-fragment	1.18	AAI-based (high-confidence)	0.0	1.0	
+k141_32318	1913	No	NA	2	2	0	Low-quality	Genome-fragment	4.18	HMM-based (lower-bound)	0.0	1.0	
+k141_90992	5995	No	NA	8	1	1	Low-quality	Genome-fragment	4.61	HMM-based (lower-bound)	0.0	1.0	
+k141_90993	6380	No	NA	12	0	4	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_32367	2805	No	NA	6	1	0	Low-quality	Genome-fragment	4.24	AAI-based (high-confidence)	0.0	1.0	
+k141_91128	627	No	NA	1	1	0	Low-quality	Genome-fragment	0.91	AAI-based (medium-confidence)	0.0	1.0	
+k141_148031	4819	No	NA	5	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_91179	1853	No	NA	3	0	0	Low-quality	Genome-fragment	1.67	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_32490	6212	No	NA	6	1	0	Low-quality	Genome-fragment	4.12	AAI-based (high-confidence)	0.0	1.0	
+k141_148075	1355	No	NA	4	1	0	Low-quality	Genome-fragment	1.69	AAI-based (medium-confidence)	0.0	1.0	
+k141_148193	916	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_91282	1761	No	NA	2	1	0	Low-quality	Genome-fragment	2.65	HMM-based (lower-bound)	0.0	1.0	
+k141_32641	1632	No	NA	4	3	0	Low-quality	Genome-fragment	4.7	AAI-based (high-confidence)	0.0	1.0	
+k141_32657	1039	No	NA	4	0	0	Low-quality	Genome-fragment	2.66	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_32777	1354	No	NA	2	2	0	Low-quality	Genome-fragment	1.85	HMM-based (lower-bound)	0.0	1.0	
+k141_148377	20605	Yes	17650	30	16	3	Low-quality	Genome-fragment	49.94	AAI-based (high-confidence)	14.34	1.0	
+k141_91587	6574	No	NA	14	2	0	Low-quality	Genome-fragment	11.29	AAI-based (high-confidence)	0.0	1.0	
+k141_148400	961	No	NA	2	0	0	Low-quality	Genome-fragment	2.46	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_91715	2965	No	NA	5	1	0	Low-quality	Genome-fragment	7.68	AAI-based (high-confidence)	0.0	1.02	
+k141_32879	959	No	NA	3	2	0	Low-quality	Genome-fragment	1.99	AAI-based (medium-confidence)	0.0	1.0	
+k141_91788	838	No	NA	2	1	0	Low-quality	Genome-fragment	1.95	AAI-based (high-confidence)	0.0	1.0	
+k141_148608	7086	No	NA	9	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_91899	31292	Yes	28940	36	10	4	Medium-quality	Genome-fragment	50.38	AAI-based (high-confidence)	7.52	1.0	
+k141_148777	4220	No	NA	2	1	0	Low-quality	Genome-fragment	7.26	AAI-based (high-confidence)	0.0	1.0	
+k141_148918	732	No	NA	2	0	0	Low-quality	Genome-fragment	1.51	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_148933	3165	No	NA	5	2	0	Low-quality	Genome-fragment	5.26	AAI-based (high-confidence)	0.0	1.0	
+k141_148938	2637	Yes	1359	7	3	1	Low-quality	Genome-fragment	0.9	AAI-based (high-confidence)	48.46	1.0	
+k141_33109	742	No	NA	2	1	0	Low-quality	Genome-fragment	1.9	AAI-based (high-confidence)	0.0	1.0	
+k141_92171	546	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_92248	2635	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_149203	312	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_33338	573	No	NA	1	1	0	Low-quality	Genome-fragment	0.39	HMM-based (lower-bound)	0.0	1.0	
+k141_149211	712	No	NA	2	1	0	Low-quality	Genome-fragment	2.21	AAI-based (high-confidence)	0.0	1.0	
+k141_149303	1013	No	NA	1	0	0	Low-quality	Genome-fragment	2.04	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_149322	356	No	NA	2	2	0	Low-quality	Genome-fragment	0.65	AAI-based (medium-confidence)	0.0	1.0	
+k141_149348	774	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_33521	8445	No	NA	14	1	1	Low-quality	Genome-fragment	4.58	HMM-based (lower-bound)	0.0	1.0	
+k141_149512	3181	No	NA	1	0	1	Low-quality	Genome-fragment	1.56	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_92655	2775	No	NA	4	0	0	Low-quality	Genome-fragment	3.75	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_33670	400	No	NA	2	0	0	Low-quality	Genome-fragment	0.61	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_33671	2752	No	NA	3	1	0	Low-quality	Genome-fragment	7.06	AAI-based (high-confidence)	0.0	1.0	
+k141_33721	871	No	NA	2	1	0	Low-quality	Genome-fragment	0.71	HMM-based (lower-bound)	0.0	1.0	
+k141_33727	1091	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_149774	814	No	NA	3	2	0	Low-quality	Genome-fragment	2.55	AAI-based (high-confidence)	0.0	1.0	
+k141_93172	5084	No	NA	7	2	0	Low-quality	Genome-fragment	10.5	AAI-based (high-confidence)	0.0	1.0	
+k141_93298	711	No	NA	2	1	0	Low-quality	Genome-fragment	1.56	AAI-based (high-confidence)	0.0	1.0	
+k141_33987	880	No	NA	1	1	0	Low-quality	Genome-fragment	2.32	AAI-based (high-confidence)	0.0	1.0	
+k141_33989	1547	No	NA	3	1	0	Low-quality	Genome-fragment	4.23	AAI-based (medium-confidence)	0.0	1.0	
+k141_150013	914	No	NA	2	1	0	Low-quality	Genome-fragment	2.28	AAI-based (high-confidence)	0.0	1.0	
+k141_93379	495	No	NA	2	2	0	Low-quality	Genome-fragment	0.81	HMM-based (lower-bound)	0.0	1.0	
+k141_93446	922	No	NA	1	0	0	Low-quality	Genome-fragment	1.35	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_34116	1345	No	NA	4	2	0	Low-quality	Genome-fragment	3.35	AAI-based (medium-confidence)	0.0	1.0	
+k141_150083	449	No	NA	1	1	0	Low-quality	Genome-fragment	1.0	HMM-based (lower-bound)	0.0	1.0	
+k141_93527	337	No	NA	1	1	0	Low-quality	Genome-fragment	0.55	HMM-based (lower-bound)	0.0	1.0	
+k141_150168	22695	No	NA	34	8	0	Medium-quality	Genome-fragment	53.68	AAI-based (medium-confidence)	0.0	1.0	
+k141_34227	3337	No	NA	4	1	0	Low-quality	Genome-fragment	6.34	AAI-based (medium-confidence)	0.0	1.0	
+k141_34243	5749	Yes	4041	9	3	1	Low-quality	Genome-fragment	8.31	AAI-based (high-confidence)	29.71	1.0	
+k141_34290	1499	No	NA	1	1	0	Low-quality	Genome-fragment	3.36	AAI-based (high-confidence)	0.0	1.0	
+k141_150273	2962	No	NA	6	0	1	Low-quality	Genome-fragment	5.82	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_150306	635	No	NA	2	0	0	Low-quality	Genome-fragment	1.54	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_34369	6874	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_34438	669	No	NA	1	1	0	Low-quality	Genome-fragment	1.46	AAI-based (high-confidence)	0.0	1.0	
+k141_150338	1795	No	NA	3	1	0	Low-quality	Genome-fragment	1.74	AAI-based (high-confidence)	0.0	1.0	
+k141_150385	3639	No	NA	9	0	0	Low-quality	Genome-fragment	4.98	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_150418	4525	Yes	3087	6	1	1	Low-quality	Genome-fragment	2.81	HMM-based (lower-bound)	31.78	1.0	
+k141_93795	675	No	NA	3	1	0	Low-quality	Genome-fragment	1.65	AAI-based (high-confidence)	0.0	1.0	
+k141_34537	4560	No	NA	5	3	0	Low-quality	Genome-fragment	12.29	AAI-based (high-confidence)	0.0	1.0	
+k141_34538	4443	No	NA	7	5	0	Low-quality	Genome-fragment	9.43	AAI-based (high-confidence)	0.0	1.0	
+k141_150490	537	No	NA	1	1	0	Low-quality	Genome-fragment	0.96	AAI-based (high-confidence)	0.0	1.0	
+k141_34641	2870	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.05	no viral genes detected
+k141_34648	3177	No	NA	6	0	0	Low-quality	Genome-fragment	8.17	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_94019	3894	No	NA	6	3	0	Low-quality	Genome-fragment	7.97	AAI-based (high-confidence)	0.0	1.0	
+k141_150592	517	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_34864	613	No	NA	1	1	0	Low-quality	Genome-fragment	0.5	HMM-based (lower-bound)	0.0	1.0	
+k141_34893	2475	No	NA	5	2	0	Low-quality	Genome-fragment	5.1	AAI-based (high-confidence)	0.0	1.0	
+k141_94210	480	No	NA	1	0	0	Low-quality	Genome-fragment	2.15	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_35066	939	No	NA	1	1	0	Low-quality	Genome-fragment	2.89	AAI-based (high-confidence)	0.0	1.0	
+k141_94361	4397	No	NA	9	2	0	Low-quality	Genome-fragment	7.43	AAI-based (medium-confidence)	0.0	1.0	
+k141_94394	4005	No	NA	5	0	0	Low-quality	Genome-fragment	3.69	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_94426	401	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_150790	1025	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_150832	913	No	NA	2	0	0	Low-quality	Genome-fragment	0.82	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_94453	1045	No	NA	2	0	0	Low-quality	Genome-fragment	1.59	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_35266	935	No	NA	2	1	0	Low-quality	Genome-fragment	1.41	HMM-based (lower-bound)	0.0	1.0	
+k141_94510	3520	No	NA	5	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_94540	2076	No	NA	2	1	0	Low-quality	Genome-fragment	5.1	AAI-based (high-confidence)	0.0	1.0	
+k141_35454	1691	No	NA	2	2	0	Low-quality	Genome-fragment	3.23	AAI-based (high-confidence)	0.0	1.0	
+k141_94582	1965	No	NA	1	0	0	Low-quality	Genome-fragment	3.37	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_151105	1144	No	NA	1	1	0	Low-quality	Genome-fragment	3.31	AAI-based (high-confidence)	0.0	1.0	
+k141_35531	2938	No	NA	6	0	0	Low-quality	Genome-fragment	7.7	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_94772	790	No	NA	2	2	0	Low-quality	Genome-fragment	1.87	AAI-based (medium-confidence)	0.0	1.0	
+k141_151203	668	No	NA	2	1	0	Low-quality	Genome-fragment	1.73	AAI-based (medium-confidence)	0.0	1.0	
+k141_151234	4304	No	NA	4	0	4	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_151300	416	No	NA	1	1	0	Low-quality	Genome-fragment	0.63	HMM-based (lower-bound)	0.0	1.0	
+k141_35734	5471	No	NA	4	1	0	Low-quality	Genome-fragment	14.7	AAI-based (high-confidence)	0.0	1.0	
+k141_151351	3711	No	NA	5	1	1	Low-quality	Genome-fragment	3.94	HMM-based (lower-bound)	0.0	1.0	
+k141_151371	370	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_94958	9385	Yes	4520	8	2	3	Low-quality	Genome-fragment	2.22	HMM-based (lower-bound)	51.84	1.0	
+k141_35819	2766	No	NA	5	0	0	Low-quality	Genome-fragment	3.46	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_35842	408	No	NA	2	0	0	Low-quality	Genome-fragment	0.95	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_35845	5058	No	NA	10	1	0	Low-quality	Genome-fragment	7.18	AAI-based (medium-confidence)	0.0	1.0	
+k141_35874	9137	No	NA	4	0	0	Low-quality	Genome-fragment	20.44	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_151502	586	No	NA	1	1	0	Low-quality	Genome-fragment	0.38	HMM-based (lower-bound)	0.0	1.0	
+k141_151517	549	No	NA	1	0	0	Low-quality	Genome-fragment	1.22	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_151547	1638	No	NA	5	4	0	Low-quality	Genome-fragment	4.08	HMM-based (lower-bound)	0.0	1.0	
+k141_151679	3704	No	NA	7	0	2	Low-quality	Genome-fragment	3.93	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_36262	463	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_36306	543	No	NA	1	0	0	Low-quality	Genome-fragment	0.87	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_36316	10202	No	NA	12	3	1	Low-quality	Genome-fragment	12.9	AAI-based (high-confidence)	0.0	1.0	
+k141_36320	10156	No	NA	9	5	0	Low-quality	Genome-fragment	28.99	AAI-based (medium-confidence)	0.0	1.0	
+k141_36363	440	No	NA	1	1	0	Low-quality	Genome-fragment	0.83	HMM-based (lower-bound)	0.0	1.0	
+k141_151885	886	No	NA	2	2	0	Low-quality	Genome-fragment	1.94	AAI-based (high-confidence)	0.0	1.0	
+k141_151893	14174	No	NA	29	4	1	Low-quality	Genome-fragment	41.3	AAI-based (high-confidence)	0.0	1.0	
+k141_36422	1068	No	NA	1	1	0	Low-quality	Genome-fragment	1.68	HMM-based (lower-bound)	0.0	1.0	
+k141_36449	8598	No	NA	6	1	0	Low-quality	Genome-fragment	4.54	AAI-based (medium-confidence)	0.0	1.0	
+k141_36532	646	No	NA	3	1	0	Low-quality	Genome-fragment	1.78	AAI-based (medium-confidence)	0.0	1.0	
+k141_36562	640	No	NA	2	1	0	Low-quality	Genome-fragment	1.98	AAI-based (high-confidence)	0.0	1.0	
+k141_36647	13207	No	NA	7	0	0	Low-quality	Genome-fragment	25.26	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_152190	2689	No	NA	6	2	0	Low-quality	Genome-fragment	3.31	HMM-based (lower-bound)	0.0	1.0	
+k141_152200	6909	No	NA	17	1	0	Low-quality	Genome-fragment	4.34	HMM-based (lower-bound)	0.0	1.0	
+k141_36689	2352	No	NA	3	0	0	Low-quality	Genome-fragment	1.48	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_152251	2159	No	NA	3	0	0	Low-quality	Genome-fragment	4.11	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_36750	963	No	NA	1	1	0	Low-quality	Genome-fragment	0.66	HMM-based (lower-bound)	0.0	1.0	
+k141_36822	2964	No	NA	5	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_36894	1398	No	NA	2	1	0	Low-quality	Genome-fragment	0.75	HMM-based (lower-bound)	0.0	1.0	
+k141_95831	26759	Yes	12501	29	5	4	Low-quality	Genome-fragment	34.87	AAI-based (medium-confidence)	53.28	1.0	
+k141_152404	1509	No	NA	4	4	0	Low-quality	Genome-fragment	3.54	AAI-based (high-confidence)	0.0	1.0	
+k141_152421	900	No	NA	1	1	0	Low-quality	Genome-fragment	2.29	AAI-based (high-confidence)	0.0	1.0	
+k141_95871	36046	No	NA	52	24	2	Medium-quality	Genome-fragment	89.42	AAI-based (high-confidence)	0.0	1.0	
+k141_37014	2772	No	NA	4	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_95908	1399	No	NA	3	1	0	Low-quality	Genome-fragment	2.49	AAI-based (medium-confidence)	0.0	1.0	
+k141_152509	549	No	NA	2	1	0	Low-quality	Genome-fragment	1.17	AAI-based (high-confidence)	0.0	1.0	
+k141_37137	22259	No	NA	37	10	0	Low-quality	Genome-fragment	36.64	AAI-based (high-confidence)	0.0	1.0	
+k141_152591	1694	No	NA	1	0	0	Low-quality	Genome-fragment	2.73	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_152592	4154	No	NA	9	2	0	Low-quality	Genome-fragment	4.43	AAI-based (medium-confidence)	0.0	1.0	
+k141_152596	448	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_152668	3292	No	NA	4	0	0	Low-quality	Genome-fragment	8.18	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_37380	1708	No	NA	3	2	0	Low-quality	Genome-fragment	2.17	AAI-based (high-confidence)	0.0	1.0	
+k141_37441	806	No	NA	2	0	0	Low-quality	Genome-fragment	2.18	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_96250	2084	No	NA	2	1	0	Low-quality	Genome-fragment	4.94	AAI-based (high-confidence)	0.0	1.0	
+k141_96300	34075	Yes	28611	27	4	3	Medium-quality	Genome-fragment	66.8	AAI-based (high-confidence)	16.04	1.0	
+k141_152930	3535	No	NA	5	0	1	Low-quality	Genome-fragment	8.25	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_152941	721	No	NA	2	1	0	Low-quality	Genome-fragment	1.32	AAI-based (high-confidence)	0.0	1.0	
+k141_96410	830	No	NA	2	1	0	Low-quality	Genome-fragment	1.37	AAI-based (medium-confidence)	0.0	1.0	
+k141_96433	1062	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_96452	639	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_37617	669	No	NA	2	1	0	Low-quality	Genome-fragment	1.7	AAI-based (medium-confidence)	0.0	1.0	
+k141_37739	3640	No	NA	6	3	0	Low-quality	Genome-fragment	10.17	AAI-based (high-confidence)	0.0	1.0	
+k141_37743	394	No	NA	1	1	0	Low-quality	Genome-fragment	0.36	HMM-based (lower-bound)	0.0	1.0	
+k141_96633	332	No	NA	1	0	0	Low-quality	Genome-fragment	0.89	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_153077	2269	No	NA	3	1	0	Low-quality	Genome-fragment	5.16	AAI-based (high-confidence)	0.0	1.0	
+k141_96651	649	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_37803	292	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_37805	220	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_37870	613	No	NA	1	1	0	Low-quality	Genome-fragment	1.31	AAI-based (high-confidence)	0.0	1.0	
+k141_153171	2749	No	NA	3	1	0	Low-quality	Genome-fragment	5.23	HMM-based (lower-bound)	0.0	1.0	
+k141_96735	2034	No	NA	4	1	0	Low-quality	Genome-fragment	3.83	AAI-based (high-confidence)	0.0	1.0	
+k141_96781	2930	No	NA	2	1	0	Low-quality	Genome-fragment	6.02	AAI-based (high-confidence)	0.0	1.0	
+k141_96798	14290	No	NA	17	10	0	Low-quality	Genome-fragment	30.91	AAI-based (high-confidence)	0.0	1.0	
+k141_96840	652	No	NA	1	1	0	Low-quality	Genome-fragment	1.83	AAI-based (high-confidence)	0.0	1.0	
+k141_96852	939	No	NA	2	1	0	Low-quality	Genome-fragment	2.12	AAI-based (medium-confidence)	0.0	1.0	
+k141_38018	6187	No	NA	5	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_38030	1352	No	NA	4	1	0	Low-quality	Genome-fragment	1.56	HMM-based (lower-bound)	0.0	1.0	
+k141_153318	689	No	NA	1	1	0	Low-quality	Genome-fragment	1.99	AAI-based (medium-confidence)	0.0	1.0	
+k141_38105	1402	No	NA	2	2	0	Low-quality	Genome-fragment	3.93	AAI-based (high-confidence)	0.0	1.0	
+k141_153401	1322	No	NA	2	2	0	Low-quality	Genome-fragment	2.79	AAI-based (medium-confidence)	0.0	1.0	
+k141_153403	1864	No	NA	4	2	0	Low-quality	Genome-fragment	3.6	AAI-based (high-confidence)	0.0	1.0	
+k141_97092	328	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_38345	6534	Yes	3135	11	2	2	Low-quality	Genome-fragment	7.56	AAI-based (medium-confidence)	52.02	1.0	
+k141_38347	449	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_97163	2716	No	NA	5	1	0	Low-quality	Genome-fragment	6.82	AAI-based (high-confidence)	0.0	1.0	
+k141_97182	6896	No	NA	13	4	0	Low-quality	Genome-fragment	14.46	AAI-based (high-confidence)	0.0	1.0	
+k141_97307	3419	No	NA	5	4	0	Low-quality	Genome-fragment	10.01	AAI-based (high-confidence)	0.0	1.0	
+k141_97325	849	No	NA	1	1	0	Low-quality	Genome-fragment	0.52	HMM-based (lower-bound)	0.0	1.0	
+k141_153693	2964	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_153720	2600	No	NA	4	1	0	Low-quality	Genome-fragment	4.17	HMM-based (lower-bound)	0.0	1.0	
+k141_97483	955	No	NA	3	1	0	Low-quality	Genome-fragment	1.44	HMM-based (lower-bound)	0.0	1.0	
+k141_38655	1082	No	NA	3	3	0	Low-quality	Genome-fragment	2.17	HMM-based (lower-bound)	0.0	1.0	
+k141_153816	2184	No	NA	4	3	0	Low-quality	Genome-fragment	4.13	AAI-based (high-confidence)	0.0	1.0	
+k141_38672	801	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_153869	2986	No	NA	4	3	0	Low-quality	Genome-fragment	4.74	AAI-based (high-confidence)	0.0	1.0	
+k141_97700	628	No	NA	2	0	0	Low-quality	Genome-fragment	1.06	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_38806	1341	No	NA	3	2	0	Low-quality	Genome-fragment	3.17	AAI-based (medium-confidence)	0.0	1.0	
+k141_97798	2956	No	NA	6	0	1	Low-quality	Genome-fragment	6.24	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_153973	574	No	NA	1	1	0	Low-quality	Genome-fragment	0.97	HMM-based (lower-bound)	0.0	1.0	
+k141_38900	3989	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_97918	3282	No	NA	2	0	0	Low-quality	Genome-fragment	5.36	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_154028	8267	No	NA	10	2	0	Low-quality	Genome-fragment	18.65	AAI-based (high-confidence)	0.0	1.0	
+k141_97922	3054	No	NA	2	0	0	Low-quality	Genome-fragment	5.28	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_97998	290	No	NA	2	0	0	Low-quality	Genome-fragment	0.56	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_154117	6208	No	NA	8	0	3	Low-quality	Genome-fragment	3.74	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_154123	2011	No	NA	3	1	0	Low-quality	Genome-fragment	2.48	AAI-based (high-confidence)	0.0	1.0	
+k141_154150	2128	No	NA	2	0	0	Low-quality	Genome-fragment	1.41	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_154291	1856	No	NA	4	2	0	Low-quality	Genome-fragment	4.92	AAI-based (high-confidence)	0.0	1.0	
+k141_39193	538	No	NA	2	0	0	Low-quality	Genome-fragment	1.07	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_39206	1538	No	NA	1	1	0	Low-quality	Genome-fragment	1.6	HMM-based (lower-bound)	0.0	1.0	
+k141_98218	1261	No	NA	2	1	0	Low-quality	Genome-fragment	1.96	AAI-based (high-confidence)	0.0	1.0	
+k141_154451	4666	No	NA	9	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_98372	310	No	NA	1	0	0	Low-quality	Genome-fragment	0.86	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_39272	3677	No	NA	3	0	0	Low-quality	Genome-fragment	4.19	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_154511	44909	No	NA	49	4	2	High-quality	High-quality	97.76	AAI-based (high-confidence)	0.0	1.0	
+k141_98541	304	No	NA	2	1	0	Low-quality	Genome-fragment	1.06	AAI-based (medium-confidence)	0.0	1.0	
+k141_98542	204	No	NA	1	1	0	Low-quality	Genome-fragment	0.81	AAI-based (medium-confidence)	0.0	1.0	
+k141_154593	303	No	NA	1	0	0	Low-quality	Genome-fragment	0.64	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_98661	598	No	NA	2	2	0	Low-quality	Genome-fragment	1.45	AAI-based (medium-confidence)	0.0	1.0	
+k141_98662	451	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_39369	1763	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_98862	3744	No	NA	3	0	0	Low-quality	Genome-fragment	2.69	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_39553	4610	No	NA	6	0	0	Medium-quality	Genome-fragment	53.39	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_39557	4811	No	NA	9	2	1	Low-quality	Genome-fragment	14.8	AAI-based (high-confidence)	0.0	1.0	
+k141_39631	726	No	NA	2	1	0	Low-quality	Genome-fragment	1.63	AAI-based (medium-confidence)	0.0	1.0	
+k141_155177	1423	No	NA	3	3	0	Low-quality	Genome-fragment	2.21	HMM-based (lower-bound)	0.0	1.0	
+k141_39822	2345	No	NA	4	2	0	Low-quality	Genome-fragment	6.14	AAI-based (high-confidence)	0.0	1.0	
+k141_155272	892	No	NA	2	0	0	Low-quality	Genome-fragment	2.08	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_39922	956	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_39961	8958	No	NA	17	1	1	Low-quality	Genome-fragment	10.96	AAI-based (medium-confidence)	0.0	1.0	
+k141_155389	22348	No	NA	16	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_155412	673	No	NA	1	1	0	Low-quality	Genome-fragment	1.42	AAI-based (medium-confidence)	0.0	1.0	
+k141_40051	4201	No	NA	4	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_40135	4624	No	NA	9	1	0	Low-quality	Genome-fragment	8.01	AAI-based (high-confidence)	0.0	1.0	
+k141_40142	6970	No	NA	12	2	1	Low-quality	Genome-fragment	8.77	AAI-based (high-confidence)	0.0	1.0	
+k141_40165	903	No	NA	1	1	0	Low-quality	Genome-fragment	2.9	AAI-based (medium-confidence)	0.0	1.0	
+k141_40169	25392	No	NA	29	0	5	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_40185	1381	No	NA	5	0	0	Low-quality	Genome-fragment	3.86	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_155589	5181	No	NA	7	2	0	Low-quality	Genome-fragment	15.11	AAI-based (high-confidence)	0.0	1.0	
+k141_155603	5222	No	NA	6	5	0	Low-quality	Genome-fragment	11.56	AAI-based (high-confidence)	0.0	1.0	
+k141_155630	3910	Yes	3510	6	1	1	Low-quality	Genome-fragment	2.53	HMM-based (lower-bound)	10.23	1.0	
+k141_40247	365	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_40260	413	No	NA	1	0	0	Low-quality	Genome-fragment	0.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_155719	1317	No	NA	1	1	0	Low-quality	Genome-fragment	1.21	HMM-based (lower-bound)	0.0	1.0	
+k141_40262	58853	Yes	56189	89	23	4	High-quality	High-quality	100.0	AAI-based (high-confidence)	4.53	1.0	
+k141_40292	2264	No	NA	3	3	0	Low-quality	Genome-fragment	3.09	AAI-based (high-confidence)	0.0	1.0	
+k141_99611	727	No	NA	1	0	0	Low-quality	Genome-fragment	1.79	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_40331	1079	No	NA	1	1	0	Low-quality	Genome-fragment	2.9	AAI-based (high-confidence)	0.0	1.08	
+k141_40340	2652	No	NA	6	1	0	Low-quality	Genome-fragment	6.26	AAI-based (high-confidence)	0.0	1.0	
+k141_40348	1413	No	NA	3	2	0	Low-quality	Genome-fragment	4.15	AAI-based (high-confidence)	0.0	1.0	
+k141_155972	661	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_99767	1995	No	NA	4	2	0	Low-quality	Genome-fragment	2.5	HMM-based (lower-bound)	0.0	1.0	
+k141_156002	393	No	NA	1	0	0	Low-quality	Genome-fragment	0.88	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_99878	3409	No	NA	11	0	0	Low-quality	Genome-fragment	5.86	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_40499	1104	No	NA	2	0	0	Low-quality	Genome-fragment	2.92	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_40520	471	No	NA	2	1	0	Low-quality	Genome-fragment	1.45	AAI-based (high-confidence)	0.0	1.0	
+k141_100007	5079	No	NA	9	4	0	Low-quality	Genome-fragment	8.43	AAI-based (high-confidence)	0.0	1.0	
+k141_156216	635	No	NA	2	1	0	Low-quality	Genome-fragment	1.6	AAI-based (medium-confidence)	0.0	1.0	
+k141_100075	5797	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_100187	17674	No	NA	22	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_100201	435	No	NA	1	0	0	Low-quality	Genome-fragment	1.34	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_40739	4441	No	NA	7	1	0	Low-quality	Genome-fragment	7.31	AAI-based (high-confidence)	0.0	1.0	
+k141_100343	5533	No	NA	8	3	0	Low-quality	Genome-fragment	6.64	HMM-based (lower-bound)	0.0	1.0	
+k141_40843	323	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_40880	651	No	NA	1	1	0	Low-quality	Genome-fragment	1.42	AAI-based (medium-confidence)	0.0	1.0	
+k141_156514	923	No	NA	1	1	0	Low-quality	Genome-fragment	0.89	AAI-based (high-confidence)	0.0	1.0	
+k141_156617	4239	No	NA	6	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_40929	1346	No	NA	2	1	0	Low-quality	Genome-fragment	2.36	AAI-based (medium-confidence)	0.0	1.0	
+k141_40932	920	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_100595	1358	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_41083	8931	No	NA	12	2	1	Low-quality	Genome-fragment	12.5	AAI-based (high-confidence)	0.0	1.0	
+k141_100719	3685	No	NA	6	0	0	Low-quality	Genome-fragment	8.13	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_156918	20318	No	NA	20	12	0	Medium-quality	Genome-fragment	55.65	AAI-based (medium-confidence)	0.0	1.0	
+k141_156984	613	No	NA	2	1	0	Low-quality	Genome-fragment	1.14	HMM-based (lower-bound)	0.0	1.0	
+k141_157007	695	No	NA	2	2	0	Low-quality	Genome-fragment	1.66	AAI-based (high-confidence)	0.0	1.0	
+k141_41285	1034	No	NA	1	1	0	Low-quality	Genome-fragment	2.75	AAI-based (high-confidence)	0.0	1.0	
+k141_100909	1413	No	NA	3	2	0	Low-quality	Genome-fragment	3.24	AAI-based (high-confidence)	0.0	1.0	
+k141_100949	1560	No	NA	3	2	0	Low-quality	Genome-fragment	2.85	AAI-based (high-confidence)	0.0	1.0	
+k141_100978	898	No	NA	2	2	0	Low-quality	Genome-fragment	1.4	HMM-based (lower-bound)	0.0	1.0	
+k141_41327	19128	No	NA	40	36	0	Medium-quality	Genome-fragment	63.02	AAI-based (high-confidence)	0.0	1.0	
+k141_41351	630	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_41374	3170	Yes	2305	6	1	1	Low-quality	Genome-fragment	0.6	HMM-based (lower-bound)	27.29	1.0	
+k141_101082	11595	No	NA	12	6	0	Low-quality	Genome-fragment	21.98	AAI-based (high-confidence)	0.0	1.0	
+k141_101106	434	No	NA	1	1	0	Low-quality	Genome-fragment	1.0	HMM-based (lower-bound)	0.0	1.0	
+k141_157095	18438	No	NA	29	1	3	Low-quality	Genome-fragment	16.51	HMM-based (lower-bound)	0.0	1.01	
+k141_101128	3273	No	NA	1	1	0	Low-quality	Genome-fragment	6.59	AAI-based (high-confidence)	0.0	1.0	
+k141_101170	2796	No	NA	5	0	0	Low-quality	Genome-fragment	1.85	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_41578	2536	No	NA	5	1	0	Low-quality	Genome-fragment	3.27	AAI-based (high-confidence)	0.0	1.0	
+k141_101274	14139	Yes	4678	14	2	4	Low-quality	Genome-fragment	2.72	HMM-based (lower-bound)	66.91	1.0	
+k141_157253	3165	No	NA	6	2	0	Low-quality	Genome-fragment	4.61	AAI-based (high-confidence)	0.0	1.0	
+k141_101400	958	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_41741	20497	No	NA	29	18	1	Low-quality	Genome-fragment	44.74	AAI-based (high-confidence)	0.0	1.0	
+k141_101437	2921	No	NA	6	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_101439	2597	No	NA	3	0	0	Low-quality	Genome-fragment	4.06	AAI-based (high-confidence)	0.0	1.01	no viral genes detected
+k141_101442	4076	No	NA	8	2	0	Low-quality	Genome-fragment	5.67	HMM-based (lower-bound)	0.0	1.0	
+k141_157325	399	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_157400	2443	No	NA	5	1	0	Low-quality	Genome-fragment	4.53	AAI-based (high-confidence)	0.0	1.0	
+k141_41832	4432	No	NA	12	2	0	Low-quality	Genome-fragment	8.47	AAI-based (high-confidence)	0.0	1.0	
+k141_157460	416	No	NA	1	1	0	Low-quality	Genome-fragment	0.37	HMM-based (lower-bound)	0.0	1.0	
+k141_101589	1530	No	NA	5	2	0	Low-quality	Genome-fragment	4.18	AAI-based (high-confidence)	0.0	1.0	
+k141_41888	6340	No	NA	8	0	0	Low-quality	Genome-fragment	6.8	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_41889	1554	No	NA	2	1	0	Low-quality	Genome-fragment	3.77	AAI-based (high-confidence)	0.0	1.0	
+k141_41932	3287	No	NA	4	0	0	Low-quality	Genome-fragment	4.31	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_157601	638	No	NA	1	1	0	Low-quality	Genome-fragment	1.04	AAI-based (high-confidence)	0.0	1.0	
+k141_101822	626	No	NA	2	0	0	Low-quality	Genome-fragment	1.38	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_101829	799	No	NA	2	2	0	Low-quality	Genome-fragment	2.21	AAI-based (high-confidence)	0.0	1.0	
+k141_101874	7254	No	NA	12	0	0	Low-quality	Genome-fragment	15.14	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_42147	508	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_157860	2716	No	NA	5	3	0	Low-quality	Genome-fragment	4.48	AAI-based (high-confidence)	0.0	1.0	
+k141_101986	684	No	NA	1	1	0	Low-quality	Genome-fragment	1.65	AAI-based (medium-confidence)	0.0	1.0	
+k141_157978	1469	No	NA	3	2	0	Low-quality	Genome-fragment	4.0	AAI-based (high-confidence)	0.0	1.0	
+k141_42301	442	No	NA	2	2	0	Low-quality	Genome-fragment	1.48	AAI-based (high-confidence)	0.0	1.0	
+k141_42302	777	No	NA	2	2	0	Low-quality	Genome-fragment	2.56	AAI-based (high-confidence)	0.0	1.0	
+k141_158001	557	No	NA	1	1	0	Low-quality	Genome-fragment	0.36	HMM-based (lower-bound)	0.0	1.0	
+k141_42327	18727	Yes	14060	24	6	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	24.92	1.0	
+k141_102121	855	No	NA	2	1	0	Low-quality	Genome-fragment	2.09	AAI-based (medium-confidence)	0.0	1.0	
+k141_42455	4521	No	NA	8	5	0	Low-quality	Genome-fragment	6.29	AAI-based (high-confidence)	0.0	1.0	
+k141_42616	2957	No	NA	8	4	0	Low-quality	Genome-fragment	5.04	AAI-based (high-confidence)	0.0	1.0	
+k141_158478	2716	No	NA	5	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_158527	2352	No	NA	3	2	0	Low-quality	Genome-fragment	5.81	AAI-based (medium-confidence)	0.0	1.0	
+k141_42873	4541	No	NA	5	3	0	Low-quality	Genome-fragment	9.23	AAI-based (high-confidence)	0.0	1.0	
+k141_102349	19866	No	NA	26	11	0	Medium-quality	Genome-fragment	57.97	AAI-based (high-confidence)	0.0	1.0	
+k141_102379	32641	No	NA	42	19	1	Medium-quality	Genome-fragment	68.84	AAI-based (high-confidence)	0.0	1.0	
+k141_102397	1026	No	NA	3	1	0	Low-quality	Genome-fragment	1.75	AAI-based (medium-confidence)	0.0	1.0	
+k141_102412	1292	No	NA	3	2	0	Low-quality	Genome-fragment	2.77	AAI-based (medium-confidence)	0.0	1.0	
+k141_42998	4223	No	NA	7	2	0	Low-quality	Genome-fragment	9.42	AAI-based (medium-confidence)	0.0	1.0	
+k141_43048	2850	No	NA	4	1	0	Low-quality	Genome-fragment	3.63	AAI-based (high-confidence)	0.0	1.01	
+k141_158810	1662	No	NA	4	3	0	Low-quality	Genome-fragment	3.5	AAI-based (high-confidence)	0.0	1.0	
+k141_102618	3802	No	NA	7	0	0	Low-quality	Genome-fragment	9.84	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_43306	529	No	NA	2	1	0	Low-quality	Genome-fragment	1.26	AAI-based (high-confidence)	0.0	1.0	
+k141_43332	2478	No	NA	3	2	0	Low-quality	Genome-fragment	6.66	AAI-based (medium-confidence)	0.0	1.0	
+k141_43371	443	No	NA	1	1	0	Low-quality	Genome-fragment	0.62	HMM-based (lower-bound)	0.0	1.0	
+k141_103052	6007	No	NA	11	1	1	Low-quality	Genome-fragment	10.47	AAI-based (high-confidence)	0.0	1.0	
+k141_103091	385	No	NA	2	1	0	Low-quality	Genome-fragment	1.08	AAI-based (high-confidence)	0.0	1.0	
+k141_43417	2428	No	NA	4	2	0	Low-quality	Genome-fragment	2.29	AAI-based (medium-confidence)	0.0	1.0	
+k141_103108	5581	No	NA	7	3	0	Low-quality	Genome-fragment	15.45	AAI-based (medium-confidence)	0.0	1.0	
+k141_43449	1258	No	NA	1	0	0	Low-quality	Genome-fragment	2.4	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_159196	694	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_159216	520	No	NA	1	1	0	Low-quality	Genome-fragment	1.59	AAI-based (medium-confidence)	0.0	1.0	
+k141_103325	506	No	NA	1	0	0	Low-quality	Genome-fragment	1.04	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_43645	327	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_43733	400	No	NA	1	1	0	Low-quality	Genome-fragment	0.63	HMM-based (lower-bound)	0.0	1.0	
+k141_103478	1522	No	NA	3	1	0	Low-quality	Genome-fragment	2.72	HMM-based (lower-bound)	0.0	1.0	
+k141_103509	1668	No	NA	4	2	0	Low-quality	Genome-fragment	3.89	AAI-based (high-confidence)	0.0	1.0	
+k141_103693	3157	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_43924	688	No	NA	2	2	0	Low-quality	Genome-fragment	1.38	AAI-based (high-confidence)	0.0	1.0	
+k141_43929	1030	No	NA	3	1	0	Low-quality	Genome-fragment	2.11	AAI-based (medium-confidence)	0.0	1.02	
+k141_159780	974	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_159813	3350	No	NA	5	0	0	Low-quality	Genome-fragment	5.49	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_43956	4140	No	NA	5	1	0	Low-quality	Genome-fragment	8.34	AAI-based (medium-confidence)	0.0	1.0	
+k141_159814	752	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_159815	2772	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_103818	306	No	NA	1	1	0	Low-quality	Genome-fragment	0.68	AAI-based (high-confidence)	0.0	1.0	
+k141_43992	3497	No	NA	6	0	1	Low-quality	Genome-fragment	2.31	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_44049	1695	No	NA	5	1	0	Low-quality	Genome-fragment	3.02	AAI-based (high-confidence)	0.0	1.0	
+k141_44168	2860	No	NA	2	0	1	Low-quality	Genome-fragment	4.07	AAI-based (high-confidence)	0.0	1.01	no viral genes detected
+k141_160072	5934	No	NA	1	0	0	Low-quality	Genome-fragment	3.94	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_44203	381	No	NA	1	1	0	Low-quality	Genome-fragment	0.57	HMM-based (lower-bound)	0.0	1.0	
+k141_104070	8183	No	NA	13	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_104157	411	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_160208	1051	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_104228	506	No	NA	2	1	0	Low-quality	Genome-fragment	1.01	AAI-based (medium-confidence)	0.0	1.0	
+k141_104329	593	No	NA	1	0	0	Low-quality	Genome-fragment	2.0	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_160290	15977	No	NA	14	3	1	Low-quality	Genome-fragment	20.52	AAI-based (medium-confidence)	0.0	1.0	
+k141_104400	1032	No	NA	2	1	0	Low-quality	Genome-fragment	2.83	AAI-based (medium-confidence)	0.0	1.0	
+k141_44566	1312	No	NA	3	2	0	Low-quality	Genome-fragment	1.89	AAI-based (medium-confidence)	0.0	1.0	
+k141_44707	435	No	NA	2	1	0	Low-quality	Genome-fragment	0.72	HMM-based (lower-bound)	0.0	1.0	
+k141_104520	748	No	NA	1	1	0	Low-quality	Genome-fragment	1.13	HMM-based (lower-bound)	0.0	1.0	
+k141_104590	1072	No	NA	2	1	0	Low-quality	Genome-fragment	2.89	AAI-based (medium-confidence)	0.0	1.0	
+k141_44798	468	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_44816	5266	No	NA	6	5	0	Low-quality	Genome-fragment	8.4	AAI-based (high-confidence)	0.0	1.0	
+k141_160591	1274	No	NA	1	1	0	Low-quality	Genome-fragment	2.43	AAI-based (high-confidence)	0.0	1.0	
+k141_160611	4116	No	NA	3	0	1	Low-quality	Genome-fragment	7.77	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_44863	13285	No	NA	13	1	5	Low-quality	Genome-fragment	14.65	HMM-based (lower-bound)	0.0	1.0	
+k141_44882	739	No	NA	1	1	0	Low-quality	Genome-fragment	1.4	HMM-based (lower-bound)	0.0	1.0	
+k141_160661	329	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_160682	580	No	NA	1	0	0	Low-quality	Genome-fragment	1.12	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_160813	1614	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_160814	481	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_104785	1778	No	NA	1	1	0	Low-quality	Genome-fragment	2.34	AAI-based (high-confidence)	0.0	1.0	
+k141_104898	638	No	NA	1	1	0	Low-quality	Genome-fragment	1.49	AAI-based (high-confidence)	0.0	1.0	
+k141_104908	4329	No	NA	5	2	0	Low-quality	Genome-fragment	10.77	AAI-based (high-confidence)	0.0	1.03	
+k141_160992	2083	No	NA	2	1	0	Low-quality	Genome-fragment	4.14	AAI-based (high-confidence)	0.0	1.0	
+k141_45162	1144	No	NA	1	1	0	Low-quality	Genome-fragment	1.92	AAI-based (high-confidence)	0.0	1.0	
+k141_45191	564	No	NA	1	0	0	Low-quality	Genome-fragment	0.72	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_45279	443	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_161199	2658	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_161229	4400	No	NA	6	4	0	Low-quality	Genome-fragment	9.47	AAI-based (high-confidence)	0.0	1.0	
+k141_45386	1755	No	NA	4	3	0	Low-quality	Genome-fragment	4.86	AAI-based (high-confidence)	0.0	1.0	
+k141_45430	1912	No	NA	3	1	0	Low-quality	Genome-fragment	4.56	AAI-based (medium-confidence)	0.0	1.0	
+k141_45448	1139	No	NA	4	1	0	Low-quality	Genome-fragment	2.75	AAI-based (medium-confidence)	0.0	1.0	
+k141_45598	588	No	NA	1	1	0	Low-quality	Genome-fragment	1.22	HMM-based (lower-bound)	0.0	1.0	
+k141_105357	1978	Yes	628	4	1	1	Low-quality	Genome-fragment	1.47	AAI-based (high-confidence)	68.25	1.0	
+k141_105390	573	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_45724	1272	No	NA	2	0	0	Low-quality	Genome-fragment	2.68	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_45767	5980	No	NA	7	2	0	Low-quality	Genome-fragment	7.44	AAI-based (high-confidence)	0.0	1.0	
+k141_161626	1136	No	NA	1	1	0	Low-quality	Genome-fragment	1.99	HMM-based (lower-bound)	0.0	1.0	
+k141_105690	585	No	NA	3	0	0	Low-quality	Genome-fragment	1.54	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_45886	2578	No	NA	6	6	0	Low-quality	Genome-fragment	4.25	HMM-based (lower-bound)	0.0	1.0	
+k141_45887	14320	No	NA	15	9	0	Low-quality	Genome-fragment	31.93	AAI-based (high-confidence)	0.0	1.0	
+k141_105758	326	No	NA	1	1	0	Low-quality	Genome-fragment	0.38	HMM-based (lower-bound)	0.0	1.0	
+k141_105765	367	No	NA	1	1	0	Low-quality	Genome-fragment	0.86	AAI-based (high-confidence)	0.0	1.0	
+k141_105789	9981	No	NA	26	6	0	Low-quality	Genome-fragment	26.56	AAI-based (high-confidence)	0.0	1.0	
+k141_105804	651	No	NA	2	2	0	Low-quality	Genome-fragment	1.41	AAI-based (high-confidence)	0.0	1.0	
+k141_161822	301	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_105836	623	No	NA	1	0	0	Low-quality	Genome-fragment	1.31	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_105868	399	No	NA	1	1	0	Low-quality	Genome-fragment	2.11	AAI-based (medium-confidence)	0.0	1.0	
+k141_105940	343	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_106017	2550	No	NA	2	2	0	Low-quality	Genome-fragment	7.92	AAI-based (high-confidence)	0.0	1.0	
+k141_46118	865	No	NA	1	1	0	Low-quality	Genome-fragment	0.8	HMM-based (lower-bound)	0.0	1.0	
+k141_46149	4129	No	NA	3	0	0	Low-quality	Genome-fragment	6.51	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_46186	19166	Yes	12300	19	8	2	Low-quality	Genome-fragment	25.99	AAI-based (medium-confidence)	35.82	1.0	
+k141_106087	611	No	NA	2	0	0	Low-quality	Genome-fragment	1.34	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_162086	534	No	NA	1	1	0	Low-quality	Genome-fragment	0.56	HMM-based (lower-bound)	0.0	1.0	
+k141_106103	1935	No	NA	2	2	0	Low-quality	Genome-fragment	3.07	AAI-based (high-confidence)	0.0	1.0	
+k141_162128	2401	No	NA	3	0	0	Low-quality	Genome-fragment	3.81	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_106179	297	No	NA	2	2	0	Low-quality	Genome-fragment	0.58	HMM-based (lower-bound)	0.0	1.0	
+k141_162179	1259	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_162181	339	No	NA	1	1	0	Low-quality	Genome-fragment	0.63	HMM-based (lower-bound)	0.0	1.0	
+k141_162182	579	No	NA	1	1	0	Low-quality	Genome-fragment	1.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_106358	332	No	NA	2	1	0	Low-quality	Genome-fragment	0.96	AAI-based (high-confidence)	0.0	1.0	
+k141_46358	1626	No	NA	3	2	0	Low-quality	Genome-fragment	4.13	AAI-based (medium-confidence)	0.0	1.0	
+k141_46378	2634	No	NA	4	0	0	Low-quality	Genome-fragment	5.26	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_162295	3947	No	NA	3	0	1	Low-quality	Genome-fragment	7.08	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_162413	829	No	NA	2	1	0	Low-quality	Genome-fragment	1.74	AAI-based (medium-confidence)	0.0	1.0	
+k141_46409	530	No	NA	1	1	0	Low-quality	Genome-fragment	0.84	AAI-based (high-confidence)	0.0	1.0	
+k141_106586	3886	No	NA	5	1	0	Low-quality	Genome-fragment	2.57	AAI-based (high-confidence)	0.0	1.0	
+k141_162498	305	No	NA	1	1	0	Low-quality	Genome-fragment	0.18	HMM-based (lower-bound)	0.0	1.0	
+k141_106605	3208	No	NA	6	1	0	Low-quality	Genome-fragment	8.21	AAI-based (high-confidence)	0.0	1.0	
+k141_46502	1263	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_162525	6714	No	NA	7	0	6	Low-quality	Genome-fragment	3.62	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_106710	475	No	NA	2	0	0	Low-quality	Genome-fragment	1.01	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_162621	713	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_162627	6584	No	NA	4	3	0	Low-quality	Genome-fragment	8.67	AAI-based (high-confidence)	0.0	1.0	
+k141_106731	2268	No	NA	4	2	0	Low-quality	Genome-fragment	5.82	AAI-based (high-confidence)	0.0	1.0	
+k141_162758	3090	No	NA	3	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_46835	1468	No	NA	2	2	0	Low-quality	Genome-fragment	3.33	AAI-based (high-confidence)	0.0	1.0	
+k141_106848	7379	No	NA	14	4	0	Low-quality	Genome-fragment	13.56	AAI-based (high-confidence)	0.0	1.0	
+k141_106869	428	No	NA	2	2	0	Low-quality	Genome-fragment	1.41	AAI-based (high-confidence)	0.0	1.0	
+k141_162870	1131	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_162877	5852	No	NA	11	0	0	Low-quality	Genome-fragment	4.01	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_162884	772	No	NA	1	1	0	Low-quality	Genome-fragment	1.44	AAI-based (medium-confidence)	0.0	1.0	
+k141_162906	6862	No	NA	8	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_162972	606	No	NA	3	1	0	Low-quality	Genome-fragment	0.9	HMM-based (lower-bound)	0.0	1.0	
+k141_46994	6164	Yes	4077	9	2	2	Low-quality	Genome-fragment	10.24	AAI-based (high-confidence)	33.86	1.0	
+k141_106983	3384	No	NA	6	0	0	Low-quality	Genome-fragment	2.23	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_47143	3474	No	NA	5	1	0	Low-quality	Genome-fragment	2.56	HMM-based (lower-bound)	0.0	1.0	
+k141_47186	2576	No	NA	1	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_47215	3547	No	NA	2	1	0	Low-quality	Genome-fragment	8.36	AAI-based (medium-confidence)	0.0	1.0	
+k141_107201	355	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_163264	769	No	NA	1	1	0	Low-quality	Genome-fragment	1.51	AAI-based (medium-confidence)	0.0	1.0	
+k141_47306	905	No	NA	2	1	0	Low-quality	Genome-fragment	1.18	AAI-based (high-confidence)	0.0	1.0	
+k141_47346	2660	No	NA	3	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_47356	558	No	NA	2	2	0	Low-quality	Genome-fragment	1.02	AAI-based (medium-confidence)	0.0	1.0	
+k141_163305	2773	No	NA	4	2	0	Low-quality	Genome-fragment	6.07	AAI-based (high-confidence)	0.0	1.0	
+k141_107264	3622	No	NA	7	0	0	Low-quality	Genome-fragment	2.4	AAI-based (high-confidence)	0.0	1.01	no viral genes detected
+k141_107274	3718	No	NA	5	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_163386	5800	No	NA	4	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_47514	3914	No	NA	3	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_107392	11488	No	NA	10	5	0	Low-quality	Genome-fragment	16.18	AAI-based (high-confidence)	0.0	1.0	
+k141_47559	4402	No	NA	10	5	0	Low-quality	Genome-fragment	5.67	HMM-based (lower-bound)	0.0	1.0	
+k141_163501	1167	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_163516	351	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_107532	681	No	NA	2	2	0	Low-quality	Genome-fragment	1.31	AAI-based (medium-confidence)	0.0	1.0	
+k141_163681	6823	No	NA	6	3	0	Low-quality	Genome-fragment	11.53	AAI-based (high-confidence)	0.0	1.0	
+k141_107630	431	No	NA	2	1	0	Low-quality	Genome-fragment	1.45	AAI-based (medium-confidence)	0.0	1.0	
+k141_47846	6328	No	NA	8	1	0	Low-quality	Genome-fragment	12.16	AAI-based (high-confidence)	0.0	1.0	
+k141_163842	2918	No	NA	3	0	0	Low-quality	Genome-fragment	8.09	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_47890	2667	No	NA	2	0	1	Low-quality	Genome-fragment	1.71	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_47955	578	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_48068	2410	No	NA	4	0	0	Low-quality	Genome-fragment	4.49	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_107882	2827	No	NA	2	2	0	Low-quality	Genome-fragment	4.39	AAI-based (high-confidence)	0.0	1.0	
+k141_48160	697	No	NA	1	1	0	Low-quality	Genome-fragment	0.51	HMM-based (lower-bound)	0.0	1.0	
+k141_107982	2189	Yes	1821	6	4	1	Low-quality	Genome-fragment	4.15	AAI-based (high-confidence)	16.81	1.0	
+k141_48234	6491	No	NA	7	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_48264	2340	No	NA	5	0	0	Low-quality	Genome-fragment	3.15	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_108045	2061	No	NA	5	3	0	Low-quality	Genome-fragment	4.3	AAI-based (medium-confidence)	0.0	1.0	
+k141_108071	3458	No	NA	13	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_164164	7665	No	NA	13	2	0	Low-quality	Genome-fragment	3.47	HMM-based (lower-bound)	0.0	1.0	
+k141_108194	618	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_48448	571	No	NA	2	0	0	Low-quality	Genome-fragment	1.55	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_108222	480	No	NA	1	1	0	Low-quality	Genome-fragment	0.35	AAI-based (medium-confidence)	0.0	1.0	
+k141_164276	2940	No	NA	3	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_164321	1623	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_108314	1138	No	NA	2	0	0	Low-quality	Genome-fragment	2.62	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_108315	5968	No	NA	5	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_48674	3006	No	NA	3	0	1	Low-quality	Genome-fragment	2.13	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_48741	1675	No	NA	3	0	0	Low-quality	Genome-fragment	3.98	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_164514	8564	No	NA	10	5	0	Low-quality	Genome-fragment	12.96	HMM-based (lower-bound)	0.0	1.0	
+k141_48766	1618	No	NA	2	1	0	Low-quality	Genome-fragment	3.02	AAI-based (high-confidence)	0.0	1.0	
+k141_48799	603	No	NA	1	1	0	Low-quality	Genome-fragment	0.36	HMM-based (lower-bound)	0.0	1.0	
+k141_49001	379	No	NA	2	0	0	Low-quality	Genome-fragment	0.26	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_49017	469	No	NA	2	1	0	Low-quality	Genome-fragment	1.17	AAI-based (high-confidence)	0.0	1.0	
+k141_49167	843	No	NA	2	1	0	Low-quality	Genome-fragment	1.62	AAI-based (medium-confidence)	0.0	1.0	
+k141_108919	3375	No	NA	4	3	0	Low-quality	Genome-fragment	7.81	AAI-based (medium-confidence)	0.0	1.0	
+k141_108938	390	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_164834	5858	No	NA	10	3	0	Low-quality	Genome-fragment	13.93	AAI-based (medium-confidence)	0.0	1.0	
+k141_49266	2520	No	NA	9	0	0	Low-quality	Genome-fragment	3.79	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_109176	1066	No	NA	4	1	0	Low-quality	Genome-fragment	3.05	AAI-based (high-confidence)	0.0	1.0	
+k141_165133	437	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_109222	2867	No	NA	4	1	0	Low-quality	Genome-fragment	6.4	AAI-based (medium-confidence)	0.0	1.0	
+k141_165188	2357	No	NA	4	1	0	Low-quality	Genome-fragment	3.73	AAI-based (high-confidence)	0.0	1.0	
+k141_109294	412	No	NA	1	0	0	Low-quality	Genome-fragment	0.92	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_49371	362	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_165229	10248	No	NA	12	2	0	Low-quality	Genome-fragment	5.88	AAI-based (high-confidence)	0.0	1.0	
+k141_49416	745	No	NA	3	2	0	Low-quality	Genome-fragment	1.59	AAI-based (high-confidence)	0.0	1.0	
+k141_109394	1444	No	NA	1	1	0	Low-quality	Genome-fragment	3.27	AAI-based (high-confidence)	0.0	1.0	
+k141_49495	1364	No	NA	3	3	0	Low-quality	Genome-fragment	3.39	AAI-based (medium-confidence)	0.0	1.0	
+k141_49540	1487	No	NA	3	1	0	Low-quality	Genome-fragment	2.34	AAI-based (medium-confidence)	0.0	1.0	
+k141_49607	4469	No	NA	6	0	0	Low-quality	Genome-fragment	7.8	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_49636	8074	No	NA	11	2	0	Low-quality	Genome-fragment	10.04	AAI-based (high-confidence)	0.0	1.0	
+k141_49670	3411	No	NA	3	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_165457	3854	Yes	2269	5	1	1	Low-quality	Genome-fragment	1.5	AAI-based (high-confidence)	41.13	1.0	
+k141_165495	2859	No	NA	3	1	0	Low-quality	Genome-fragment	2.56	HMM-based (lower-bound)	0.0	1.0	
+k141_165496	357	No	NA	1	1	0	Low-quality	Genome-fragment	0.25	HMM-based (lower-bound)	0.0	1.0	
+k141_49806	2027	No	NA	3	0	1	Low-quality	Genome-fragment	4.95	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_49815	3177	No	NA	4	2	0	Low-quality	Genome-fragment	8.35	AAI-based (high-confidence)	0.0	1.0	
+k141_49915	1492	No	NA	3	1	0	Low-quality	Genome-fragment	2.79	HMM-based (lower-bound)	0.0	1.0	
+k141_49938	512	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_165603	2096	No	NA	3	3	0	Low-quality	Genome-fragment	3.06	AAI-based (high-confidence)	0.0	1.0	
+k141_165617	419	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_109805	3520	No	NA	5	2	0	Low-quality	Genome-fragment	7.52	AAI-based (high-confidence)	0.0	1.0	
+k141_50128	6773	Yes	4953	6	2	1	Low-quality	Genome-fragment	6.21	HMM-based (lower-bound)	26.87	1.0	
+k141_165803	481	No	NA	1	1	0	Low-quality	Genome-fragment	0.72	HMM-based (lower-bound)	0.0	1.0	
+k141_165877	311	No	NA	1	1	0	Low-quality	Genome-fragment	0.75	AAI-based (high-confidence)	0.0	1.0	
+k141_165970	4399	No	NA	7	3	0	Low-quality	Genome-fragment	9.02	AAI-based (high-confidence)	0.0	1.0	
+k141_165975	761	No	NA	1	1	0	Low-quality	Genome-fragment	11.73	AAI-based (high-confidence)	0.0	1.0	
+k141_50402	4932	No	NA	6	1	0	Low-quality	Genome-fragment	8.87	AAI-based (medium-confidence)	0.0	1.0	
+k141_166129	8473	No	NA	14	1	0	Low-quality	Genome-fragment	16.07	AAI-based (high-confidence)	0.0	1.0	
+k141_166234	402	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_110181	835	No	NA	3	0	0	Low-quality	Genome-fragment	1.89	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_110228	11306	No	NA	11	1	0	Low-quality	Genome-fragment	24.28	AAI-based (medium-confidence)	0.0	1.0	
+k141_166497	3147	No	NA	8	4	0	Low-quality	Genome-fragment	6.23	AAI-based (high-confidence)	0.0	1.0	
+k141_50679	777	No	NA	2	1	0	Low-quality	Genome-fragment	1.48	AAI-based (high-confidence)	0.0	1.0	
+k141_166528	2778	No	NA	3	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_50687	909	No	NA	1	1	0	Low-quality	Genome-fragment	2.01	AAI-based (medium-confidence)	0.0	1.0	
+k141_50729	3703	No	NA	4	2	0	Low-quality	Genome-fragment	6.19	AAI-based (medium-confidence)	0.0	1.0	
+k141_166618	442	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_166629	74463	No	NA	78	0	10	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected; low-confidence ITR
+k141_166640	6739	No	NA	14	0	0	Low-quality	Genome-fragment	14.15	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_110514	4069	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected
+k141_110616	2087	No	NA	2	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.01	no viral genes detected
+k141_166853	2949	No	NA	8	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_166881	860	No	NA	1	1	0	Low-quality	Genome-fragment	2.52	AAI-based (high-confidence)	0.0	1.0	
+k141_166912	4600	No	NA	8	4	0	Low-quality	Genome-fragment	8.89	AAI-based (high-confidence)	0.0	1.0	
+k141_51191	6565	No	NA	9	0	0	Low-quality	Genome-fragment	16.89	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_166946	2622	No	NA	2	0	0	Low-quality	Genome-fragment	4.38	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_166951	591	No	NA	1	1	0	Low-quality	Genome-fragment	0.57	AAI-based (high-confidence)	0.0	1.0	
+k141_166953	3015	No	NA	3	2	0	Low-quality	Genome-fragment	5.04	HMM-based (lower-bound)	0.0	1.0	
+k141_166970	796	No	NA	1	1	0	Low-quality	Genome-fragment	1.49	HMM-based (lower-bound)	0.0	1.0	
+k141_166996	1653	No	NA	2	1	0	Low-quality	Genome-fragment	3.97	AAI-based (high-confidence)	0.0	1.0	
+k141_166997	3625	No	NA	1	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_51335	4091	No	NA	8	1	0	Low-quality	Genome-fragment	11.51	AAI-based (high-confidence)	0.0	1.01	
+k141_110950	4822	No	NA	5	0	0	Low-quality	Genome-fragment	8.18	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_167254	529	No	NA	2	2	0	Low-quality	Genome-fragment	1.18	AAI-based (medium-confidence)	0.0	1.0	
+k141_111047	11433	No	NA	28	5	0	Low-quality	Genome-fragment	19.66	HMM-based (lower-bound)	0.0	1.0	
+k141_51564	381	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_111114	2649	No	NA	2	0	2	Low-quality	Genome-fragment	2.49	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_167327	535	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_111273	2697	No	NA	2	1	0	Low-quality	Genome-fragment	4.68	HMM-based (lower-bound)	0.0	1.0	
+k141_167357	326	No	NA	1	1	0	Low-quality	Genome-fragment	0.5	HMM-based (lower-bound)	0.0	1.0	
+k141_167375	614	No	NA	1	1	0	Low-quality	Genome-fragment	1.32	AAI-based (medium-confidence)	0.0	1.0	
+k141_167382	1260	No	NA	2	1	0	Low-quality	Genome-fragment	3.55	AAI-based (high-confidence)	0.0	1.0	
+k141_111340	2604	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_51699	673	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_51750	1071	No	NA	4	4	0	Low-quality	Genome-fragment	1.76	HMM-based (lower-bound)	0.0	1.0	
+k141_111469	749	No	NA	1	1	0	Low-quality	Genome-fragment	1.84	AAI-based (medium-confidence)	0.0	1.0	
+k141_167540	3152	No	NA	7	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_167581	318	No	NA	1	1	0	Low-quality	Genome-fragment	0.19	HMM-based (lower-bound)	0.0	1.0	
+k141_51964	3957	No	NA	6	0	3	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_51974	3287	No	NA	1	1	0	Low-quality	Genome-fragment	4.66	AAI-based (high-confidence)	0.0	1.0	
+k141_167669	244	No	NA	2	1	0	Low-quality	Genome-fragment	0.47	AAI-based (medium-confidence)	0.0	1.0	
+k141_111646	347	No	NA	1	0	0	Low-quality	Genome-fragment	1.37	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_52080	2960	No	NA	4	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_167719	351	No	NA	1	1	0	Low-quality	Genome-fragment	0.81	HMM-based (lower-bound)	0.0	1.0	
+k141_167728	5794	No	NA	8	4	0	Low-quality	Genome-fragment	12.11	AAI-based (high-confidence)	0.0	1.0	
+k141_111769	522	No	NA	1	1	0	Low-quality	Genome-fragment	1.13	AAI-based (high-confidence)	0.0	1.0	
+k141_111796	7811	No	NA	10	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_111811	24345	No	NA	43	2	2	Low-quality	Genome-fragment	15.89	AAI-based (medium-confidence)	0.0	1.0	
+k141_52301	655	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_52347	403	No	NA	2	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_52363	1118	No	NA	4	4	0	Low-quality	Genome-fragment	2.43	AAI-based (high-confidence)	0.0	1.0	
+k141_167928	5033	No	NA	9	0	0	Low-quality	Genome-fragment	13.04	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_52394	12512	Yes	3268	15	2	6	Low-quality	Genome-fragment	4.79	AAI-based (medium-confidence)	73.88	1.0	
+k141_111964	445	No	NA	1	1	0	Low-quality	Genome-fragment	3.16	AAI-based (high-confidence)	0.0	1.0	
+k141_111982	1470	No	NA	4	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_112013	1760	No	NA	2	1	0	Low-quality	Genome-fragment	5.27	AAI-based (medium-confidence)	0.0	1.0	
+k141_52494	4043	No	NA	9	0	0	Low-quality	Genome-fragment	11.89	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_112105	1520	No	NA	3	2	0	Low-quality	Genome-fragment	3.16	AAI-based (medium-confidence)	0.0	1.0	
+k141_168321	3718	No	NA	8	1	0	Low-quality	Genome-fragment	6.09	AAI-based (high-confidence)	0.0	1.0	
+k141_168327	580	No	NA	3	0	0	Low-quality	Genome-fragment	1.49	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_52855	766	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_112280	474	No	NA	2	2	0	Low-quality	Genome-fragment	1.04	AAI-based (medium-confidence)	0.0	1.0	
+k141_112332	527	No	NA	2	1	0	Low-quality	Genome-fragment	1.03	AAI-based (high-confidence)	0.0	1.0	
+k141_52956	6000	Yes	3070	9	1	1	Low-quality	Genome-fragment	4.72	AAI-based (high-confidence)	48.83	1.0	
+k141_112359	4766	No	NA	5	5	0	Low-quality	Genome-fragment	10.1	AAI-based (high-confidence)	0.0	1.0	
+k141_168559	3022	No	NA	3	0	2	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_112518	304	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_168626	2204	No	NA	2	1	0	Low-quality	Genome-fragment	3.67	HMM-based (lower-bound)	0.0	1.0	
+k141_53155	1351	No	NA	1	1	0	Low-quality	Genome-fragment	2.53	AAI-based (high-confidence)	0.0	1.0	
+k141_168693	11493	No	NA	11	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_53251	348	No	NA	1	1	0	Low-quality	Genome-fragment	0.21	HMM-based (lower-bound)	0.0	1.0	
+k141_168735	1075	No	NA	2	2	0	Low-quality	Genome-fragment	1.92	HMM-based (lower-bound)	0.0	1.0	
+k141_53289	770	No	NA	2	0	0	Low-quality	Genome-fragment	1.2	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_168800	1105	No	NA	3	3	0	Low-quality	Genome-fragment	3.64	AAI-based (high-confidence)	0.0	1.0	
+k141_168900	360	No	NA	1	1	0	Low-quality	Genome-fragment	0.94	AAI-based (medium-confidence)	0.0	1.0	
+k141_53399	25181	No	NA	29	4	4	Low-quality	Genome-fragment	30.1	HMM-based (lower-bound)	0.0	1.0	
+k141_169040	995	No	NA	2	1	0	Low-quality	Genome-fragment	2.41	AAI-based (medium-confidence)	0.0	1.0	
+k141_53466	743	No	NA	1	0	0	Low-quality	Genome-fragment	1.41	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_169233	342	No	NA	1	1	0	Low-quality	Genome-fragment	0.79	HMM-based (lower-bound)	0.0	1.0	
+k141_169327	2625	No	NA	2	0	0	Low-quality	Genome-fragment	1.52	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_169334	708	No	NA	1	1	0	Low-quality	Genome-fragment	1.38	AAI-based (medium-confidence)	0.0	1.0	
+k141_169371	611	No	NA	1	1	0	Low-quality	Genome-fragment	0.91	HMM-based (lower-bound)	0.0	1.0	
+k141_169452	723	No	NA	2	1	0	Low-quality	Genome-fragment	1.7	AAI-based (high-confidence)	0.0	1.0	
+k141_169470	3690	No	NA	1	0	0	Low-quality	Genome-fragment	2.47	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_113177	465	No	NA	1	1	0	Low-quality	Genome-fragment	1.39	AAI-based (high-confidence)	0.0	1.0	
+k141_169510	2429	No	NA	3	2	0	Low-quality	Genome-fragment	4.7	AAI-based (high-confidence)	0.0	1.0	
+k141_113217	3109	No	NA	7	1	0	Low-quality	Genome-fragment	9.55	AAI-based (high-confidence)	0.0	1.0	
+k141_113258	4288	No	NA	8	2	0	Low-quality	Genome-fragment	2.57	HMM-based (lower-bound)	0.0	1.0	
+k141_169555	26261	No	NA	33	23	0	Medium-quality	Genome-fragment	65.56	AAI-based (high-confidence)	0.0	1.0	
+k141_169577	1860	No	NA	3	3	0	Low-quality	Genome-fragment	5.83	AAI-based (high-confidence)	0.0	1.0	
+k141_53694	440	No	NA	1	1	0	Low-quality	Genome-fragment	0.94	AAI-based (high-confidence)	0.0	1.0	
+k141_53717	5143	No	NA	9	0	1	Low-quality	Genome-fragment	12.04	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_169652	2122	No	NA	5	1	0	Low-quality	Genome-fragment	2.48	HMM-based (lower-bound)	0.0	1.0	
+k141_169721	920	No	NA	2	0	0	Low-quality	Genome-fragment	1.86	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_169747	598	No	NA	1	1	0	Low-quality	Genome-fragment	1.4	HMM-based (lower-bound)	0.0	1.0	
+k141_53958	657	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_53959	672	No	NA	1	0	0	Low-quality	Genome-fragment	1.54	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_169809	485	No	NA	1	0	0	Low-quality	Genome-fragment	0.98	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_169841	2203	No	NA	5	1	0	Low-quality	Genome-fragment	5.12	AAI-based (high-confidence)	0.0	1.0	
+k141_113374	1305	No	NA	2	1	0	Low-quality	Genome-fragment	1.62	HMM-based (lower-bound)	0.0	1.0	
+k141_113459	396	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_169960	2080	No	NA	2	0	1	Low-quality	Genome-fragment	2.73	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_170011	6669	No	NA	5	0	0	Low-quality	Genome-fragment	10.26	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_54213	6612	No	NA	11	1	2	Low-quality	Genome-fragment	8.37	AAI-based (high-confidence)	0.0	1.0	
+k141_54263	674	No	NA	2	1	0	Low-quality	Genome-fragment	0.69	AAI-based (medium-confidence)	0.0	1.0	
+k141_170074	4346	No	NA	8	0	1	Low-quality	Genome-fragment	11.25	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_170203	576	No	NA	1	1	0	Low-quality	Genome-fragment	1.08	AAI-based (medium-confidence)	0.0	1.0	
+k141_54450	400	No	NA	1	1	0	Low-quality	Genome-fragment	1.16	AAI-based (high-confidence)	0.0	1.0	
+k141_54695	4799	No	NA	2	0	1	Low-quality	Genome-fragment	5.23	AAI-based (medium-confidence)	0.0	1.02	no viral genes detected
+k141_54704	1805	No	NA	1	1	0	Low-quality	Genome-fragment	4.29	AAI-based (high-confidence)	0.0	1.0	
+k141_113989	20870	No	NA	23	9	0	Medium-quality	Genome-fragment	64.38	AAI-based (high-confidence)	0.0	1.0	
+k141_114013	355	No	NA	2	1	0	Low-quality	Genome-fragment	0.7	AAI-based (high-confidence)	0.0	1.0	
+k141_114021	3728	No	NA	5	0	1	Low-quality	Genome-fragment	6.93	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_170940	621	No	NA	2	1	0	Low-quality	Genome-fragment	1.29	AAI-based (high-confidence)	0.0	1.0	
+k141_114328	2034	No	NA	2	2	0	Low-quality	Genome-fragment	5.4	AAI-based (high-confidence)	0.0	1.0	
+k141_171112	1338	No	NA	3	2	0	Low-quality	Genome-fragment	2.74	AAI-based (medium-confidence)	0.0	1.0	
+k141_171149	5277	No	NA	8	1	0	Low-quality	Genome-fragment	3.5	AAI-based (high-confidence)	0.0	1.0	
+k141_55219	5487	No	NA	7	2	0	Low-quality	Genome-fragment	8.68	AAI-based (high-confidence)	0.0	1.0	
+k141_55464	2954	No	NA	4	2	0	Low-quality	Genome-fragment	4.69	AAI-based (high-confidence)	0.0	1.0	
+k141_55509	394	No	NA	1	0	0	Low-quality	Genome-fragment	0.61	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_55533	615	No	NA	2	1	0	Low-quality	Genome-fragment	0.71	HMM-based (lower-bound)	0.0	1.0	
+k141_55550	5816	No	NA	15	0	0	Low-quality	Genome-fragment	10.18	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_114498	336	No	NA	1	1	0	Low-quality	Genome-fragment	0.39	HMM-based (lower-bound)	0.0	1.0	
+k141_55624	305	No	NA	1	0	0	Low-quality	Genome-fragment	0.74	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_55694	4145	No	NA	9	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_171727	2586	No	NA	1	1	0	Low-quality	Genome-fragment	6.61	AAI-based (high-confidence)	0.0	1.0	
+k141_114703	2880	No	NA	3	1	0	Low-quality	Genome-fragment	5.98	AAI-based (high-confidence)	0.0	1.0	
+k141_55803	747	No	NA	2	1	0	Low-quality	Genome-fragment	1.35	AAI-based (high-confidence)	0.0	1.0	
+k141_55826	1163	No	NA	3	2	0	Low-quality	Genome-fragment	2.5	AAI-based (high-confidence)	0.0	1.0	
+k141_171815	4161	No	NA	5	4	0	Low-quality	Genome-fragment	8.8	AAI-based (high-confidence)	0.0	1.0	
+k141_114822	599	No	NA	1	1	0	Low-quality	Genome-fragment	1.65	AAI-based (high-confidence)	0.0	1.0	
+k141_114840	7454	No	NA	11	2	0	Low-quality	Genome-fragment	16.24	HMM-based (lower-bound)	0.0	1.0	
+k141_114843	5449	No	NA	11	2	0	Low-quality	Genome-fragment	11.35	AAI-based (high-confidence)	0.0	1.0	
+k141_171940	5496	Yes	3848	6	2	1	Low-quality	Genome-fragment	4.79	AAI-based (high-confidence)	29.99	1.0	
+k141_56108	4676	No	NA	6	0	0	Low-quality	Genome-fragment	10.4	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_56153	452	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_56231	500	No	NA	2	1	0	Low-quality	Genome-fragment	0.75	HMM-based (lower-bound)	0.0	1.0	
+k141_114996	1877	No	NA	5	2	0	Low-quality	Genome-fragment	2.29	AAI-based (medium-confidence)	0.0	1.0	
+k141_172131	3547	No	NA	9	7	0	Low-quality	Genome-fragment	7.14	AAI-based (high-confidence)	0.0	1.0	
+k141_115018	657	No	NA	1	1	0	Low-quality	Genome-fragment	1.69	AAI-based (medium-confidence)	0.0	1.0	
+k141_56411	1519	No	NA	4	0	0	Low-quality	Genome-fragment	3.82	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_56435	1912	No	NA	3	2	0	Low-quality	Genome-fragment	3.96	AAI-based (high-confidence)	0.0	1.0	
+k141_56456	1108	No	NA	1	1	0	Low-quality	Genome-fragment	2.63	AAI-based (medium-confidence)	0.0	1.0	
+k141_56490	492	No	NA	2	1	0	Low-quality	Genome-fragment	0.91	HMM-based (lower-bound)	0.0	1.0	
+k141_56538	1226	No	NA	2	2	0	Low-quality	Genome-fragment	2.83	AAI-based (medium-confidence)	0.0	1.0	
+k141_172364	4112	No	NA	9	3	1	Low-quality	Genome-fragment	9.93	AAI-based (medium-confidence)	0.0	1.0	
+k141_172370	333	No	NA	1	1	0	Low-quality	Genome-fragment	0.62	HMM-based (lower-bound)	0.0	1.0	
+k141_172380	2610	No	NA	4	0	1	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_172412	2206	No	NA	3	1	0	Low-quality	Genome-fragment	4.83	AAI-based (medium-confidence)	0.0	1.0	
+k141_56599	729	No	NA	2	2	0	Low-quality	Genome-fragment	1.73	AAI-based (medium-confidence)	0.0	1.0	
+k141_56648	413	No	NA	2	0	0	Low-quality	Genome-fragment	1.04	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_172446	99687	No	NA	104	16	1	Complete	High-quality	100.0	DTR (high-confidence)	0.0	1.0	
+k141_172450	10491	No	NA	19	2	0	Low-quality	Genome-fragment	4.71	HMM-based (lower-bound)	0.0	1.01	low-confidence DTR
+k141_172459	6036	No	NA	9	4	0	Complete	High-quality	100.0	DTR (high-confidence)	0.0	1.02	
+k141_56751	3703	No	NA	1	0	1	Low-quality	Genome-fragment	1.55	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_56920	761	No	NA	1	1	0	Low-quality	Genome-fragment	1.28	HMM-based (lower-bound)	0.0	1.0	
+k141_56983	3465	No	NA	6	0	5	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_57061	395	No	NA	1	0	0	Not-determined	Genome-fragment	NA	NA	0.0	1.0	no viral genes detected
+k141_57125	758	No	NA	1	0	0	Low-quality	Genome-fragment	1.47	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_57286	726	No	NA	1	1	0	Low-quality	Genome-fragment	1.17	HMM-based (lower-bound)	0.0	1.0	
+k141_57335	655	No	NA	1	1	0	Low-quality	Genome-fragment	1.6	AAI-based (high-confidence)	0.0	1.0	
+k141_57404	4379	No	NA	4	0	2	Low-quality	Genome-fragment	5.59	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_57471	3322	No	NA	5	0	0	Low-quality	Genome-fragment	8.19	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_337|provirus_38259_54047	15789	Yes	13233	23	10	4	Low-quality	Genome-fragment	32.79	AAI-based (medium-confidence)	16.19	1.0	
+k141_376|provirus_59_15853	15795	No	NA	25	4	1	Low-quality	Genome-fragment	31.59	AAI-based (high-confidence)	0.0	1.0	
+k141_115599|provirus_361_72061	71701	No	NA	96	8	4	Medium-quality	Genome-fragment	64.62	AAI-based (medium-confidence)	0.0	1.0	
+k141_115599|provirus_84126_116197	32072	No	NA	34	3	1	Low-quality	Genome-fragment	28.88	AAI-based (medium-confidence)	0.0	1.0	
+k141_59077|provirus_2_47030	47029	No	NA	58	26	1	High-quality	High-quality	98.92	AAI-based (high-confidence)	0.0	1.0	
+k141_59081|provirus_25078_37764	12687	No	NA	21	4	0	Low-quality	Genome-fragment	35.24	AAI-based (high-confidence)	0.0	1.0	
+k141_3032|provirus_59207_73198	13992	No	NA	15	4	0	Low-quality	Genome-fragment	40.93	AAI-based (high-confidence)	0.0	1.0	
+k141_118063|provirus_72170_112419	40250	Yes	18983	46	8	5	Medium-quality	Genome-fragment	50.09	AAI-based (high-confidence)	52.84	1.0	
+k141_118603|provirus_16770_43932	27163	No	NA	33	15	1	Medium-quality	Genome-fragment	73.86	AAI-based (high-confidence)	0.0	1.0	
+k141_4175|provirus_3240_11351	8112	No	NA	18	4	1	Low-quality	Genome-fragment	18.07	AAI-based (high-confidence)	0.0	1.0	
+k141_119523|provirus_13045_39102	26058	No	NA	28	1	5	Low-quality	Genome-fragment	36.66	HMM-based (lower-bound)	0.0	1.0	
+k141_4771|provirus_148_40086	39939	Yes	35071	65	21	4	High-quality	High-quality	93.33	AAI-based (high-confidence)	12.19	1.0	
+k141_5673|provirus_104278_155588	51311	Yes	43531	80	33	4	Complete	High-quality	100.0	Provirus (high-confidence)	15.16	1.0	
+k141_121011|provirus_6871_17359	10489	No	NA	17	2	1	Low-quality	Genome-fragment	6.66	HMM-based (lower-bound)	0.0	1.0	
+k141_121231|provirus_166_26429	26264	No	NA	19	1	2	Medium-quality	Genome-fragment	56.59	AAI-based (medium-confidence)	0.0	1.0	
+k141_122012|provirus_1_22670	22670	No	NA	28	13	1	Medium-quality	Genome-fragment	63.0	AAI-based (high-confidence)	0.0	1.0	
+k141_123240|provirus_20321_51307	30987	No	NA	36	2	3	Medium-quality	Genome-fragment	52.09	AAI-based (medium-confidence)	0.0	1.0	
+k141_123771|provirus_1_25436	25436	No	NA	33	10	0	Medium-quality	Genome-fragment	88.17	AAI-based (high-confidence)	0.0	1.0	
+k141_9387|provirus_33096_59169	26074	No	NA	49	11	0	Low-quality	Genome-fragment	45.82	AAI-based (high-confidence)	0.0	1.0	
+k141_10045|provirus_34702_67452	32751	No	NA	48	14	2	Medium-quality	Genome-fragment	87.12	AAI-based (high-confidence)	0.0	1.0	
+k141_125080|provirus_101_60336	60236	No	NA	90	19	2	High-quality	High-quality	98.56	AAI-based (high-confidence)	0.0	1.0	
+k141_125295|provirus_392_13320	12929	Yes	9543	13	3	2	Low-quality	Genome-fragment	23.39	AAI-based (high-confidence)	26.19	1.0	
+k141_125684|provirus_160_37452	37293	No	NA	48	20	0	High-quality	High-quality	97.28	AAI-based (high-confidence)	0.0	1.0	
+k141_68957|provirus_33621_101114	67494	No	NA	106	23	1	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	contig >1.5x longer than expected genome length
+k141_11063|provirus_49_19321	19273	No	NA	39	3	0	Low-quality	Genome-fragment	31.94	AAI-based (high-confidence)	0.0	1.0	
+k141_69989|provirus_3_30523	30521	No	NA	45	20	0	Medium-quality	Genome-fragment	89.99	AAI-based (medium-confidence)	0.0	1.0	
+k141_127463|provirus_25495_42375	16881	No	NA	31	10	0	Low-quality	Genome-fragment	49.36	AAI-based (high-confidence)	0.0	1.0	
+k141_70683|provirus_12731_27962	15232	No	NA	30	2	0	Low-quality	Genome-fragment	40.45	AAI-based (medium-confidence)	0.0	1.0	
+k141_12661|provirus_51981_61322	9342	Yes	6902	13	3	2	Low-quality	Genome-fragment	5.53	AAI-based (medium-confidence)	26.12	1.0	
+k141_71338|provirus_80188_119022	38835	No	NA	60	22	0	Medium-quality	Genome-fragment	61.92	AAI-based (medium-confidence)	0.0	1.0	
+k141_13264|provirus_3_30447	30445	No	NA	42	17	3	Medium-quality	Genome-fragment	81.4	AAI-based (high-confidence)	0.0	1.0	
+k141_14338|provirus_3_19999	19997	No	NA	25	1	3	Low-quality	Genome-fragment	12.74	HMM-based (lower-bound)	0.0	1.01	
+k141_130608|provirus_3_7522	7520	No	NA	11	2	0	Low-quality	Genome-fragment	6.37	AAI-based (high-confidence)	0.0	1.0	
+k141_15774|provirus_82348_100367	18020	Yes	9777	14	2	4	Low-quality	Genome-fragment	5.78	AAI-based (medium-confidence)	45.74	1.0	
+k141_74572|provirus_47095_79738	32644	No	NA	53	15	0	High-quality	High-quality	94.23	AAI-based (high-confidence)	0.0	1.0	
+k141_16434|provirus_88664_104402	15739	No	NA	28	5	1	Low-quality	Genome-fragment	35.64	AAI-based (high-confidence)	0.0	1.0	
+k141_133327|provirus_125078_178478	53401	Yes	40032	60	27	4	Medium-quality	Genome-fragment	82.45	AAI-based (high-confidence)	25.04	1.0	
+k141_134330|provirus_18993_46081	27089	No	NA	36	14	1	Medium-quality	Genome-fragment	72.39	AAI-based (high-confidence)	0.0	1.0	
+k141_135011|provirus_1_68017	68017	Yes	63732	98	31	5	High-quality	High-quality	100.0	AAI-based (high-confidence)	6.3	1.0	
+k141_77814|provirus_304_57520	57217	No	NA	77	13	2	High-quality	High-quality	98.01	AAI-based (high-confidence)	0.0	1.0	
+k141_77814|provirus_76123_87928	11806	No	NA	22	3	0	Low-quality	Genome-fragment	28.09	AAI-based (medium-confidence)	0.0	1.0	
+k141_20372|provirus_21282_108786	87505	Yes	40632	85	6	16	Medium-quality	Genome-fragment	62.07	AAI-based (high-confidence)	53.57	1.0	
+k141_22528|provirus_20570_42484	21915	No	NA	33	10	0	Medium-quality	Genome-fragment	54.18	AAI-based (high-confidence)	0.0	1.0	
+k141_22643|provirus_34640_48819	14180	No	NA	22	2	0	Medium-quality	Genome-fragment	74.41	AAI-based (high-confidence)	0.0	1.0	
+k141_22911|provirus_22981_77551	54571	No	NA	72	15	4	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+k141_138458|provirus_213_58030	57818	No	NA	88	31	0	High-quality	High-quality	97.67	AAI-based (high-confidence)	0.0	1.0	
+k141_139501|provirus_383_17230	16848	Yes	8187	17	3	3	Low-quality	Genome-fragment	20.04	AAI-based (high-confidence)	51.41	1.0	
+k141_83146|provirus_7704_18986	11283	No	NA	14	4	1	Low-quality	Genome-fragment	17.17	HMM-based (lower-bound)	0.0	1.0	
+k141_25254|provirus_49761_57016	7256	No	NA	15	1	0	Low-quality	Genome-fragment	15.14	AAI-based (high-confidence)	0.0	1.0	
+k141_83895|provirus_94_56919	56826	Yes	50071	69	31	6	Medium-quality	Genome-fragment	84.27	AAI-based (high-confidence)	11.89	1.0	
+k141_143404|provirus_13342_56146	42805	No	NA	58	9	3	Medium-quality	Genome-fragment	78.04	HMM-based (lower-bound)	0.0	1.0	
+k141_87683|provirus_3658_34483	30826	No	NA	42	21	0	High-quality	High-quality	98.28	AAI-based (high-confidence)	0.0	1.0	
+k141_145009|provirus_116752_191773	75022	No	NA	95	11	6	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+k141_29560|provirus_129404_170756	41353	No	NA	72	15	1	High-quality	High-quality	100.0	AAI-based (high-confidence)	0.0	1.0	
+k141_88651|provirus_19890_41475	21586	No	NA	16	0	1	Medium-quality	Genome-fragment	50.4	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_89819|provirus_2979_8794	5816	No	NA	16	0	0	Low-quality	Genome-fragment	6.96	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
+k141_92182|provirus_2_28800	28799	Yes	24404	46	22	3	Medium-quality	Genome-fragment	59.12	AAI-based (high-confidence)	15.26	1.0	
+k141_149282|provirus_24032_32348	8317	No	NA	12	1	0	Low-quality	Genome-fragment	24.27	AAI-based (high-confidence)	0.0	1.0	
+k141_95726|provirus_6484_11667	5184	No	NA	14	1	0	Low-quality	Genome-fragment	9.67	AAI-based (high-confidence)	0.0	1.0	
+k141_99607|provirus_105011_145436	40426	Yes	36017	54	22	6	High-quality	High-quality	100.0	AAI-based (high-confidence)	10.91	1.0	
+k141_40368|provirus_28013_38799	10787	No	NA	14	0	3	Low-quality	Genome-fragment	1.83	AAI-based (medium-confidence)	0.0	1.0	no viral genes detected
+k141_41797|provirus_10703_23967	13265	Yes	9319	20	2	3	Medium-quality	Genome-fragment	72.77	AAI-based (medium-confidence)	29.75	1.0	
+k141_102228|provirus_63214_71560	8347	No	NA	20	3	0	Low-quality	Genome-fragment	18.74	AAI-based (high-confidence)	0.0	1.0	
+k141_104696|provirus_10119_44551	34433	No	NA	38	21	0	Medium-quality	Genome-fragment	71.62	AAI-based (high-confidence)	0.0	1.0	
+k141_46768|provirus_3_10048	10046	No	NA	11	3	1	Low-quality	Genome-fragment	24.64	AAI-based (high-confidence)	0.0	1.0	
+k141_163233|provirus_3_17405	17403	No	NA	34	3	1	Low-quality	Genome-fragment	27.75	AAI-based (high-confidence)	0.0	1.0	
+k141_107210|provirus_2_18631	18630	No	NA	29	5	0	Low-quality	Genome-fragment	30.31	AAI-based (medium-confidence)	0.0	1.0	
+k141_107848|provirus_189_16046	15858	No	NA	29	2	1	Low-quality	Genome-fragment	42.34	AAI-based (high-confidence)	0.0	1.0	
+k141_164535|provirus_1_10052	10052	No	NA	13	1	0	Low-quality	Genome-fragment	2.85	HMM-based (lower-bound)	0.0	1.0	
+k141_49349|provirus_3_6344	6342	Yes	5415	10	2	1	Low-quality	Genome-fragment	10.28	AAI-based (high-confidence)	14.62	1.0	
+k141_166801|provirus_89_27720	27632	No	NA	41	1	1	Medium-quality	Genome-fragment	72.44	AAI-based (medium-confidence)	0.0	1.0	
+k141_53478|provirus_44_159262	159219	No	NA	246	41	2	High-quality	High-quality	98.29	AAI-based (high-confidence)	0.0	1.0	
+k141_169938|provirus_22703_32345	9643	Yes	7171	9	3	1	High-quality	High-quality	100.0	AAI-based (high-confidence)	25.64	1.0	contig >1.5x longer than expected genome length
+k141_169972|provirus_239_14312	14074	Yes	9597	13	3	3	Low-quality	Genome-fragment	23.35	AAI-based (high-confidence)	31.81	1.0	
+k141_56818|provirus_155_7424	7270	No	NA	6	1	0	Low-quality	Genome-fragment	19.34	AAI-based (medium-confidence)	0.0	1.0	
+k141_57458|provirus_13115_23372	10258	No	NA	15	0	2	Low-quality	Genome-fragment	26.43	AAI-based (high-confidence)	0.0	1.0	no viral genes detected
