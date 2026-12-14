@@ -295,7 +295,7 @@ This file contains the extracted unmapped reads intended for downstream metageno
 - [18_ERR14838507_host_removal_fastq_extraction_summary.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/host_removal_ONT_long_reads/18_ERR14838507_host_removal_fastq_extraction_summary.txt) – Extraction summary report
 - host_removal-ont-long-reads/reads_ERR14838507.fastq - FASTQ extraction was successful; however, zero reads mapped to hg38, requiring further verification of host removal.
 
-### iv. Host mapping cross validation (ONT Long Reads)
+**iv. Host mapping cross validation (ONT Long Reads)**
 
 To validate the Minimap2 alignment workflow - A positive control was performed by generating 50 synthetic human reads (5,000 bp each) from hg38 and aligning them using Minimap2 *(map-ont)*. Samtools was used to calculate mapping statistics to validate the alignment workflow and investigate the zero-mapping result observed during host removal.
 
@@ -328,20 +328,19 @@ To validate the Minimap2 alignment workflow - A positive control was performed b
 
 - [Post host removal ONT report](YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/20_long_reads_host_removed/NanoPlot-report.html)
   
-## 4. Metagenomic Assembly for short reads and longs reads 
+## Stage 4(a): Metagenomic Assembly for short reads and longs reads 
 
 Metagenomic assembly is the process of combining sequencing reads to reconstruct longer DNA sequences called contigs. It can be performed using both **short-read** and **long-read** sequencing data separately with their respective tools. We perform assembly to reconstruct genomic fragments from microbial communities, making it easier to identify microorganisms, enabling the detection and characterization of prophages and other viral sequences within microbial communities. It also helps identify potential microbial hosts of these viruses and supports the study of virus–host relationships.
 
-### i. Short-Read Metagenomic Assembly Using MEGAHIT
+**i. Short-Read Metagenomic Assembly Using MEGAHIT**
 
-Paired-end short-read metagenomic assembly was performed using MEGAHIT to reconstruct longer DNA sequences (contigs) from overlapping sequencing reads. MEGAHIT uses iterative k-mer-based graph construction to generate contigs. The default `--min-contig-len` parameter was set to 200 bp, excluding contigs shorter than 200 bp from the final assembly.
+Paired-end short-read metagenomic assembly was performed using **MEGAHIT** to reconstruct longer DNA sequences (contigs) from overlapping sequencing reads. MEGAHIT uses iterative k-mer-based graph construction to generate contigs. The default `--min-contig-len` parameter was set to 200 bp, excluding contigs shorter than 200 bp from the final assembly.
 
-**Tool** MEGAHIT v1.2.9 
+**Tool** **MEGAHIT (v1.2.9)**
 
 **Input files**
 
 - R1: ERR14836067_cleaned_1.fastq.gz
-  
 - R2: ERR14836067_cleaned_2.fastq.gz
 
 **Output file**
@@ -357,11 +356,11 @@ Paired-end short-read metagenomic assembly was performed using MEGAHIT to recons
 - Maximum contig length: 459,259 bp
 - Average contig length: 1,819 bp
 
-### ii. Quality Assessment of Short-Read Assembly Using QUAST
+**ii. Quality Assessment of Short-Read Assembly Using QUAST**
 
 - The quality of the MEGAHIT-assembled contigs was assessed using QUAST **(Quality Assessment Tool for Genome Assemblies)**. QUAST evaluates assembly statistics, including contig length, N50, L50, and total assembly length, to assess the overall assembly quality.
 
-**Tool:** QUAST v5.2.0 
+**Tool:** **QUAST v5.2.0**
 
 **Input file:**
 
@@ -369,7 +368,7 @@ ERR14836067.contigs.fa
 
 **Output files:**
 
-link[assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/]
+[QUAST_Short_Read_report.html](
 
 QUAST applied its default minimum contig length threshold of 500 bp for statistical calculations. Contigs shorter than 500 bp were excluded from the reported statistics. These shorter contigs remained present in the original MEGAHIT assembly FASTA file and were not deleted or modified.
 
@@ -382,35 +381,36 @@ QUAST applied its default minimum contig length threshold of 500 bp for statisti
 - GC content - Undefined
 - Ns per 100 kbp - 0
 
-## ONT Read Subsampling and FASTQ Extraction
+## Stage 4(b): Long-Read Metagenomic Assembly Using MetaFlye
 
-Since Host-filtered ONT reads from sample ERR14838507 has large amount of long reads (7.19 GB) were randomly subsampled to approximately 2 Gb with a fixed random seed (42) to check the outputs of following steps on a small scale. A total of **395,514 reads (1,999,999,560 bp approximately 2 GB)** were selected. The selected reads were extracted from the original ONT FASTQ file using **seqtk**. The resulting compressed FASTQ file contained 395,514 reads, totaling approximately 2 Gb.
+**i. ONT Read Subsampling and FASTQ Extraction**
 
-Input files:
+Since Host-filtered ONT reads from sample ERR14838507 has large amount of long reads **(7.29 M reads and 32.23 Gb)** were randomly subsampled to approximately 2 Gb with a fixed random seed (42) to check the outputs and results of following steps on a small scale. A total of **395,514 reads (1,999,999,560 bp approximately 2 Gb)** were selected. The selected reads were extracted from the original ONT FASTQ file using **seqtk**. The resulting compressed FASTQ file contained 395,514 reads, totaling approximately 2 Gb.
+
+**Input files:**
+
 - Read metadata: read_qual_ERR14838507.tsv
 - Source FASTQ: reads_ERR14838507.fastq.gz (host-filtered ONT reads).
 
-Output files:
+**Output files:**
 
 - reads_ERR14838507_subsampled.fastq.gz – Extracted 2 GB ONT reads.
 - extraction_summary.txt – Extraction statistics and validation results.
 
-## Metagenomic Assembly Using MetaFlye
+**ii. Metagenomic Assembly Using MetaFlye**
 
 The verified 2 Gb ONT dataset was assembled using **Flye v2.9.2-b1786** in metagenomic mode with high-quality nanopore read settings (--nano-hq), and an estimated genome size of 200 Mb.
 
-Input files:
+**Input files:**
 
 - reads_ERR14838507_subsampled.fastq.gz
 - verification_summary.txt
 
-Parameter:
+**Parameter:**
 
 - Assembler:	Flye v2.9.2-b1786
-  
 - Assembly mode	ONT high-quality (--nano-hq)
-  
-- Metagenomic mode	--meta
+- Metagenomic mode:	--meta
 
 **Output files:**
 
@@ -428,20 +428,19 @@ assemblies/subsampled_2GB_metaflye/
 |Mean Coverage                  |       11×                    |
 
 - MetaFlye successfully generated a 160.65 Mb metagenomic assembly from the **2 Gb ONT read dataset, with an N50 of 128.5 kb.**
-
 - The 2 Gb subsampled ONT FASTQ file was assessed using **NanoPlot v1.41.6** to evaluate read length and quality distributions.
 
-**Input:** results/long_read_subsampling_2GB/ERR14838507/reads_ERR14838507_subsampled.fastq.gz
+**Input file:** results/long_read_subsampling_2GB/ERR14838507/reads_ERR14838507_subsampled.fastq.gz
 
-**Output:** qc/40_long_reads_subsampled_2GB_20261126_184507/NanoPlot-report.html
+**Output file:** [qc/40_long_reads_subsampled_2GB_20261126_184507/NanoPlot-report.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/40_long_reads_subsampled_2GB_/NanoPlot-report.html)
 
-### Quality Assessment of long-Read Assembly Using QUAST
+**iii. Quality Assessment of long-Read Assembly Using QUAST**
 
 - The MetaFlye assembly was evaluated using QUAST for a comprehensive assessment of assembly quality and statistics.
 
-Input: assemblies/subsampled_2GB_metaflye/assembly.fasta
+**Input file:** assemblies/subsampled_2GB_metaflye/assembly.fasta
 
-Output: assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report-html
+**Output file:** [assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report-html](
 
 ## Stage 5: Metagenomic Binning and MAG Quality Assessment
 
