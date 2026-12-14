@@ -1,0 +1,30 @@
+STEP 39: SINGLE 2GB ONT METAFLYE ASSEMBLY
+============================================================
+
+Sample: ERR14838507
+
+INPUT
+FASTQ: results/long_read_subsampling_2GB/ERR14838507/reads_ERR14838507_subsampled.fastq.gz
+Verification summary: results/long_read_subsampling_2GB/ERR14838507/verification_summary.txt
+
+ASSEMBLY PARAMETERS
+Flye mode: --nano-hq
+Metagenomic mode: --meta
+Threads: 2
+Genome size: 200m
+
+OUTPUT FILES
+Assembly FASTA: assemblies/subsampled_2GB_metaflye/assembly.fasta
+Assembly information: assemblies/subsampled_2GB_metaflye/assembly_info.txt
+Assembly graph: assemblies/subsampled_2GB_metaflye/assembly_graph.gfa
+
+STATUS
+Input FASTQ integrity: PASS
+STEP 38 verification: PASS
+Assembly FASTA: PASS
+Assembly information: PASS
+Assembly graph: PASS
+
+STEP 39 STATUS: SUCCESSFUL
+Execution date: Thu Nov 26 02:21:11 CET 2026
+Log file: logs/39_metaflye_2GB_20261125_192130.log
