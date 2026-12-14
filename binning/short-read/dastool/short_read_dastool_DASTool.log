@@ -1,0 +1,36 @@
+DAS Tool 1.1.6 
+2026-11-29 15:44:05 
+
+Parameters: 
+--bins	/mnt/d/Metagenomics/D02_T2_pilot/bins/short_read/metabat.tsv,/mnt/d/Metagenomics/D02_T2_pilot/bins/short_read/maxbin.tsv,/mnt/d/Metagenomics/D02_T2_pilot/bins/short_read/concoct.tsv
+--contigs	/mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/ERR14836067.contigs.fa
+--outputbasename	/mnt/d/Metagenomics/D02_T2_pilot/binning/short_read/dastool/short_read_dastool
+--labels	metabat,maxbin,concoct
+--search_engine	diamond
+--proteins	NULL
+--write_bin_evals	FALSE
+--write_bins	TRUE
+--write_unbinned	TRUE
+--threads	1
+--score_threshold	0.5
+--duplicate_penalty	0.6
+--megabin_penalty	0.5
+--dbDirectory	db
+--resume	FALSE
+--debug	FALSE
+--version	FALSE
+--help	FALSE
+
+Dependencies: 
+prodigal	/home/yusra/miniconda3/envs/das-tool-env/bin/prodigal
+diamond	/home/yusra/miniconda3/envs/das-tool-env/bin/diamond
+pullseq	/home/yusra/miniconda3/envs/das-tool-env/bin/pullseq
+ruby	/home/yusra/miniconda3/envs/das-tool-env/bin/ruby
+usearch	
+blastp	/home/yusra/miniconda3/envs/das-tool-env/bin/blastp
+
+Analyzing assembly 
+Predicting genes 
+Annotating single copy genes using diamond 
+Dereplicating, aggregating, and scoring bins 
+Writing bins 
