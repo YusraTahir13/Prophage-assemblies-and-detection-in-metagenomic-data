@@ -1,0 +1,20 @@
+Project: D02_T2_pilot
+Step: Short-read CheckM input preparation
+Date: Tue Dec  1 12:27:41 CET 2026
+Preparation method: Symbolic links (ln -s)
+
+Source directory: binning/short_read/dastool/short_read_dastool_DASTool_bins
+Destination directory: binning/short_read/checkm_input
+Input selection: Non-empty *.fa files, excluding unbinned.fa
+MAG files linked: 47
+
+Commands used:
+1. mkdir -p binning/short_read/checkm_input
+2. find "binning/short_read/dastool/short_read_dastool_DASTool_bins" -maxdepth 1 -type f -name '*.fa' ! -name 'unbinned.fa' -size +0c -print0
+3. ln -s "/mnt/d/Metagenomics/D02_T2_pilot/binning/short_read/dastool/short_read_dastool_DASTool_bins/<filename>" "binning/short_read/checkm_input/<filename>"
+
+Software versions:
+No additional bioinformatics software was used in this preparation step.
+Utilities used: Bash, find, realpath, ln, wc
+
+Original MAG FASTA files were not copied or modified.
