@@ -574,9 +574,9 @@ The consolidated MAG FASTA files were retained for downstream quality assessment
 
 **v. MAG Quality Assessment Using CheckM**
 
-The quality of the consolidated MAGs was evaluated using CheckM v1.2.2 for short reads and the CheckM lineage-specific assessment workflow for long reads. Genome completeness and contamination were estimated using lineage-specific single-copy marker genes.
+The quality of the consolidated MAGs was evaluated using **CheckM lineage_wf** tool on europe galaxy platform (version 1.2.4 + galaxy 2) with --reduced tree option for short reads and long reads. Genome completeness and contamination were estimated using lineage-specific single-copy marker genes.
 
-Dedicated input directories were prepared using symbolic links to the consolidated MAG FASTA files. The original DAS Tool outputs were preserved.
+Dedicated input directories were prepared using symbolic links to the consolidated MAG FASTA files to exclude unbinned FASTA files while preserving the original MAG files and DAS Tool outputs unchanged.
 
 **Input directories:**
 
