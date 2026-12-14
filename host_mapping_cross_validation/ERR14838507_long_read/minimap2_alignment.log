@@ -1,0 +1,10 @@
+[M::mm_idx_gen::164.262*1.19] collected minimizers
+[M::mm_idx_gen::210.746*1.25] sorted minimizers
+[M::main::210.749*1.25] loaded/built the index for 455 target sequence(s)
+[M::mm_mapopt_update::212.926*1.25] mid_occ = 728
+[M::mm_idx_stat] kmer size: 15; skip: 10; is_hpc: 0; #seq: 455
+[M::mm_idx_stat::214.046*1.25] distinct minimizers: 100202295 (37.96% are singletons); average occurrences: 5.732; average spacing: 5.587; total length: 3209286105
+[M::worker_pipeline::214.303*1.25] mapped 50 sequences
+[M::main] Version: 2.26-r1175
+[M::main] CMD: /home/yusra/minimap2-v2.26/minimap2 -ax map-ont -t 3 /mnt/d/Metagenomics/D02_T2_pilot/references/hg38/hg38.fa /mnt/d/Metagenomics/D02_T2_pilot/host_mapping_cross_validation/ERR14838507_long_read/synthetic_positive_control.fastq
+[M::main] Real time: 215.050 sec; CPU: 267.968 sec; Peak RSS: 9.322 GB

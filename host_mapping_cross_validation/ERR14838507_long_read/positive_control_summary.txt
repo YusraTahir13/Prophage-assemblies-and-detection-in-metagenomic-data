@@ -1,0 +1,24 @@
+==========================================
+LONG-READ POSITIVE CONTROL SUMMARY
+==========================================
+
+Sample: ERR14838507
+Reference: /mnt/d/Metagenomics/D02_T2_pilot/references/hg38/hg38.fa
+Reference sequences: 455
+Minimap2 version: 2.26
+Alignment preset: map-ont
+Threads: 3
+
+Synthetic FASTQ reads: 50
+Length per read: 5000 bp
+
+Total SAM alignment records: 55
+Mapped SAM records: 55
+Unmapped SAM records: 0
+Mapped record percentage: 100.00%
+
+FASTQ: /mnt/d/Metagenomics/D02_T2_pilot/host_mapping_cross_validation/ERR14838507_long_read/synthetic_positive_control.fastq
+SAM: /mnt/d/Metagenomics/D02_T2_pilot/host_mapping_cross_validation/ERR14838507_long_read/positive_control.sam
+Minimap2 log: /mnt/d/Metagenomics/D02_T2_pilot/host_mapping_cross_validation/ERR14838507_long_read/minimap2_alignment.log
+
+==========================================
