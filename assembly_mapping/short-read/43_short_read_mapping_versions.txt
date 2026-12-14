@@ -1,0 +1,13 @@
+Project: D02_T2_pilot
+Script: 43_short_read_mapping.sh
+Sample: ERR14836067
+Date: Fri Nov 27 16:20:39 CET 2026
+
+BWA version:
+
+Program: bwa (alignment via Burrows-Wheeler transformation)
+Version: 0.7.17-r1188
+
+Samtools version:
+samtools 1.16.1
+Using htslib 1.21
