@@ -490,10 +490,10 @@ Metagenomic binning was performed independently using three binning tools: **Met
 
 - assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/ERR14836067.contigs.fa
 - assembly_mapping/short_read/ERR14836067.bam
-- assembly_mapping/short_read/ERR14836067.fa.depth.txt (short reads)
+- [assembly_mapping/short_read/ERR14836067.fa.depth.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/assembly_mapping/short-read/ERR14836067.fa.depth.txt)( (short reads)
 - assemblies/subsampled_2GB_metaflye/assembly.fasta
 - assembly_mapping/long_read/ERR14838507_lr.bam
-- assembly_mapping/long_read/ERR14838507.fa.depth.txt (long reads)
+- [assembly_mapping/long_read/ERR14838507.fa.depth.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/assembly_mapping/long-read/ERR14838507.fa.depth.txt) (long reads)
 
 **Output directories:**
 
