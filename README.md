@@ -226,9 +226,9 @@ The input file was a compressed FASTQ file containing raw, unprocessed Nanopore 
 
 **Tool:** NanoPlot v1.41.6
 
-**Output**
+**Output file**
 
-qc/14_long_reads_raw_NanoPlot-report.html
+[qc/14_long_reads_raw_NanoPlot-report.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/14_long_reads_raw/NanoPlot-report.html)
 
 ### ii. Quality Filtering and Post-Filtering QC
 
@@ -240,14 +240,12 @@ Raw Nanopore long-read sequencing data was quality-filtered using Fastplong to r
 
 The original compressed FASTQ file containing raw Nanopore sequencing reads was used as input for quality filtering.
 
-**Tool:** Fastplong v0.3.0
+**Tool:** **Fastplong v0.3.0**
 
 **Filtering Parameters**
 
 - Minimum read length: 500 bp
-
 - Quality threshold: Q10
-
 - Adapter trimming was disabled to preserve the original read sequences.
 
 **Output File**
@@ -256,7 +254,7 @@ cleaned_reads/filtered_long_reads_fastplong/ERR14838507.qc.fq.gz
 
 **Post-filtering NanoPlot QC**
 
-qc/16_long_reads_filtered_NanoPlot-report.html
+[qc/16_long_reads_filtered_NanoPlot-report.html](YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/16_long_reads_filtered_/NanoPlot-report.html)
 
 **Read-Count Summary**
 
@@ -276,13 +274,11 @@ To identify and remove potential human host-derived sequences from quality-filte
 **Tools**
 
 - Minimap2 (v2.26-r1175)
-
 - Samtools (v1.16.1)
 
 **Input files**
 
 - Quality-filtered ONT reads: ERR14838507.qc.fq.gz
-
 - Human reference genome: hg38.fa
 
 Quality-filtered ONT long reads were aligned against the human reference genome (hg38) using Minimap2 with the *map-ont preset*. The resulting SAM file was processed using Samtools to identify and extract unmapped reads. The extracted FASTQ file was subsequently validated, and alignment statistics, a summary report, and execution logs were generated.
@@ -304,20 +300,20 @@ This file contains the extracted unmapped reads intended for downstream metageno
 **Intermediate Outputs**
 
 - 18_ERR14838507_host_removal_fastq_extraction_summary.txt – Extraction summary report
-
 - FASTQ extraction was successful; however, zero reads mapped to hg38, requiring further verification of host removal.
 
 ### iv. Host mapping cross validation (ONT Long Reads)
 
 To validate the Minimap2 alignment workflow - A positive control was performed by generating 50 synthetic human reads (5,000 bp each) from hg38 and aligning them using Minimap2 *(map-ont)*. Samtools was used to calculate mapping statistics to validate the alignment workflow and investigate the zero-mapping result observed during host removal.
 
-**Input file**
+**Input files**
 
 - Human reference genome: references/hg38/hg38.fa
-  
 - Reference index: hg38.fa.fai
 
-**Output file**
+**Output folder**
+
+- [host_mapping_cross_validation_long-reads](
 
 **Result summary**
 
@@ -330,12 +326,15 @@ To validate the Minimap2 alignment workflow - A positive control was performed b
 |Unmapped records               |     0             |
 |Mapping percentage             |    100%           |
 
-**Conclusion** Minimap2 successfully aligned the synthetic human reads to hg38, confirming that the reference and alignment workflow can detect human sequences.
+**Conclusion** 
 
+- Minimap2 successfully aligned the synthetic human reads to hg38, confirming that the reference and alignment workflow can detect human sequences.
 - Post-host-removal ONT reads were subjected to quality control using NanoPlot v1.41.6 to assess read quality and length distribution.
   
-Output 
+**Output file:**
 
+- [Post host removal ONT report](YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/20_long_reads_host_removed/NanoPlot-report.html)
+  
 ## 4. Metagenomic Assembly for short reads and longs reads 
 
 Metagenomic assembly is the process of combining sequencing reads to reconstruct longer DNA sequences called contigs. It can be performed using both **short-read** and **long-read** sequencing data separately with their respective tools. We perform assembly to reconstruct genomic fragments from microbial communities, making it easier to identify microorganisms, enabling the detection and characterization of prophages and other viral sequences within microbial communities. It also helps identify potential microbial hosts of these viruses and supports the study of virus–host relationships.
