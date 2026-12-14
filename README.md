@@ -471,8 +471,8 @@ Contig coverage information was calculated using jgi_summarize_bam_contig_depths
 
 **Output directories:**
 
-- assembly_mapping/short_read/
-- assembly_mapping/long_read/
+- [assembly_mapping/short_read/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/assembly_mapping/short-read)
+- [assembly_mapping/long_read/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/assembly_mapping/long-read)
 
 | Parameter                          | Short reads        | Long reads        |
 |------------------------------------|--------------------|-------------------|
