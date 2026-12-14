@@ -1,0 +1,23 @@
+2026-11-11 14:55:13,727 NanoPlot 1.41.6 started with arguments Namespace(threads=2, verbose=False, store=False, raw=False, huge=False, outdir='/mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047', no_static=False, prefix='', tsv_stats=True, info_in_report=False, maxlength=None, minlength=None, drop_outliers=False, downsample=None, loglength=False, percentqual=False, alength=False, minqual=None, runtime_until=None, readtype='1D', barcoded=False, no_supplementary=False, color='#4CB391', colormap='Greens', format=['png'], plots=['dot'], legacy=None, listcolors=False, listcolormaps=False, no_N50=False, N50=False, title=None, font_scale=1, dpi=100, hide_stats=False, fastq=['/mnt/d/Metagenomics/D02_T2_pilot/cleaned_reads/filtered_long_reads_fastplong/ERR14838507.qc.fq.gz'], fasta=None, fastq_rich=None, fastq_minimal=None, summary=None, bam=None, ubam=None, cram=None, pickle=None, feather=None, path='/mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/')
+2026-11-11 14:55:13,728 Python version is: 3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:38:13) [GCC 12.3.0]
+2026-11-11 14:55:13,755 Nanoget: Starting to collect statistics from plain fastq file.
+2026-11-11 14:55:13,759 Nanoget: Decompressing gzipped fastq /mnt/d/Metagenomics/D02_T2_pilot/cleaned_reads/filtered_long_reads_fastplong/ERR14838507.qc.fq.gz
+2026-11-11 15:41:25,173 Reduced DataFrame memory usage from 96.27003860473633Mb to 96.27003860473633Mb
+2026-11-11 15:41:25,773 Nanoget: Gathered all metrics of 6309145 reads
+2026-11-11 15:41:30,208 Calculated statistics
+2026-11-11 15:41:30,212 Using sequenced read lengths for plotting.
+2026-11-11 15:41:30,276 NanoPlot:  Valid color #4CB391.
+2026-11-11 15:41:30,277 NanoPlot:  Valid colormap Greens.
+2026-11-11 15:41:30,578 NanoPlot:  Creating length plots for Read length.
+2026-11-11 15:41:30,583 NanoPlot:  Using 6309145 reads maximum of 269562bp.
+2026-11-11 15:41:32,284 Saved /mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/WeightedHistogramReadlength  as png (or png for --legacy)
+2026-11-11 15:41:33,760 Saved /mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/WeightedLogTransformed_HistogramReadlength  as png (or png for --legacy)
+2026-11-11 15:41:34,780 Saved /mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/Non_weightedHistogramReadlength  as png (or png for --legacy)
+2026-11-11 15:41:35,973 Saved /mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/Non_weightedLogTransformed_HistogramReadlength  as png (or png for --legacy)
+2026-11-11 15:41:37,894 Saved /mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/Yield_By_Length  as png (or png for --legacy)
+2026-11-11 15:41:37,897 Created length plots
+2026-11-11 15:41:37,900 NanoPlot: Creating Read lengths vs Average read quality plots using 6309145 reads.
+2026-11-11 15:41:39,362 Saved /mnt/d/Metagenomics/D02_T2_pilot/qc/16_long_reads_filtered_20261111_142047/LengthvsQualityScatterPlot_dot  as png (or png for --legacy)
+2026-11-11 15:41:39,364 Created LengthvsQual plot
+2026-11-11 15:41:39,365 Writing html report.
+2026-11-11 15:41:39,398 Finished!
