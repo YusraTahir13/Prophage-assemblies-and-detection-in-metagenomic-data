@@ -1,0 +1,61 @@
+/home/yusra/miniconda3/envs/quast-env/bin/quast.py -o /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/ERR14836067.contigs.fa --threads 2 --plots-format pdf
+
+Version: 5.2.0
+
+System information:
+  OS: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43 (linux_64)
+  Python version: 3.10.14
+  CPUs number: 3
+
+Started: 2026-11-26 20:46:08
+
+Logging to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/quast.log
+
+CWD: /mnt/d/Metagenomics/D02_T2_pilot/scripts
+Main parameters: 
+  MODE: default, threads: 2, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Contigs:
+  Pre-processing...
+  /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/ERR14836067.contigs.fa ==> ERR14836067.contigs
+
+2026-11-26 20:47:04
+Running Basic statistics processor...
+  Contig files: 
+    ERR14836067.contigs
+  Calculating N50 and L50...
+    ERR14836067.contigs, N50 = 9239, L50 = 4718, auN = 32370.4, Total length = 272961575, GC % = 45.79, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/basic_stats/Nx_plot.pdf
+  Drawing cumulative plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/basic_stats/GC_content_plot.pdf
+  Drawing ERR14836067.contigs GC content plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/basic_stats/ERR14836067.contigs_GC_content_plot.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-11-26 20:47:44
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2026-11-26 20:47:58
+RESULTS:
+  Text versions of total report are saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/report.html
+  PDF version (tables and plots) is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/report.pdf
+  Icarus (contig browser) is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/icarus.html
+  Log is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/QUAST_Short_Read_Full/quast.log
+
+Finished: 2026-11-26 20:48:00
+Elapsed time: 0:01:51.908784
+NOTICEs: 1; WARNINGs: 1; non-fatal ERRORs: 0
+
+Thank you for using QUAST!
