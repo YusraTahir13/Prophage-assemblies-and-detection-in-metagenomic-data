@@ -1,0 +1,24 @@
+Metrics	dataset
+number_of_reads	395514
+number_of_bases	1999999560.0
+median_read_length	3099.0
+mean_read_length	5056.7
+read_length_stdev	5422.5
+n50	9154.0
+mean_qual	17.6
+median_qual	19.9
+longest_read_(with_Q):1	154536 (12.3)
+longest_read_(with_Q):2	145296 (10.5)
+longest_read_(with_Q):3	124889 (12.8)
+longest_read_(with_Q):4	123901 (10.9)
+longest_read_(with_Q):5	111491 (10.1)
+highest_Q_read_(with_length):1	38.9 (503)
+highest_Q_read_(with_length):2	37.1 (538)
+highest_Q_read_(with_length):3	36.8 (669)
+highest_Q_read_(with_length):4	36.6 (544)
+highest_Q_read_(with_length):5	36.5 (587)
+Reads >Q10:	395287 (99.9%) 1998.6Mb
+Reads >Q15:	351189 (88.8%) 1782.5Mb
+Reads >Q20:	189740 (48.0%) 985.9Mb
+Reads >Q25:	11472 (2.9%) 17.8Mb
+Reads >Q30:	619 (0.2%) 0.5Mb
