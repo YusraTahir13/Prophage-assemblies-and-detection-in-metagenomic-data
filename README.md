@@ -526,12 +526,12 @@ Input files:
 
 **Output files**
 
-- bins/short_read/metabat.tsv
-- bins/short_read/maxbin.tsv
-- bins/short_read/concoct.tsv
-- bins/long_read/metabat.tsv
-- bins/long_read/maxbin.tsv
-- bins/long_read/concoct.tsv
+- [bins/short_read/metabat.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/short-read/metabat.tsv)
+- [bins/short_read/maxbin.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/short-read/maxbin.tsv)
+- [bins/short_read/concoct.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/short-read/concoct.tsv)
+- [bins/long_read/metabat.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/long-read/metabat.tsv)
+- [bins/long_read/maxbin.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/long-read/maxbin.tsv)
+- [bins/long_read/concoct.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/long-read/concoct.tsv)
 
 **Results:**
 
@@ -551,13 +551,13 @@ The independent binning results were consolidated using DAS Tool v1.1.6 to selec
 **Input files**
 
 - assemblies/Short_Read_Assembly_MEGAHIT/ERR14836067/ERR14836067.contigs.fa
-- bins/short_read/metabat.tsv
-- bins/short_read/maxbin.tsv
-- bins/short_read/concoct.tsv (short_reads)
+- [bins/short_read/metabat.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/short-read/metabat.tsv)
+- [bins/short_read/maxbin.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/short-read/maxbin.tsv)
+- [bins/short_read/concoct.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/short-read/concoct.tsv (short_reads)
 - assemblies/subsampled_2GB_metaflye/assembly.fasta
-- bins/long_read/metabat.tsv
-- bins/long_read/maxbin.tsv
-- bins/long_read/concoct.tsv (long_reads)
+- [bins/long_read/metabat.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/long-read/metabat.tsv)
+- [bins/long_read/maxbin.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/long-read/maxbin.tsv)
+- [bins/long_read/concoct.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/bins/long-read/concoct.tsv)(long_reads)
   
 **Output directory:**
 
