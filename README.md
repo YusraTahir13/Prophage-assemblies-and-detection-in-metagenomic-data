@@ -290,10 +290,10 @@ This file contains the extracted unmapped reads intended for downstream metageno
 |Extracted reads                |   6,309,145      |
 |FASTQ validation               |    PASSED        |
 
-**Intermediate Outputs**
+**Output files**
 
-- 18_ERR14838507_host_removal_fastq_extraction_summary.txt – Extraction summary report
-- FASTQ extraction was successful; however, zero reads mapped to hg38, requiring further verification of host removal.
+- [18_ERR14838507_host_removal_fastq_extraction_summary.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/host_removal_ONT_long_reads/18_ERR14838507_host_removal_fastq_extraction_summary.txt) – Extraction summary report
+- host_removal-ont-long-reads/reads_ERR14838507.fastq - FASTQ extraction was successful; however, zero reads mapped to hg38, requiring further verification of host removal.
 
 ### iv. Host mapping cross validation (ONT Long Reads)
 
