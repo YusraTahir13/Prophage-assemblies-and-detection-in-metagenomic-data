@@ -389,7 +389,7 @@ Since Host-filtered ONT reads from sample ERR14838507 has large amount of long r
 
 **Input files:**
 
-- Read metadata: read_qual_ERR14838507.tsv
+- [Read metadata: read_qual_ERR14838507.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/long_read_subsampling_2GB/ERR14838507/selected_read_ids.txt)
 - Source FASTQ: reads_ERR14838507.fastq.gz (host-filtered ONT reads).
 
 **Output files:**
