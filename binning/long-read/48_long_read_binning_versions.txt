@@ -1,0 +1,12 @@
+Project: D02_T2_pilot
+Script: 48_long_read_binning.sh
+Sample: ERR14838507
+Date: Sun Nov 29 10:27:24 CET 2026
+
+Conda environment:
+binning-env
+
+Installed package versions:
+concoct                         1.1.0            py312hb1d17a5_9       bioconda
+maxbin2                         2.2.7            h503566f_8            bioconda
+metabat2                        2.15             h986a166_1            bioconda
