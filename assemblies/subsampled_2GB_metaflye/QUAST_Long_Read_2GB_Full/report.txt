@@ -1,0 +1,25 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                    assembly 
+# contigs (>= 0 bp)         3054     
+# contigs (>= 1000 bp)      3021     
+# contigs (>= 5000 bp)      2729     
+# contigs (>= 10000 bp)     2295     
+# contigs (>= 25000 bp)     1363     
+# contigs (>= 50000 bp)     734      
+Total length (>= 0 bp)      160654155
+Total length (>= 1000 bp)   160630188
+Total length (>= 5000 bp)   159668831
+Total length (>= 10000 bp)  156419437
+Total length (>= 25000 bp)  140900862
+Total length (>= 50000 bp)  118219916
+# contigs                   3052     
+Largest contig              3015709  
+Total length                160653263
+GC (%)                      44.77    
+N50                         128500   
+N90                         21455    
+auN                         369721.4 
+L50                         240      
+L90                         1524     
+# N's per 100 kbp           0.00     

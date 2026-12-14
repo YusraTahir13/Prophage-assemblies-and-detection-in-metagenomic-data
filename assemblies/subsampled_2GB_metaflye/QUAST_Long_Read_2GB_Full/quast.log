@@ -1,0 +1,61 @@
+/home/yusra/miniconda3/envs/quast-env/bin/quast.py -o /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/assembly.fasta --threads 2 --plots-format pdf
+
+Version: 5.2.0
+
+System information:
+  OS: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43 (linux_64)
+  Python version: 3.10.14
+  CPUs number: 3
+
+Started: 2026-11-26 19:51:42
+
+Logging to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/quast.log
+
+CWD: /mnt/d/Metagenomics/D02_T2_pilot
+Main parameters: 
+  MODE: default, threads: 2, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Contigs:
+  Pre-processing...
+  /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/assembly.fasta ==> assembly
+
+2026-11-26 19:52:16
+Running Basic statistics processor...
+  Contig files: 
+    assembly
+  Calculating N50 and L50...
+    assembly, N50 = 128500, L50 = 240, auN = 369721.4, Total length = 160653263, GC % = 44.77, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/basic_stats/Nx_plot.pdf
+  Drawing cumulative plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/basic_stats/GC_content_plot.pdf
+  Drawing assembly GC content plot...
+    saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/basic_stats/assembly_GC_content_plot.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-11-26 19:52:43
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2026-11-26 19:52:52
+RESULTS:
+  Text versions of total report are saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report.html
+  PDF version (tables and plots) is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report.pdf
+  Icarus (contig browser) is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/icarus.html
+  Log is saved to /mnt/d/Metagenomics/D02_T2_pilot/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/quast.log
+
+Finished: 2026-11-26 19:52:54
+Elapsed time: 0:01:12.411712
+NOTICEs: 1; WARNINGs: 1; non-fatal ERRORs: 0
+
+Thank you for using QUAST!
