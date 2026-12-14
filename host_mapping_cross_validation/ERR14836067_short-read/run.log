@@ -1,0 +1,72 @@
+================================================
+HOST MAPPING CROSS VALIDATION
+Sample: ERR14836067
+Date: 2026-10-30T23:37:19+01:00
+Reference: references/hg38/hg38.fa
+Random seed: 42
+Paired read pairs: 1000
+Unpaired reads: 1000
+Output: host_mapping_cross_validation/ERR14836067/run_20261030_233719
+================================================
+
+=== SOFTWARE VERSIONS ===
+
+Program: bwa (alignment via Burrows-Wheeler transformation)
+Version: 0.7.17-r1188
+samtools 1.16.1
+Using htslib 1.21
+Python 3.12.3
+
+=== INPUT FILES ===
+-rwxrwxrwx 1 yusra yusra 1.2G Oct 20 14:52 cleaned_reads/trimmed/ERR14836067_dedup_R1_val_1.fq.gz
+-rwxrwxrwx 1 yusra yusra 1.3G Oct 20 14:52 cleaned_reads/trimmed/ERR14836067_dedup_R2_val_2.fq.gz
+-rwxrwxrwx 1 yusra yusra 5.6M Oct 23 16:46 cleaned_reads/trimmed/ERR14836067_unpaired_combined.fq.gz
+-rwxrwxrwx 1 yusra yusra 3.1G Oct 22 15:55 references/hg38/hg38.fa
+
+=== RANDOM SAMPLING ===
+Total input paired pairs: 17232868
+Total input unpaired reads: 70145
+Selected R1: 1000
+Selected R2: 1000
+Selected unpaired: 1000
+Random seed: 42
+
+=== PAIRED READ ALIGNMENT ===
+
+=== UNPAIRED READ ALIGNMENT ===
+
+=== REFERENCE POSITIVE CONTROL ===
+Created 150-bp reference-derived positive control.
+
+=== GENERATING SUMMARY ===
+HOST MAPPING CROSS VALIDATION
+Sample: ERR14836067
+Date: 2026-10-30T23:44:37+01:00
+Reference: references/hg38/hg38.fa
+Random seed: 42
+
+PAIRED READS - DEFAULT BWA
+Total records: 2000
+Mapped records: 0
+Mapped R1: 0
+Mapped R2: 0
+Unmapped records: 2000
+
+UNPAIRED READS - DEFAULT BWA
+Total records: 1000
+Mapped records: 0
+Unmapped records: 1000
+
+REFERENCE-DERIVED POSITIVE CONTROL
+Total records: 1
+Mapped records: 1
+
+INTERPRETATION:
+A zero mapped count means no reads in this selected sample
+were reported as mapped using default BWA-MEM settings.
+The positive control checks whether BWA can align a sequence
+copied directly from the supplied reference FASTA.
+This does not prove absolute absence of human reads in the
+entire original sample or independently validate the hg38 assembly.
+
+=== REFERENCE METADATA ===

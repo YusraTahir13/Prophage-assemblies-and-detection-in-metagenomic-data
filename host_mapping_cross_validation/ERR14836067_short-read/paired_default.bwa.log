@@ -1,0 +1,11 @@
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[M::process] read 2000 sequences (296744 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 0, 0, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] skip orientation FR as there are not enough pairs
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 2000 reads in 0.771 CPU sec, 0.393 real sec
+[main] Version: 0.7.17-r1188
+[main] CMD: bwa mem -t 2 references/hg38/hg38.fa host_mapping_cross_validation/ERR14836067/run_20261030_233719/R1_1000.fastq host_mapping_cross_validation/ERR14836067/run_20261030_233719/R2_1000.fastq
+[main] Real time: 51.860 sec; CPU: 6.279 sec

@@ -1,0 +1,48 @@
+  File: references/hg38/hg38.fa
+  size: 3273481150	Blocks: 6393520    IO Block: 4096   regular file
+Device: 0,71	Inode: 281474976714733  Links: 1
+Access: (0777/-rwxrwxrwx)  Uid: ( 1000/   yusra)   Gid: ( 1000/   yusra)
+Access: 2026-10-22 15:55:38.790102200 +0200
+Modify: 2026-10-22 15:55:38.790102200 +0200
+Change: 2026-10-22 16:15:30.630638000 +0200
+ Birth: -
+  File: references/hg38/hg38.fa.amb
+  size: 21070     	Blocks: 48         IO Block: 4096   regular file
+Device: 0,71	Inode: 281474976714736  Links: 1
+Access: (0777/-rwxrwxrwx)  Uid: ( 1000/   yusra)   Gid: ( 1000/   yusra)
+Access: 2026-10-28 20:21:43.897018200 +0100
+Modify: 2026-10-22 23:02:15.846842600 +0200
+Change: 2026-10-28 20:21:38.910496700 +0100
+ Birth: -
+  File: references/hg38/hg38.fa.ann
+  size: 21705     	Blocks: 48         IO Block: 4096   regular file
+Device: 0,71	Inode: 281474976714735  Links: 1
+Access: (0777/-rwxrwxrwx)  Uid: ( 1000/   yusra)   Gid: ( 1000/   yusra)
+Access: 2026-10-28 20:21:57.370562000 +0100
+Modify: 2026-10-22 23:02:15.826693100 +0200
+Change: 2026-10-22 23:39:38.496949500 +0200
+ Birth: -
+  File: references/hg38/hg38.fa.bwt
+  size: 3209286200	Blocks: 6268144    IO Block: 4096   regular file
+Device: 0,71	Inode: 281474976714737  Links: 1
+Access: (0777/-rwxrwxrwx)  Uid: ( 1000/   yusra)   Gid: ( 1000/   yusra)
+Access: 2026-10-22 23:00:38.718187100 +0200
+Modify: 2026-10-22 23:00:38.718187100 +0200
+Change: 2026-10-22 23:39:23.896589700 +0200
+ Birth: -
+  File: references/hg38/hg38.fa.pac
+  size: 802321528 	Blocks: 1567040    IO Block: 4096   regular file
+Device: 0,71	Inode: 844424930136046  Links: 1
+Access: (0777/-rwxrwxrwx)  Uid: ( 1000/   yusra)   Gid: ( 1000/   yusra)
+Access: 2026-10-22 23:02:14.936836000 +0200
+Modify: 2026-10-22 23:02:14.936836000 +0200
+Change: 2026-10-28 20:26:51.977827700 +0100
+ Birth: -
+  File: references/hg38/hg38.fa.sa
+  size: 1604643104	Blocks: 3134072    IO Block: 4096   regular file
+Device: 0,71	Inode: 281474976714738  Links: 1
+Access: (0777/-rwxrwxrwx)  Uid: ( 1000/   yusra)   Gid: ( 1000/   yusra)
+Access: 2026-10-29 13:42:45.206605700 +0100
+Modify: 2026-10-22 23:36:30.916909300 +0200
+Change: 2026-10-28 20:27:01.454371600 +0100
+ Birth: -

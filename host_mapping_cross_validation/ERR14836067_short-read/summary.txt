@@ -1,0 +1,29 @@
+HOST MAPPING CROSS VALIDATION
+Sample: ERR14836067
+Date: 2026-10-30T23:44:37+01:00
+Reference: references/hg38/hg38.fa
+Random seed: 42
+
+PAIRED READS - DEFAULT BWA
+Total records: 2000
+Mapped records: 0
+Mapped R1: 0
+Mapped R2: 0
+Unmapped records: 2000
+
+UNPAIRED READS - DEFAULT BWA
+Total records: 1000
+Mapped records: 0
+Unmapped records: 1000
+
+REFERENCE-DERIVED POSITIVE CONTROL
+Total records: 1
+Mapped records: 1
+
+INTERPRETATION:
+A zero mapped count means no reads in this selected sample
+were reported as mapped using default BWA-MEM settings.
+The positive control checks whether BWA can align a sequence
+copied directly from the supplied reference FASTA.
+This does not prove absolute absence of human reads in the
+entire original sample or independently validate the hg38 assembly.
