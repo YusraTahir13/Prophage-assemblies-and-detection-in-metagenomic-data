@@ -22,43 +22,41 @@ The workflow is being performed initially using only the (D02_pilot_sample) raw 
 
 All three downloaded files passed the gzip integrity check. Because of their large size, The raw FASTQ files have not been uploaded to GitHub. 
 
-## 3(a). Quality control and preprocessing for short reads
+## Stage 3(a): Quality control and preprocessing for short reads
 
 The initial preprocessing phase focuses on sequencing quality control and read preprocessing, following the general workflow described in the paper, include initial quality assessment, duplicate removal, adapter and quality trimming, and human-read removal. This phase prepares the short-read data for subsequent metagenomic assembly and viral/prophage detection.
 
-### i. Initial Quality Control 
+**i. Initial Quality Control** 
 
 FastQC was used to assess the quality of the raw paired-end short-read data before further processing.
 
-**Input**
+**Input files**
 
-ERR14836067_1.fastq.gz (R1)
+- ERR14836067_1.fastq.gz (R1)
+- ERR14836067_2.fastq.gz (R2)
 
-ERR14836067_2.fastq.gz (R2)
+**Tool used:** **FastQC v0.12.1**
 
-**Tool:** FastQC v0.12.1
-
-**Output**
+**Output files**
 
 [qc/raw_fastqc/ERR14836067_1_fastqc.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/raw_fastqc/ERR14836067_1_fastqc.html)
 
 [qc/raw_fastqc/ERR14836067_2_fastqc.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/raw_fastqc/ERR14836067_2_fastqc.html)
 
-### ii. Deduplication 
+**ii. Deduplication** 
 
 Following the initial quality assessment, SuperDeduper was used to identify and remove duplicate paired-end fragments.
 
-**Input**
+**Input file**
 
 Paired-end short reads from run ERR14836067_1.fastq.gz (R1) and ERR14836067_2.fastq.gz (R2)
 
 **Tool:** SuperDeduper (v1.3.3)
 
-**Output**
+**Output files**
 
-cleaned_reads/deduplicated/ERR14836067_dedup_R1.fastq.gz
-
-cleaned_reads/deduplicated/ERR14836067_dedup_R2.fastq.gz
+- cleaned_reads/deduplicated/ERR14836067_dedup_R1.fastq.gz
+- cleaned_reads/deduplicated/ERR14836067_dedup_R2.fastq.gz
 
 **Results**
 
@@ -76,21 +74,20 @@ No duplicate fragments were detected. The output files were verified to contain 
 
 [Deduplication statistics](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/cleaned_reads/deduplicated/stats.log)
 
-### iii. Adapter and Quality Trimming 
+**iii. Adapter and Quality Trimming**
 
 Trimming was configured to remove adapter sequences and low-quality bases from the paired-end reads.
 
-**Input**
+**Input files**
 
 The input files were paired-end, deduplicated FASTQ files generated during the previous deduplication step.
 
-Read 1 (R1): cleaned_reads/deduplicated/ERR14836067_dedup_R1.fastq.gz
-
-Read 2 (R2): cleaned_reads/deduplicated/ERR14836067_dedup_R2.fastq.gz
+- Read 1 (R1): cleaned_reads/deduplicated/ERR14836067_dedup_R1.fastq.gz
+- Read 2 (R2): cleaned_reads/deduplicated/ERR14836067_dedup_R2.fastq.gz
 
 **Tool:** Trim Galore v0.6.7
 
-**Output**
+**Output files**
 
 Trimmed paired-end FASTQ files in [cleaned_reads/trimmed/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/cleaned_reads/trimmed)
 
@@ -107,7 +104,7 @@ Of 17,288,597 input read pairs, 17,232,868 pairs (99.68%) were retained after ad
 
 [Multiqc report after trimming](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/multiqc_report/multiqc_report.html)
 
-### iv. Human-Read Removal
+**iv. Human-Read Removal**
 
 - The human reference genome was downloaded to identify and remove human-derived reads from the metagenomic sequencing data. The hg38 (GRCh38) reference genome was used for host-read removal.
 
@@ -122,12 +119,11 @@ Downloaded file: references/hg38/hg38.fa.gz
 **Output:** references/hg38/hg38.fa
 
 - After decompression, the hg38.fa file had a reported size of approximately 3.1 GB. The FASTA file contains the human genome nucleotide sequences used as the reference during read alignment.
-
 - The reference genome file references/hg38/hg38.fa was used as the input file to perform indexing using BWA v0.7.17-r1188.
 
-**Input File:** references/hg38/hg38.fa
+**Input file:** references/hg38/hg38.fa
 
-**Output Files:**
+**Output files:**
 
 - [hg38.fa.amb](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/references/hg38/hg38.fa.amb)
 - [hg38.fa.ann](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/references/hg38/hg38.fa.ann)
@@ -157,16 +153,13 @@ The combined file contained 70,145 reads, matching the sum of the two input file
 
 **Input files:**
 
-cleaned_reads/trimmed/ERR14836067_dedup_R1_val_1.fq.gz
-  
-cleaned_reads/trimmed/ERR14836067_dedup_R2_val_2.fq.gz
-  
-cleaned_reads/trimmed/ERR14836067_unpaired_combined.fq.gz
+- cleaned_reads/trimmed/ERR14836067_dedup_R1_val_1.fq.gz  
+- cleaned_reads/trimmed/ERR14836067_dedup_R2_val_2.fq.gz
+- cleaned_reads/trimmed/ERR14836067_unpaired_combined.fq.gz
   
 **Reference:** references/hg38/hg38.fa
 
 - BWA v0.7.17-r1188, using 2 threads was used to align the reads against the hg38 reference genome. SAMtools v1.16.1, using 1 additional thread was used to process alignment records and extract unmapped reads into FASTQ files.
-
 - Paired-end reads and originally unpaired reads were processed in separate alignment steps. Retained singleton/orphan reads were tracked, and the retained orphan outputs were combined into a final orphan file.
 
 **Output files**
@@ -194,7 +187,7 @@ The human-removal script reported the following counts:
 
 The script reported zero mapped primary records. This result must be verified before concluding that human-derived reads were successfully removed.
 
-### v. Quality Control After Host Removal
+**v. Quality Control After Host Removal**
 
 FastQC was run on the retained reads to assess their quality after host removal.
 
@@ -210,11 +203,11 @@ MultiQC was used to consolidate FastQC reports from the raw, trimmed, and post-h
 
 **MultiQC report:** [qc/multiqc_post_host_removal/multiqc_report.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/multiqc_post_host_removal/multiqc_report.html)
 
-## 3(b) Quality control and preprocessing for long reads
+## Stage: 3(b) Quality control and preprocessing for long reads
 
 The initial preprocessing phase focuses on sequencing quality control and read preprocessing, following the general workflow described in the paper, include raw quality control, filtering, human-read removal and post qc. This phase prepares the long-read data for subsequent metagenomic assembly and viral/prophage detection.
 
-### i. Raw Long-Read Quality Control (NanoPlot) 
+**i. Raw Long-Read Quality Control (NanoPlot)**
 
 Raw Nanopore long-read sequencing data was subjected to initial quality control (QC) using NanoPlot to assess read quality, read-length distribution, and sequencing statistics before downstream processing.
 
@@ -224,13 +217,13 @@ Raw Nanopore long-read sequencing data was subjected to initial quality control 
 
 The input file was a compressed FASTQ file containing raw, unprocessed Nanopore long reads.
 
-**Tool:** NanoPlot v1.41.6
+**Tool:** **NanoPlot (v1.41.6)**
 
 **Output file**
 
 [qc/14_long_reads_raw_NanoPlot-report.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/qc/14_long_reads_raw/NanoPlot-report.html)
 
-### ii. Quality Filtering and Post-Filtering QC
+**ii. Quality Filtering and Post-Filtering QC**
 
 Raw Nanopore long-read sequencing data was quality-filtered using Fastplong to remove short and low-quality reads.
 
@@ -248,7 +241,7 @@ The original compressed FASTQ file containing raw Nanopore sequencing reads was 
 - Quality threshold: Q10
 - Adapter trimming was disabled to preserve the original read sequences.
 
-**Output File**
+**Output file**
 
 cleaned_reads/filtered_long_reads_fastplong/ERR14838507.qc.fq.gz
 
@@ -267,14 +260,14 @@ cleaned_reads/filtered_long_reads_fastplong/ERR14838507.qc.fq.gz
 
 - Approximately 13.51% (985,839) of reads were removed, accounting for only 1.06% (0.34) of the total bases. This indicates that most removed reads were relatively short.
 
-### iii. Host (Human) Removal from ONT Long Reads
+**iii. Host (Human) Removal from ONT Long Reads**
 
 To identify and remove potential human host-derived sequences from quality-filtered (ONT) long reads by aligning sequencing reads against the human reference genome (hg38) and extracting unmapped reads for downstream metagenomic analysis.
 
 **Tools**
 
-- Minimap2 (v2.26-r1175)
-- Samtools (v1.16.1)
+- **Minimap2 (v2.26-r1175)**
+- **Samtools (v1.16.1)**
 
 **Input files**
 
@@ -313,7 +306,7 @@ To validate the Minimap2 alignment workflow - A positive control was performed b
 
 **Output folder**
 
-- [host_mapping_cross_validation_long-reads](
+- [host_mapping_cross_validation_long-reads](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/host_mapping_cross_validation/ERR14838507_long_read)
 
 **Result summary**
 
@@ -329,7 +322,7 @@ To validate the Minimap2 alignment workflow - A positive control was performed b
 **Conclusion** 
 
 - Minimap2 successfully aligned the synthetic human reads to hg38, confirming that the reference and alignment workflow can detect human sequences.
-- Post-host-removal ONT reads were subjected to quality control using NanoPlot v1.41.6 to assess read quality and length distribution.
+- Post-host-removal ONT reads were subjected to quality control using NanoPlot (v1.41.6) to assess read quality and length distribution.
   
 **Output file:**
 
