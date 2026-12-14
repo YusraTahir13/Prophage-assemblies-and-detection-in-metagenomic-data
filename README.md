@@ -368,7 +368,7 @@ ERR14836067.contigs.fa
 
 **Output files:**
 
-[QUAST_Short_Read_report.html](
+[QUAST_Short_Read_report.html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/assemblies/Short_Read_Assembly_MEGAHIT/QUAST_Short_Read_Full/report.pdf)
 
 QUAST applied its default minimum contig length threshold of 500 bp for statistical calculations. Contigs shorter than 500 bp were excluded from the reported statistics. These shorter contigs remained present in the original MEGAHIT assembly FASTA file and were not deleted or modified.
 
@@ -395,7 +395,7 @@ Since Host-filtered ONT reads from sample ERR14838507 has large amount of long r
 **Output files:**
 
 - reads_ERR14838507_subsampled.fastq.gz – Extracted 2 GB ONT reads.
-- extraction_summary.txt – Extraction statistics and validation results.
+- [extraction_summary.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/long_read_subsampling_2GB/ERR14838507/extraction_summary.txt) – Extraction statistics and validation results.
 
 **ii. Metagenomic Assembly Using MetaFlye**
 
@@ -404,7 +404,7 @@ The verified 2 Gb ONT dataset was assembled using **Flye v2.9.2-b1786** in metag
 **Input files:**
 
 - reads_ERR14838507_subsampled.fastq.gz
-- verification_summary.txt
+- [verification_summary.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/long_read_subsampling_2GB/ERR14838507/verification_summary.txt)
 
 **Parameter:**
 
@@ -414,7 +414,7 @@ The verified 2 Gb ONT dataset was assembled using **Flye v2.9.2-b1786** in metag
 
 **Output files:**
 
-assemblies/subsampled_2GB_metaflye/
+[assemblies/subsampled_2GB_metaflye/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/long_read_subsampling_2GB/ERR14838507)
 
 **MetaFlye Assembly Results**
 
@@ -440,7 +440,7 @@ assemblies/subsampled_2GB_metaflye/
 
 **Input file:** assemblies/subsampled_2GB_metaflye/assembly.fasta
 
-**Output file:** [assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report-html](
+**Output file:** [assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report-html](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/assemblies/subsampled_2GB_metaflye/QUAST_Long_Read_2GB_Full/report.pdf)
 
 ## Stage 5: Metagenomic Binning and MAG Quality Assessment
 
