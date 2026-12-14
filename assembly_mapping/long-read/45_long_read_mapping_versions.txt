@@ -1,0 +1,15 @@
+Project: D02_T2_pilot
+Script: 45_long_read_mapping.sh
+Sample: ERR14838507
+Date: Fri Nov 27 19:33:42 CET 2026
+
+Minimap2 version:
+2.26-r1175
+
+Samtools version:
+samtools 1.16.1
+Using htslib 1.21
+
+Mapping preset: map-ont
+Minimap2 threads: 1
+Samtools sort additional threads: 1

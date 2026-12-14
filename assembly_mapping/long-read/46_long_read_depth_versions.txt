@@ -1,0 +1,12 @@
+Project: D02_T2_pilot
+Script: 46_long_read_depth.sh
+Sample: ERR14838507
+Date: Sat Nov 28 18:22:27 CET 2026
+
+Tool version:
+jgi_summarize_bam_contig_depths 2.15 (Bioconda) 2020-07-03T13:02:15
+
+Input BAM: /mnt/d/Metagenomics/D02_T2_pilot/assembly_mapping/long_read/ERR14838507_lr.bam
+Minimum contig length: 1000
+Minimum contig depth: 1
+Percent identity: 50
