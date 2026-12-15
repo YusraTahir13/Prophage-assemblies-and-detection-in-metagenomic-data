@@ -934,7 +934,193 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 - These results describe assembly-contig alignment and coverage patterns. They do not independently establish biological fragmentation or represent raw sequencing read depth.
 
+# Stage 10 – Inference of Host Taxonomy from Prophage-Containing Long-Read Contigs
 
+## Objective
+To infer bacterial host taxonomy associated with prophage-containing long-read contigs using retained host-context genes, MMseqs2 taxonomy classification, NCBI taxonomic lineage reconstruction and majority-rule consensus.
+
+**Classification database:** UniRef50 (21102025)  
+**Taxonomy reference:** NCBI Taxonomy  
+**Minimum consensus support:** 50%
+
+---
+
+## Step 1 – Prophage and Host-Context Preparation
+
+**Objective:** Prepare annotated long-read contigs and gene information for host taxonomy inference.
+
+**Input:**
+- Assembled long-read contigs (FASTA).
+- Bakta gene annotation output (GFF3).
+- Bakta protein sequences (amino acid FASTA).
+
+**Processing:**
+- Organize contig and gene annotation information.
+- Prepare gene-to-contig relationships.
+- Identify annotated protein-coding sequences.
+
+**Output:**
+- Prepared contig annotation information.
+- Gene and protein sequence information for downstream filtering.
+
+---
+
+## Step 2 – Prophage Overlap Gene Filtering
+
+**Objective:** Exclude prophage-associated genes from host taxonomy inference.
+
+**Input:**
+- Bakta annotation GFF3.
+- Prophage region information.
+- Contig and CDS coordinates.
+
+**Processing:**
+- Identify contigs containing prophage regions.
+- Detect CDS overlapping prophage regions.
+- Exclude overlapping CDS.
+- Retain non-overlapping host-context genes.
+
+**Output:**
+- `contig_filtering_summary.tsv`
+- `excluded_prophage_overlap_CDS.tsv`
+- `retained_CDS_metadata.tsv`
+- `filtered_host_context_proteins.faa`
+
+**Result:**
+- 119 prophage-containing contigs identified.
+- Prophage-overlapping genes excluded from host inference.
+
+---
+
+## Step 3 – MMseqs2 Taxonomic Classification
+
+**Objective:** Assign taxonomy to retained host-context protein sequences.
+
+**Input:**
+- `filtered_host_context_proteins.faa`
+
+**Processing:**
+- Galaxy MMseqs2 taxonomy tool.
+- UniRef50 database (21102025).
+- Taxonomic classification of protein sequences.
+
+**Output:**
+- Galaxy MMseqs2 Taxonomy Report (tabular).
+- Galaxy MMseqs2 Kraken Report.
+- Galaxy MMseqs2 Krona Report.
+
+**Result:**
+- 176,109 gene-level taxonomy assignments reported.
+
+---
+
+## Step 4 – Contig-Level Host Taxonomy Consensus
+
+**Objective:** Reconstruct taxonomic lineages and infer consensus taxonomy for each prophage-containing contig.
+
+**Input:**
+- `retained_CDS_metadata.tsv`
+- MMseqs2 Taxonomy Report.
+- NCBI Taxonomy `nodes.dmp`
+- NCBI Taxonomy `names.dmp`
+
+**Processing:**
+- Match reported TaxIDs with NCBI taxonomy.
+- Reconstruct taxonomic lineage for each gene.
+- Aggregate retained host-context gene taxonomy by contig.
+- Calculate majority-rule consensus at each taxonomic rank.
+
+**Output:**
+- `gene_level_taxonomy_lineage.tsv`
+- `contig_host_taxonomy_consensus.tsv`
+- `taxids_missing_from_local_nodes.tsv`
+- `script_63_summary.txt`
+
+**Result:**
+- 27,908 retained host-context genes processed.
+- Consensus generated for 119 contigs.
+
+---
+
+## Step 5 – Final Host Taxonomy Assignment
+
+**Objective:** Determine the highest supported taxonomic rank for each contig.
+
+**Input:**
+- `contig_host_taxonomy_consensus.tsv`
+
+**Processing:**
+- Apply a minimum 50% support threshold.
+- Evaluate taxonomy from species towards higher taxonomic ranks.
+- Assign the highest supported rank to each contig.
+
+**Output:**
+- `final_host_taxonomy_assignments.tsv`
+- `taxonomy_rank_support_summary.tsv`
+- `step5_summary.txt`
+
+**Result:**
+
+| Taxonomic Rank | Contigs |
+|---|---:|
+| Species | 24 |
+| Genus | 55 |
+| Family | 24 |
+| Order | 7 |
+| Class | 8 |
+| Phylum | 1 |
+| Kingdom | 0 |
+| Unclassified | 0 |
+| Total | 119 |
+
+---
+
+## Step 6 – Host Taxonomy Quality Control
+
+**Objective:** Validate the final host taxonomy assignments.
+
+**Input:**
+- `contig_host_taxonomy_consensus.tsv`
+- `final_host_taxonomy_assignments.tsv`
+- `gene_level_taxonomy_lineage.tsv`
+- `contig_filtering_summary.tsv`
+
+**Processing:**
+- Check missing and unexpected contigs.
+- Check duplicate contig IDs.
+- Validate the 50% support threshold.
+- Compare consensus and final assignments.
+- Evaluate ancestral taxonomic rank consistency.
+
+**Output:**
+- `host_taxonomy_final_validated.tsv`
+- `host_taxonomy_QC_report.txt`
+- `host_taxonomy_QC_flags.tsv`
+- `host_taxonomy_rank_distribution.tsv`
+
+**Result:**
+- Overall QC status: PASS.
+- Missing final assignments: 0.
+- Duplicate contig IDs: 0.
+- Support errors: 0.
+- Consensus/final mismatches: 0.
+- Ancestral rank mismatches: 0.
+- QC errors: 0.
+- QC warnings: 0.
+
+---
+
+## Final Conclusion
+
+Host taxonomy was inferred for all 119 prophage-containing long-read contigs using retained host-context genes. The highest supported taxonomic rank was assigned using a 50% minimum support threshold.
+
+All 119 contigs passed the implemented quality-control checks.
+
+**Final validated dataset:**
+
+`Step_6_Host_Taxonomy_QC/host_taxonomy_final_validated.tsv`
+
+**Database consideration:** UniRef50 was used for MMseqs2 classification, while NCBI Taxonomy was used for taxonomic lineage reconstruction. This differs from a GTDB-based classification workflow.
 
 
 
