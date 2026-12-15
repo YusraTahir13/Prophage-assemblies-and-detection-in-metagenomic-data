@@ -1122,6 +1122,14 @@ All 119 contigs passed the implemented quality-control checks.
 
 **Database consideration:** UniRef50 was used for MMseqs2 classification, while NCBI Taxonomy was used for taxonomic lineage reconstruction. This differs from a GTDB-based classification workflow.
 
+### Stage 11 – Bin-based validation of prophage-host assignments
+
+A total of 119 prophage-containing contig records were evaluated using bin assignment, GTDB-Tk taxonomy, and CheckM quality information. Of these, 27 records were classified as high-confidence candidates.
+
+The 27 candidates were distributed across nine distinct bins. All corresponding bins met the quality criteria of at least 90% completeness and no more than 5% contamination. In addition, the local host-context taxonomy agreed with the corresponding bin taxonomy at the assigned taxonomic rank.
+
+These results provide independent genomic-context support for the selected prophage-host assignments. However, the assignments should be considered computationally supported candidates rather than experimentally confirmed host relationships.
+
 
 
 
