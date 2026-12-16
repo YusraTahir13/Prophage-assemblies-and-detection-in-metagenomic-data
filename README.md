@@ -934,7 +934,187 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 - These results describe assembly-contig alignment and coverage patterns. They do not independently establish biological fragmentation or represent raw sequencing read depth.
 
-# Stage 10 – Inference of Host Taxonomy from Prophage-Containing Long-Read Contigs
+## Stage 10 – Inference of Host Taxonomy from Prophage-Containing Long-Read Contigs
+
+This stage infers the bacterial host taxonomy associated with prophage-containing long-read contigs using genomic context surrounding prophage regions. Bakta-annotated coding sequences (CDSs) overlapping prophage regions were excluded, and the retained host-context proteins were taxonomically classified using MMseqs2 against UniRef50. NCBI taxonomic lineages were reconstructed, followed by contig-level majority consensus and quality control of final host assignments.
+
+**i. Long-Read Gene Annotation**
+
+Bakta was used through Galaxy Europe to annotate the long-read assembly and generate coding sequences and predicted proteins.
+
+**Tool:** **Bakta v1.8.2 and reference database: V5.1**
+
+**Input file:** assembly.fasta
+
+**Output files:**
+
+- results/stage_10_Annotation_and_sequences.gff3
+- results/stage_10_Amino_acid_sequences.fasta
+
+**Results:**
+
+- Total CDS features identified: 182,672
+- Corresponding protein sequences: 182,672
+
+**ii. Prophage-Overlap CDS Filtering**
+
+CDS features overlapping prophage regions were excluded to retain bacterial host-context genes. Any CDS overlapping a prophage region, including partial overlaps, was excluded. Non-overlapping CDS features were retained as host-context genes.
+
+**Input files:**
+
+- results/stage_10_Annotation_and_sequences.gff3
+- results/stage_10_Amino_acid_sequences.fasta
+
+**Output files:**
+
+- contig_filtering_summary.tsv
+- excluded_prophage_overlap_CDS.tsv
+- retained_CDS_metadata.tsv
+- filtered_host_context_proteins.faa
+
+Results:
+
+| Metric                            | Results     | 
+|-----------------------------------|-------------|
+|Total prophage regions             | 140         | 
+|Unique prophage-containing contigs | 119         | 
+|Total CDS features                 | 182,672     |
+|CDS overlapping prophage regions   | 6,563       | 
+|Retained non-overlapping CDS       | 176,109     |
+|Missing protein identifiers        |  0          |
+|Extra protein identifiers          |  0          |
+
+All 119 prophage-containing contigs were successfully identified in the Bakta annotation, and gene identifier validation passed.
+
+**iii. MMseqs2 Taxonomic Classification**
+
+Retained host-context protein sequences were classified taxonomically using **MMseqs2** against the **UniRef50** reference database.
+
+Input file:
+
+filtered_host_context_proteins.faa
+
+**Tool and database:**
+
+- Tool: MMseqs2 Taxonomy (Galaxy Europe)
+- Reference database: UniRef50 and database release: 21102025
+- Taxonomic reference: NCBI Taxonomy
+
+**Output files:**
+
+- MMseqs2 Taxonomy Report (tabular)
+- Kraken Report
+- Krona Report
+
+**Results:**
+
+- Retained protein records submitted: 176,109
+- Unique MMseqs2 report identifiers: 176,109
+- Matched gene identifiers: 176,109
+- Missing gene identifiers: 0
+
+All retained CDS identifiers were represented in the MMseqs2 taxonomy report.
+
+**iv. Gene-Level Lineage Reconstruction and Contig Consensus**
+
+This step reconstructs NCBI taxonomic lineages for classified host-context genes and determines the dominant taxonomy associated with each prophage-containing contig.
+
+**Input files:**
+
+- retained_CDS_metadata.tsv
+- contig_filtering_summary.tsv
+- MMseqs2 Taxonomy Report
+- NCBI nodes.dmp and names.dmp
+
+**Output files:**
+
+- gene_level_taxonomy_lineage.tsv
+- contig_host_taxonomy_consensus.tsv
+- taxids_missing_from_local_nodes.tsv
+- script_63_summary.txt
+
+Results:
+
+| Metric                             | Results     | 
+|------------------------------------|-------------|
+|Prophage-containing contigs         | 119         | 
+|Retained genes processed            | 27,908      | 
+|Genes without MMseqs2 report entries|     0       |           
+|Genes with TaxID 0                  | 2,816       | 
+|Genes with non-zero TaxIDs          | 25,092      |
+|Genes with unmatched NCBI TaxIDs    |  3          |
+|Distinct unmatched TaxIDs           |  2          |
+|Contigs with classified genes       | 119         |
+|Consensus records generated         | 119         |
+
+**v. Final Host Taxonomy Assignment**
+
+Final host taxonomy was assigned using the most specific taxonomic rank satisfying the minimum 50% consensus-support threshold.
+
+**Input file:**
+
+contig_host_taxonomy_consensus.tsv
+
+**Output files:**
+
+- final_host_taxonomy_assignments.tsv
+- taxonomy_rank_support_summary.tsv
+- step5_summary.txt
+
+**Results:**
+
+| Final assigned taxonomic rank | Contigs | 
+|-------------------------------|---------|
+|Species                        | 24      | 
+|Genus                          | 55      | 
+|Family                         | 24      |           
+|Order                          | 7       | 
+|Class                          | 8       |
+|Phylum                         | 1       |
+|Kingdom                        | 0       |
+|Unclassified                   | 0       |
+|Total                          |119      |
+
+Host-associated taxonomy was successfully inferred for all 119 prophage-containing long-read contigs using non-prophage-overlapping bacterial genomic context. The final assignments ranged from species to phylum level, depending on the available taxonomic consensus support.
+
+- All 119 final host taxonomy assignments passed the implemented quality-control checks.
+- results/Stage_10_Infer_host_taxonomy/long_reads/Step_6_Host_Taxonomy_QC/host_taxonomy_final_validated.tsv
+
+- Stage 10 Outcome: Host taxonomy was successfully inferred and validated for all 119 prophage-containing long-read contigs. These assignments were used for downstream bin-based validation (Stage 11) and iPHoP comparison (Stage 12).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+i. Long-Read 
 
 ## Objective
 To infer bacterial host taxonomy associated with prophage-containing long-read contigs using retained host-context genes, MMseqs2 taxonomy classification, NCBI taxonomic lineage reconstruction and majority-rule consensus.
