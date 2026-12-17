@@ -1075,6 +1075,8 @@ contig_host_taxonomy_consensus.tsv
 |Unclassified                   | 0       |
 |Total                          |119      |
 
+*All 119 prophage-containing contigs had a kingdom-level majority assignment. However, none had Kingdom as their final assigned rank, because more specific taxonomic assignments were available.*
+
 Host-associated taxonomy was successfully inferred for all 119 prophage-containing long-read contigs using non-prophage-overlapping bacterial genomic context. The final assignments ranged from species to phylum level, depending on the available taxonomic consensus support.
 
 - All 119 final host taxonomy assignments passed the implemented quality-control checks.
