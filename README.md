@@ -1084,12 +1084,48 @@ Host-associated taxonomy was successfully inferred for all 119 prophage-containi
 
 - Stage 10 Outcome: Host taxonomy was successfully inferred and validated for all 119 prophage-containing long-read contigs. These assignments were used for downstream bin-based validation (Stage 11) and iPHoP comparison (Stage 12).
 
+## Stage 11 – Bin-Based Validation of Prophage Host Assignments
 
+To validate Stage 10 host taxonomy assignments using corresponding bacterial genome bins (MAGs), GTDB-Tk taxonomy and CheckM quality assessment.
 
+**Input files**
 
+- host_taxonomy_final_validated.tsv
+- long_read_dastool_DASTool_contig2bin.tsv
+- GTDB-Tk genome-to-bin mapping: id_to_name-genomes.map
+- gtdbtk.bac120.summary.tsv
+- long_read_checkm_39_MAGs.tabular
 
+**Validation Workflow**
 
+- **Contig-to-bin mapping:** Linked prophage-containing contigs to MAGs using DASTool; identified unique, ambiguous and unassigned mappings.
+- **Taxonomic classification:** Retrieved corresponding MAG taxonomy from GTDB-Tk.
+- **quality assessment:** Applied CheckM thresholds of completeness ≥90% and contamination ≤5%.
+- **Taxonomy comparison:** Compared Stage 10 and GTDB-Tk assignments at corresponding taxonomic ranks, classifying results as agreement, disagreement or not comparable.
+- **High-confidence selection:** Retained assignments with unique bin mapping, available GTDB-Tk taxonomy, passing CheckM quality and taxonomy agreement at the Stage 10 assigned rank.
 
+**Output files:**
+
+results/Stage_11_Bin_Based_Host_Validation/long_reads/
+stage11_prophage_contig_records.tsv
+stage11_high_confidence_host_assignments.tsv
+stage11_taxonomy_agreement_summary.tsv
+stage11_validation_summary.tsv
+stage11_summary.txt
+
+**Key Results**
+
+A total of 119 prophage-containing contig records were evaluated.
+- **27** records were classified as high-confidence host candidates.
+- **86** contigs had unique bin assignments.
+- 0 ambiguous bin assignments were detected.
+- **49** records were associated with low-quality bins.
+- **33** records had no bin assignment.
+- **10** records showed taxonomy disagreement despite passing the bin-quality criteria.
+
+**Conclusion:**
+
+- Stage 11 provided additional bin-based validation of Stage 10 host assignments, identifying 27 computationally supported high-confidence host candidates. These assignments require experimental confirmation.
 
 
 
