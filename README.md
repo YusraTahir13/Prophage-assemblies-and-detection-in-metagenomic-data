@@ -938,6 +938,8 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 This stage infers the bacterial host taxonomy associated with prophage-containing long-read contigs using genomic context surrounding prophage regions. Bakta-annotated coding sequences (CDSs) overlapping prophage regions were excluded, and the retained host-context proteins were taxonomically classified using MMseqs2 against UniRef50. NCBI taxonomic lineages were reconstructed, followed by contig-level majority consensus and quality control of final host assignments.
 
+**Taxonomy database:** The published study used GTDB release 214.1, whereas this workflow used NCBI Taxonomy for gene-level lineage reconstruction as an alternative due to limitation of RAM and unsufficient laptop storage.
+
 **i. Long-Read Gene Annotation**
 
 Bakta was used through Galaxy Europe to annotate the long-read assembly and generate coding sequences and predicted proteins.
@@ -1017,7 +1019,7 @@ All retained CDS identifiers were represented in the MMseqs2 taxonomy report.
 
 **iv. Gene-Level Lineage Reconstruction and Contig Consensus**
 
-This step reconstructs NCBI taxonomic lineages for classified host-context genes and determines the dominant taxonomy associated with each prophage-containing contig.
+This step reconstructs NCBI taxonomic lineages for classified host-context genes and determines the dominant taxonomy associated with each prophage-containing contig using a strict majority threshold of more than 50%.
 
 **Input files:**
 
@@ -1028,10 +1030,10 @@ This step reconstructs NCBI taxonomic lineages for classified host-context genes
 
 **Output files:**
 
-- gene_level_taxonomy_lineage.tsv
+- gene_taxonomy_lineage.tsv
 - contig_host_taxonomy_consensus.tsv
-- taxids_missing_from_local_nodes.tsv
-- script_63_summary.txt
+- taxonomy_mapping_audit.tsv
+- step4_consensus_statistics.txt
 
 Results:
 
@@ -1042,14 +1044,26 @@ Results:
 |Genes without MMseqs2 report entries|     0       |           
 |Genes with TaxID 0                  | 2,816       | 
 |Genes with non-zero TaxIDs          | 25,092      |
-|Genes with unmatched NCBI TaxIDs    |  3          |
+|Successfully reconstructed NCBI ling| 25,089      |
+|Missing/invalid lineage mappings    |  3          |
 |Distinct unmatched TaxIDs           |  2          |
 |Contigs with classified genes       | 119         |
 |Consensus records generated         | 119         |
 
+Rank-wise consensus results:
+| Taxonomic rank  | Accepted consensus | 
+|-----------------|--------------------|
+|Kingdom          |    119/119         | 
+|Phylum           |    119/119         | 
+|Class            |    118/119         |           
+|Order            |    111/119         | 
+|Family           |    104/119         |
+|Genus            |    85/119          |
+|Species          |    30/119          |
+
 **v. Final Host Taxonomy Assignment**
 
-Final host taxonomy was assigned using the most specific taxonomic rank satisfying the minimum 50% consensus-support threshold.
+Final host taxonomy was assigned using a hierarchical majority-rule approach with a strict consensus-support threshold of more than 50% (>0.50). Assignment stopped at the first taxonomic rank that failed the acceptance criteria.
 
 **Input file:**
 
@@ -1058,8 +1072,7 @@ contig_host_taxonomy_consensus.tsv
 **Output files:**
 
 - final_host_taxonomy_assignments.tsv
-- taxonomy_rank_support_summary.tsv
-- step5_summary.txt
+- step5_assignment_statistics.txt
 
 **Results:**
 
@@ -1071,18 +1084,19 @@ contig_host_taxonomy_consensus.tsv
 |Order                          | 7       | 
 |Class                          | 8       |
 |Phylum                         | 1       |
-|Kingdom                        | 0       |
 |Unclassified                   | 0       |
 |Total                          |119      |
 
-*All 119 prophage-containing contigs had a kingdom-level majority assignment. However, none had Kingdom as their final assigned rank, because more specific taxonomic assignments were available.*
-
-Host-associated taxonomy was successfully inferred for all 119 prophage-containing long-read contigs using non-prophage-overlapping bacterial genomic context. The final assignments ranged from species to phylum level, depending on the available taxonomic consensus support.
+*All 119 prophage-containing contigs had a kingdom-level majority assignment. However, none had Kingdom as their final assigned rank because more specific taxonomic assignments were available.*
 
 - All 119 final host taxonomy assignments passed the implemented quality-control checks.
-- results/Stage_10_Infer_host_taxonomy/long_reads/Step_6_Host_Taxonomy_QC/host_taxonomy_final_validated.tsv
 
-- Stage 10 Outcome: Host taxonomy was successfully inferred and validated for all 119 prophage-containing long-read contigs. These assignments were used for downstream bin-based validation (Stage 11) and iPHoP comparison (Stage 12).
+**Output files**
+
+- host_taxonomy_final_validated.tsv
+- step6_host_taxonomy_qc_report.txt
+
+- Stage 10 Outcome: Host taxonomy was successfully inferred and validated for all 119 prophage-containing long-read contigs using NCBI taxonomic lineage reconstruction and contig-level majority consensus. These assignments were used for downstream bin-based validation (Stage 11) and iPHoP comparison (Stage 12).
 
 ## Stage 11 – Bin-Based Validation of Prophage Host Assignments
 
