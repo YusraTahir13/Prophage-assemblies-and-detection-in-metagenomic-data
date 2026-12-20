@@ -1030,12 +1030,12 @@ This step reconstructs NCBI taxonomic lineages for classified host-context genes
 
 **Output files:**
 
-- gene_taxonomy_lineage.tsv
-- contig_host_taxonomy_consensus.tsv
+- [gene_taxonomy_lineage.tsv](https://raw.githubusercontent.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/refs/heads/main/results/revision_Stage10_UniRef50_NCBI/outputs/gene_taxonomy_lineage.tsv)
+- [contig_host_taxonomy_consensus.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/contig_host_taxonomy_consensus.tsv)
 - taxonomy_mapping_audit.tsv
-- step4_consensus_statistics.txt
+- [step4_consensus_statistics.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/step4_consensus_statistics.txt)
 
-Results:
+**Results:**
 
 | Metric                             | Results     | 
 |------------------------------------|-------------|
