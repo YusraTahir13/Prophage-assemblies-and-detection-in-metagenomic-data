@@ -925,7 +925,7 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 - Combined coverage: 100%
 - Classification: Potential multi-contig fragmentation
 
-[ii. Another representative example](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5C_contig_938_fragmentation.)
+[ii. Another representative example](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5C_contig_938_fragmentation.pdf)
 
 **Overall Summary**
 
