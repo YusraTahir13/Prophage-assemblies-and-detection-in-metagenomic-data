@@ -940,6 +940,8 @@ This stage infers the bacterial host taxonomy associated with prophage-containin
 
 **Taxonomy database:** The published study used GTDB release 214.1, whereas this workflow used NCBI Taxonomy for gene-level lineage reconstruction as an alternative due to limitation of RAM and unsufficient laptop storage.
 
+**[Extended_Data_Fig_4a_Host_taxonomy_workflow](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Figures_stage10_11_12/Extended_Data_Fig_4a_Host_taxonomy_workflow.pdf)
+
 **i. Long-Read Gene Annotation**
 
 Bakta was used through Galaxy Europe to annotate the long-read assembly and generate coding sequences and predicted proteins.
@@ -1050,7 +1052,8 @@ This step reconstructs NCBI taxonomic lineages for classified host-context genes
 |Contigs with classified genes       | 119         |
 |Consensus records generated         | 119         |
 
-Rank-wise consensus results:
+**Rank-wise consensus results:**
+
 | Taxonomic rank  | Accepted consensus | 
 |-----------------|--------------------|
 |Kingdom          |    119/119         | 
@@ -1139,6 +1142,8 @@ A total of 119 prophage-containing contig records were evaluated.
 |Class           | 81/85 (95.29%)| 
 |Order           | 63/82 (76.83%)|           
 |Family          | 63/78 (80.77%)| 
+
+[Extended_Data_Fig_4b_Stage10_Stage11_taxonomy_agreement.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Figures_stage10_11_12/Extended_Data_Fig_4b_Stage10_Stage11_taxonomy_agreement.pdf)
 
 **Conclusion:**
 
