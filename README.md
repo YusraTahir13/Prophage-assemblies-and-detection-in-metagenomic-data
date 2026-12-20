@@ -681,7 +681,7 @@ In this stage, geNomad was used to identify and classify viral sequences, includ
 |*Caudoviricetes*               | 1,620 (95.86%)          |   230 (96.64%)           |
 |Unclassified                   | 35  (2.07%)             |    2 (0.84%)             |
 |Other taxa                     | 35 (2.07%)              |    6 (2.52%)             |
-|Total                          | 1,689 (100%)            |    238 (100%)            |
+|Total                          | 1,690 (100%)            |    238 (100%)            |
 
 **iii. Viral Gene Annotation**
 
