@@ -1,0 +1,156 @@
+STAGE 12: iPHoP HOST COMPARISON
+======================================================================
+
+INPUT COUNTS
+----------------------------------------------------------------------
+Stage 10 contigs: 119
+Stage 11 high-confidence contigs: 11
+iPHoP genus prediction rows: 361
+iPHoP genus unique contigs: 190
+iPHoP genome prediction rows: 1923
+iPHoP genome unique contigs: 207
+
+POPULATION COVERAGE
+----------------------------------------------------------------------
+All_119_Stage10_contigs: 119 total; genus present=110; genus missing=9; genome present=118; genome missing=1
+Stage11_11_high_confidence: 11 total; genus present=11; genus missing=0; genome present=11; genome missing=0
+
+RANK-LEVEL AGREEMENT
+----------------------------------------------------------------------
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | any | phylum: 29/110 (26.36%); mismatches=81
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | any | class: 107/109 (98.17%); mismatches=2
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | any | order: 71/102 (69.61%); mismatches=31
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | any | family: 69/98 (70.41%); mismatches=29
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | any | genus: 47/74 (63.51%); mismatches=27
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | any | phylum: 29/118 (24.58%); mismatches=89
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | any | class: 115/117 (98.29%); mismatches=2
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | any | order: 74/109 (67.89%); mismatches=35
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | any | family: 72/103 (69.90%); mismatches=31
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | any | genus: 50/79 (63.29%); mismatches=29
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | any | species: 11/24 (45.83%); mismatches=13
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | any | phylum: 11/11 (100.00%); mismatches=0
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | any | class: 11/11 (100.00%); mismatches=0
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | any | order: 11/11 (100.00%); mismatches=0
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | any | family: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | any | genus: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | any | phylum: 11/11 (100.00%); mismatches=0
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | any | class: 11/11 (100.00%); mismatches=0
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | any | order: 11/11 (100.00%); mismatches=0
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | any | family: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | any | genus: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | any | species: 6/11 (54.55%); mismatches=5
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | top | phylum: 28/110 (25.45%); mismatches=82
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | top | class: 105/109 (96.33%); mismatches=4
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | top | order: 70/102 (68.63%); mismatches=32
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | top | family: 68/98 (69.39%); mismatches=30
+All_119_Stage10_contigs | Stage10 | iPHoP_genus | top | genus: 35/74 (47.30%); mismatches=39
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | top | phylum: 28/118 (23.73%); mismatches=90
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | top | class: 114/117 (97.44%); mismatches=3
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | top | order: 73/109 (66.97%); mismatches=36
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | top | family: 72/103 (69.90%); mismatches=31
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | top | genus: 37/79 (46.84%); mismatches=42
+All_119_Stage10_contigs | Stage10 | iPHoP_genome | top | species: 3/24 (12.50%); mismatches=21
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | top | phylum: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | top | class: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | top | order: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | top | family: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genus | top | genus: 8/11 (72.73%); mismatches=3
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | top | phylum: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | top | class: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | top | order: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | top | family: 10/11 (90.91%); mismatches=1
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | top | genus: 3/11 (27.27%); mismatches=8
+All_119_Stage10_contigs | Stage11 | iPHoP_genome | top | species: 0/11 (0.00%); mismatches=11
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | any | phylum: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | any | class: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | any | order: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | any | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | any | genus: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | any | phylum: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | any | class: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | any | order: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | any | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | any | genus: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | any | species: 2/3 (66.67%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | any | phylum: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | any | class: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | any | order: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | any | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | any | genus: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | any | phylum: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | any | class: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | any | order: 11/11 (100.00%); mismatches=0
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | any | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | any | genus: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | any | species: 6/11 (54.55%); mismatches=5
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | top | phylum: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | top | class: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | top | order: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | top | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genus | top | genus: 7/11 (63.64%); mismatches=4
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | top | phylum: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | top | class: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | top | order: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | top | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | top | genus: 4/11 (36.36%); mismatches=7
+Stage11_11_high_confidence | Stage10 | iPHoP_genome | top | species: 0/3 (0.00%); mismatches=3
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | top | phylum: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | top | class: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | top | order: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | top | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genus | top | genus: 8/11 (72.73%); mismatches=3
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | top | phylum: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | top | class: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | top | order: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | top | family: 10/11 (90.91%); mismatches=1
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | top | genus: 3/11 (27.27%); mismatches=8
+Stage11_11_high_confidence | Stage11 | iPHoP_genome | top | species: 0/11 (0.00%); mismatches=11
+
+MISMATCH TABLE
+----------------------------------------------------------------------
+Mismatch records: 818
+
+INTERPRETATION AND LIMITATIONS
+----------------------------------------------------------------------
+Any-potential-host agreement means the reference taxon
+appears among the available iPHoP candidate predictions.
+It does not establish experimental host confirmation.
+
+Top-prediction agreement uses the candidate with the
+highest available iPHoP confidence score.
+
+Agreement percentages use only records with both a reference
+taxon and at least one candidate taxon at the compared rank.
+Missing taxonomy is not counted as a mismatch.
+
+Taxon names are compared using case-insensitive exact matching
+after replacing underscores with spaces.
+No automatic synonym or GTDB/NCBI name harmonisation is applied.
+
+GTDB and NCBI naming differences may therefore result in
+reported mismatches that require separate taxonomy review.
+
+The iPHoP genus output provides taxonomy through genus level.
+Species comparisons use the genome-level output.
+
+These results measure computational concordance, not
+experimental host validation.
+
+The assembly used a 2 Gb subset of the long-read data.
+It should not be treated as equivalent to the paper's
+deeper sequencing dataset.
+
+QC
+----------------------------------------------------------------------
+Expected Stage 10 contigs: 119
+Observed Stage 10 contigs: 119
+Expected Stage 11 candidates: 11
+Observed Stage 11 candidates: 11
+Stage 11 IDs are a subset of Stage 10: True
+All-contig comparison rows: 119
+High-confidence comparison rows: 11
+
+QC STATUS: PASS
+
+Original input files were read only.
+Outputs were saved in the Stage 12 revision workspace.
