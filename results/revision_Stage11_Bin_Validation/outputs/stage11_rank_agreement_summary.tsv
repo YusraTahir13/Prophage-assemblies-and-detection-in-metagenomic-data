@@ -1,0 +1,5 @@
+rank	total_stage10_contigs	comparable_contigs	matching_contigs	nonmatching_contigs	agreement_percent
+phylum	119	86	26	60	30.23
+class	119	85	81	4	95.29
+order	119	82	63	19	76.83
+family	119	78	63	15	80.77
