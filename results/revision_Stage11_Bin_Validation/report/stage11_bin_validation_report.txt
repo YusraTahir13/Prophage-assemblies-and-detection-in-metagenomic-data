@@ -1,0 +1,49 @@
+STAGE 11 – BIN-BASED HOST VALIDATION
+============================================================
+
+INPUT VALIDATION
+Input files: PASS
+Stage10 contigs: 119
+DASTool unique bin IDs: 40
+GTDB mapping records: 39
+GTDB summary records found: 39
+CheckM records: 39
+
+BIN QUALITY CRITERIA
+Completeness strictly > 90.0%
+Contamination strictly < 5.0%
+High-quality bins: 14
+
+CONTIG-TO-BIN MAPPING
+Ambiguous contigs: 0
+Stage10 contigs with bin assignment: 86
+Stage10 contigs with GTDB record: 86
+Stage10 contigs with CheckM record: 86
+
+TAXONOMY VALIDATION
+Shared ranks compared: phylum, class, order, family
+GTDB domain was not compared with Stage10 kingdom.
+Taxon names compared using case-insensitive exact normalized matching; no fuzzy synonym matching.
+
+RANK AGREEMENT
+  rank  total_stage10_contigs  comparable_contigs  matching_contigs  nonmatching_contigs  agreement_percent
+phylum                    119                  86                26                   60              30.23
+ class                    119                  85                81                    4              95.29
+ order                    119                  82                63                   19              76.83
+family                    119                  78                63                   15              80.77
+
+HIGH-CONFIDENCE RESULTS
+Contigs agreeing through family: 20
+High-confidence candidates: 11
+
+VALIDATION STATUS
+validation_status
+bin_below_quality_threshold             49
+no_bin_assignment                       33
+taxonomy_not_agreeing_through_family    26
+high_confidence_candidate               11
+
+INTERPRETATION
+High-confidence candidates require a high-quality MAG and matching Stage10/GTDB assignments at phylum, class, order and family.
+This validation identifies candidate host assignments. It does not independently prove a biological host relationship.
+Taxonomic naming differences between NCBI and GTDB may produce exact-name mismatches even when taxa are related. These cases require separate review.
