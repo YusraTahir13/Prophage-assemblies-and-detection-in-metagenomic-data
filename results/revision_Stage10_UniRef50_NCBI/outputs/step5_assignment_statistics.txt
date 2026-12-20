@@ -1,0 +1,21 @@
+Stage 10 Step 5: Final host taxonomy assignment
+=======================================================
+
+Consensus threshold: strictly > 0.5
+Total prophage-containing contigs: 119
+Assigned contigs: 119
+Unassigned contigs: 0
+
+Highest accepted rank distribution
+----------------------------------
+kingdom: 0
+phylum: 1
+class: 8
+order: 7
+family: 24
+genus: 55
+species: 24
+
+Output files
+------------
+/mnt/d/Metagenomics/D02_T2_pilot/revision_Stage10_UniRef50_NCBI/outputs/final_host_taxonomy_assignments.tsv

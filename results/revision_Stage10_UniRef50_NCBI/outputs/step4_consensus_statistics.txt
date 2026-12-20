@@ -1,0 +1,29 @@
+Stage 10 Step 4: Contig-level host taxonomy consensus
+=====================================================
+
+Consensus threshold: strictly > 0.5
+Total retained CDS genes: 176,109
+Prophage-containing contigs: 119
+Prophage-associated host-context genes: 27,908
+Genes with nonzero TaxID: 25,092
+Genes successfully mapped to NCBI lineage: 25,089
+Unclassified TaxID 0 genes: 2,816
+Genes with missing/invalid NCBI lineage: 3
+Unique missing/invalid TaxIDs: 2
+
+Rank consensus summary
+----------------------
+superkingdom: 0/119 contigs with majority assignment
+kingdom: 119/119 contigs with majority assignment
+phylum: 119/119 contigs with majority assignment
+class: 118/119 contigs with majority assignment
+order: 111/119 contigs with majority assignment
+family: 104/119 contigs with majority assignment
+genus: 85/119 contigs with majority assignment
+species: 30/119 contigs with majority assignment
+
+Output files
+------------
+/mnt/d/Metagenomics/D02_T2_pilot/revision_Stage10_UniRef50_NCBI/outputs/contig_host_taxonomy_consensus.tsv
+/mnt/d/Metagenomics/D02_T2_pilot/revision_Stage10_UniRef50_NCBI/outputs/gene_taxonomy_lineage.tsv
+/mnt/d/Metagenomics/D02_T2_pilot/revision_Stage10_UniRef50_NCBI/outputs/taxonomy_mapping_audit.tsv
