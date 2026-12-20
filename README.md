@@ -915,15 +915,17 @@ Analysed all 140 regions for best single-contig coverage, combined coverage, unc
 
 - [Figure_9_5A_fragmentation_overview.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5A_fragmentation_overview.pdf)
 
-- [Figure_9_5B_representative_alignment.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
+- [Figure_9_5B_representative_alignment.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment_improved.pdf)
 
-[i. **Representative example (contig_573|provirus_127276_158434)**](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment.pdf)
+[i. **Representative example (contig_573|provirus_127276_158434)**](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5B_representative_alignment_improved.pdf)
 
 - Prophage length: 31,159 bp
 - Matching short-read contigs: 20
 - Best single-contig coverage: 34.21%
 - Combined coverage: 100%
 - Classification: Potential multi-contig fragmentation
+
+[ii. Another representative example](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage9_Fragmentation/fragmentation_analysis/Stage9_5/figures/Figure_9_5C_contig_938_fragmentation.)
 
 **Overall Summary**
 
