@@ -1207,6 +1207,8 @@ iPHoP predict was performed on galaxy europe (version 1.3.3 + galaxy 0) and buil
 
 The published study reported approximately 90% family-level agreement between gene-based host taxonomy and potential iPHoP host predictions. In comparison, Stage 10 showed approximately 70% family-level agreement. The Stage 11 subset showed 90.91% agreement, but this was based on only 11 high-confidence candidates. These results are not directly equivalent because the published study used GTDB-based gene taxonomy across multiple samples, whereas this analysis used NCBI-based taxonomy for D02_T2.
 
+[Comparative analysis_results](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/comparative%20analysis%20-%20results.pdf)
+
 
 
 
