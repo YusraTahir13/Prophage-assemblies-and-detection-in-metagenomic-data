@@ -747,9 +747,8 @@ CheckV was used to assess the quality, completeness, and potential host contamin
 
 | Sequence Type                     |Number of Sequences (SR) |Number of Sequences (LR) |
 | ----------------------------------|-------------------------|-------------------------|
-| Viral sequences                   | 1,617                   |  201                    |
-| Proviral sequences                | 73                      |  37                     |   
-| Total                             | 1,690                   |  238                    |
+| Viral sequences                   | 1,690                   |  238                    |
+| Proviral sequences                | 76                      |  140                    |   
 
 **Results**
 
@@ -940,7 +939,7 @@ This stage infers the bacterial host taxonomy associated with prophage-containin
 
 **Taxonomy database:** The published study used GTDB release 214.1, whereas this workflow used NCBI Taxonomy for gene-level lineage reconstruction as an alternative due to limitation of RAM and unsufficient laptop storage.
 
-**[Extended_Data_Fig_4a_Host_taxonomy_workflow](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Figures_stage10_11_12/Extended_Data_Fig_4a_Host_taxonomy_workflow.pdf)
+- [Extended_Data_Fig_4a_Host_taxonomy_workflow](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Figures_stage10_11_12/Extended_Data_Fig_4a_Host_taxonomy_workflow.pdf)
 
 **i. Long-Read Gene Annotation**
 
@@ -994,7 +993,7 @@ All 119 prophage-containing contigs were successfully identified in the Bakta an
 
 Retained host-context protein sequences were classified taxonomically using **MMseqs2** against the **UniRef50** reference database.
 
-Input file:
+**Input file:**
 
 filtered_host_context_proteins.faa
 
@@ -1123,7 +1122,7 @@ To validate Stage 10 host taxonomy assignments using corresponding bacterial gen
 
 **Output files:**
 
-- revision_Stage11_Bin_Validation/outputs/
+- [revision_Stage11_Bin_Validation/outputs/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/revision_Stage11_Bin_Validation/outputs)
 
 **Key Results**
 
@@ -1166,7 +1165,7 @@ iPHoP predict was performed on galaxy europe (version 1.3.3 + galaxy 0) and buil
 
 **Output files**
 
-- All outputs were saved in: revision_Stage12_iPHoP_Comparison/:/
+- All outputs were saved in: [revision_Stage12_iPHoP_Comparison/outputs](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/revision_Stage12_iPHoP_Comparison/outputs)
 
 **Key Results**
 
@@ -1188,6 +1187,8 @@ iPHoP predict was performed on galaxy europe (version 1.3.3 + galaxy 0) and buil
 |Stage 10 vs iPHoP genome (119)| 72/103 (69.90%)   | 50/79 (63.29%)| 11/24 (45.83%)|
 |Stage 11 vs iPHoP genus (11)  | 10/11 (90.91%)    | 10/11 (90.91%)|   NA          |
 |Stage 11 vs iPHoP genome (11) | 10/11 (90.91%)    | 10/11 (90.91%)| 6/11 (54.55%) |
+
+[Fig_4c_Stage10_iPHoP.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Figures_stage10_11_12/Extended_Data_Fig_4c_Aligned_Stage10_iPHoP.pdf)
 
 **Agreement with the top-ranked iPHoP host**
 
