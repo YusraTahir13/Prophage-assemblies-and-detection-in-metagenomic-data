@@ -1072,12 +1072,13 @@ Final host taxonomy was assigned using a hierarchical majority-rule approach wit
 
 **Input file:**
 
-contig_host_taxonomy_consensus.tsv
+- [contig_host_taxonomy_consensus.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/contig_host_taxonomy_consensus.tsv)
+- [contig_filtering_summary.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/inputs/contig_filtering_summary.tsv)
 
 **Output files:**
 
-- final_host_taxonomy_assignments.tsv
-- step5_assignment_statistics.txt
+- [final_host_taxonomy_assignments.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/final_host_taxonomy_assignments.tsv)
+- [step5_assignment_statistics.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/step5_assignment_statistics.txt)
 
 **Results:**
 
@@ -1096,10 +1097,16 @@ contig_host_taxonomy_consensus.tsv
 
 - All 119 final host taxonomy assignments passed the implemented quality-control checks.
 
+**Input files**
+
+- [contig_host_taxonomy_consensus.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/contig_host_taxonomy_consensus.tsv)
+- [gene_taxonomy_lineage.tsv](https://raw.githubusercontent.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/refs/heads/main/results/revision_Stage10_UniRef50_NCBI/outputs/gene_taxonomy_lineage.tsv)
+- [final_host_taxonomy_assignments.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/final_host_taxonomy_assignments.tsv)
+
 **Output files**
 
-- host_taxonomy_final_validated.tsv
-- step6_host_taxonomy_qc_report.txt
+- [host_taxonomy_final_validated.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/host_taxonomy_final_validated.tsv)
+- [step6_host_taxonomy_qc_report.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/step6_host_taxonomy_qc_report.txt)
 
 - Stage 10 Outcome: Host taxonomy was successfully inferred and validated for all 119 prophage-containing long-read contigs using NCBI taxonomic lineage reconstruction and contig-level majority consensus. These assignments were used for downstream bin-based validation (Stage 11) and iPHoP comparison (Stage 12).
 
