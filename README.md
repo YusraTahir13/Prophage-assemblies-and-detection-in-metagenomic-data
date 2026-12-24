@@ -1116,11 +1116,11 @@ To validate Stage 10 host taxonomy assignments using corresponding bacterial gen
 
 **Input files**
 
-- revision_Stage10_UniRef50_NCBI/outputs/host_taxonomy_final_validated.tsv
-- binning/long_read/dastool/long_read_dastool_DASTool_contig2bin.tsv
-- gtdbtk_R214/Long_reads/id_to_name-genomes.map
-- gtdbtk_R214/Long_reads/gtdbtk.bac120.summary.tsv
-- results/Check_m_galaxy/Long_reads/long_read_checkm_39_MAGs.tabular
+- [revision_Stage10_UniRef50_NCBI/outputs/host_taxonomy_final_validated.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/host_taxonomy_final_validated.tsv)
+- [binning/long_read/dastool/long_read_dastool_DASTool_contig2bin.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/binning/long-read/dastool/long_read_dastool_DASTool_contig2bin.tsv)
+- [gtdbtk_R214/Long_reads/id_to_name-genomes.map](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/gtdbtk_R214/long-reads/id_to_name-genomes.map)
+- [gtdbtk_R214/Long_reads/gtdbtk.bac120.summary.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/gtdbtk_R214/long-reads/gtdbtk.bac120.summary.tsv)
+- [results/Check_m_galaxy/Long_reads/long_read_checkm_39_MAGs.tabular](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Check_m_galaxy/Long_reads/long_read_checkm_39_MAGs.tabular)
 
 **Validation Workflow**
 
