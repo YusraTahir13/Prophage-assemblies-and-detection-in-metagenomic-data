@@ -1167,16 +1167,17 @@ To compare prophage host assignments inferred from local genomic context (Stage 
 
 **Input files:**
 
-- iPHoP predict _Host prediction to genus.csv
+- [iPHoP predict _Host prediction to genus.csv]
 - iPHoP predict _ Host prediction to genome.csv
-- Stage 10: host_taxonomy_final_validated.tsv.
-- stage11_high_confidence_host_assignments.tsv
+- [Stage 10: host_taxonomy_final_validated.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage10_UniRef50_NCBI/outputs/host_taxonomy_final_validated.tsv)
+- [stage11_high_confidence_contigs.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage11_Bin_Validation/outputs/stage11_high_confidence_contigs.tsv)
 
 iPHoP predict was performed on galaxy europe (version 1.3.3 + galaxy 0) and built-in database (iPHoP_db_Aug23_rw) with the geNomad.virus.fasta as an input.
 
 **Output files**
 
 - All outputs were saved in: [revision_Stage12_iPHoP_Comparison/outputs](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/revision_Stage12_iPHoP_Comparison/outputs)
+- [stage12_iphop_comparison_qc_report.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage12_iPHoP_Comparison/reports/stage12_iphop_comparison_qc_report.txt)
 
 **Key Results**
 
