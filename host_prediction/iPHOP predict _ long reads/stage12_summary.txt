@@ -1,0 +1,34 @@
+STAGE 12: iPHoP HOST COMPARISON
+============================================================
+
+Stage 11 high-confidence candidates: 27
+Candidates present in iPHoP genus output: 27/27
+Candidates present in iPHoP genome output: 27/27
+
+AGREEMENT RESULTS
+------------------------------------------------------------
+Stage 10 local genus vs iPHoP genus output: 16/20 (80.0%)
+Stage 11 GTDB genus vs iPHoP genus output: 19/27 (70.4%)
+Stage 10 local genus vs any iPHoP genome prediction: 18/20 (90.0%)
+Stage 11 GTDB genus vs any iPHoP genome prediction: 23/27 (85.2%)
+Top iPHoP genome prediction vs Stage 10 local genus: 10/20 (50.0%)
+Top iPHoP genome prediction vs Stage 11 GTDB genus: 12/27 (44.4%)
+Stage 10 local species vs any iPHoP genome prediction: 5/6 (83.3%)
+Stage 11 GTDB species vs any iPHoP genome prediction: 20/27 (74.1%)
+
+INTERPRETATION AND LIMITATIONS
+------------------------------------------------------------
+Agreement percentages use only candidates with comparable taxonomy.
+Missing local genus or species assignments are excluded, not counted
+as disagreements.
+
+Any-prediction agreement means the taxon appears among iPHoP's
+candidate predictions; it does not experimentally confirm a host.
+Top-prediction agreement uses only the highest-confidence genome
+prediction for each contig.
+
+These results measure computational concordance between local
+genomic-context assignments, GTDB bin taxonomy and iPHoP predictions.
+They are not experimental host validation.
+
+iPHoP input provenance should be documented for reproducibility.

@@ -1,0 +1,362 @@
+Virus,AAI to closest RaFAH reference,Host genus,Confidence score,List of methods
+contig_1033|provirus_141_9681,96.94,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Fusicatenibacter,91.20,blast;93.60
+contig_1051|provirus_15112_51354,14.89,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.70,CRISPR;99.00 blast;89.70 iPHoP-RF;83.60
+contig_1051|provirus_15112_51354,14.89,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,93.50,CRISPR;95.40 iPHoP-RF;65.60
+contig_1051|provirus_15112_51354,14.89,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Eubacterium_I,91.60,blast;93.90
+contig_1069|provirus_163889_173054,64.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__JAFBIX01,94.50,iPHoP-RF;96.10 blast;70.40
+contig_1069|provirus_163889_173054,64.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea,92.00,CRISPR;94.20 iPHoP-RF;81.10
+contig_1069|provirus_163889_173054,64.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnoclostridium_B,91.40,iPHoP-RF;93.70 blast;70.60
+contig_1069|provirus_163889_173054,64.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea_A,91.00,iPHoP-RF;93.40 blast;92.70 CRISPR;88.20
+contig_1072|provirus_454817_466848,70.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,98.70,CRISPR;99.00 blast;77.40
+contig_1073|provirus_1_10375,88.69,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,91.70,CRISPR;94.00 blast;89.70
+contig_1073|provirus_1_10375,88.69,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Fusicatenibacter,91.40,blast;93.70
+contig_1075,99.53,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,95.20,blast;96.60 iPHoP-RF;70.40
+contig_1100|provirus_80974_102463,7.08,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Copromonas,95.60,blast;96.90
+contig_1100|provirus_80974_102463,7.08,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,95.60,blast;96.90 iPHoP-RF;76.10 CRISPR;52.30
+contig_1100|provirus_80974_102463,7.08,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_Q,90.10,blast;92.60
+contig_1118,99.33,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Mediterraneibacter,94.60,blast;96.20
+contig_1121|provirus_66624_133914,61.76,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,95.90,blast;96.30 iPHoP-RF;87.90 RaFAH;61.00
+contig_1187|provirus_449804_463032,85.67,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.30 CRISPR;98.60 iPHoP-RF;88.90 blast;88.60
+contig_1187|provirus_449804_463032,85.67,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 blast;91.90 iPHoP-RF;87.00
+contig_1189|provirus_133088_149660,13.12,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,98.40,blast;93.90 RaFAH;89.80
+contig_1189|provirus_133088_149660,13.12,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.20,blast;96.60 iPHoP-RF;69.10
+contig_1189|provirus_912554_977528,98.27,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;98.80 iPHoP-RF;97.10 RaFAH;95.10 blast;93.70
+contig_1189|provirus_912554_977528,98.27,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 blast;98.50 iPHoP-RF;96.10
+contig_1199|provirus_3_12881,8.07,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyribacter,98.20,blast;98.70 CRISPR;98.20 iPHoP-RF;87.60
+contig_1204,14.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Fusicatenibacter,90.30,blast;92.80 iPHoP-RF;74.10
+contig_1204,14.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Hominisplanchenecus,90.10,blast;92.60
+contig_1208|provirus_232145_247660,95.85,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;98.90 RaFAH;97.70 iPHoP-RF;91.80 blast;90.70
+contig_1208|provirus_232145_247660,95.85,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 iPHoP-RF;94.10 blast;90.50
+contig_1208|provirus_232145_247660,95.85,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Muribaculaceae;g__Limisoma,91.50,blast;93.80
+contig_1208|provirus_56640_67427,13.52,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,91.80,iPHoP-RF;94.10 blast;69.60
+contig_1208|provirus_56640_67427,13.52,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,90.40,blast;92.90 iPHoP-RF;74.60
+contig_1209|provirus_162654_221460,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.50 CRISPR;98.90 iPHoP-RF;94.70 blast;91.00
+contig_1209|provirus_162654_221460,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 blast;96.20 iPHoP-RF;70.60
+contig_1209|provirus_162654_221460,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,96.70,blast;97.70
+contig_1209|provirus_596_33354,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.00 RaFAH;96.20 iPHoP-RF;94.10 blast;89.70
+contig_1209|provirus_596_33354,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 iPHoP-RF;97.10 blast;89.00
+contig_1209|provirus_596_33354,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.50,CRISPR;98.90 iPHoP-RF;68.20
+contig_1209|provirus_596_33354,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,91.60,blast;93.90
+contig_1217|provirus_29_15696,11.08,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,91.50,blast;93.80
+contig_1228,25.85,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,91.50,blast;93.80 iPHoP-RF;62.70
+contig_1228,25.85,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__JAJEQR01,91.10,blast;93.50
+contig_1268|provirus_119223_138832,11.63,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.20 blast;96.40 iPHoP-RF;92.40
+contig_12|provirus_2_54419,49.28,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,99.10,CRISPR;99.30 blast;96.90 iPHoP-RF;95.10
+contig_1303,84.22,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Coprococcus,95.40,blast;96.80
+contig_1315|provirus_9298_23005,26.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Enterocloster,91.20,blast;93.60 iPHoP-RF;55.20
+contig_1315|provirus_9298_23005,26.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_Q,90.00,blast;92.50
+contig_1388|provirus_3_8997,19.46,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.40,blast;96.80
+contig_1388|provirus_3_8997,19.46,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,94.60,blast;96.20
+contig_1388|provirus_3_8997,19.46,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,91.60,blast;93.90 CRISPR;73.10 iPHoP-RF;64.00
+contig_1391|provirus_37266_73983,93.51,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea_A,98.50,CRISPR;98.90 blast;97.10 iPHoP-RF;94.70
+contig_1391|provirus_37266_73983,93.51,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnoclostridium_B,98.10,CRISPR;98.60 blast;84.10 iPHoP-RF;83.60
+contig_1391|provirus_37266_73983,93.51,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__JAFBIX01,97.80,CRISPR;98.40 iPHoP-RF;83.30
+contig_1391|provirus_37266_73983,93.51,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_AP,94.00,CRISPR;95.80 iPHoP-RF;90.10
+contig_1416|provirus_1_6127,74.62,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_D,92.30,blast;94.50
+contig_1451|provirus_405834_500881,15.66,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,97.20,blast;98.00 iPHoP-RF;70.40 CRISPR;66.90
+contig_1451|provirus_507031_620654,41.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,98.20,blast;98.70 iPHoP-RF;87.30 CRISPR;68.40
+contig_1451|provirus_725768_747359,13.00,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,98.50,blast;98.90 CRISPR;97.80 iPHoP-RF;83.90
+contig_1502,45.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,99.40,CRISPR;99.50 blast;90.00 iPHoP-RF;86.00
+contig_1502,45.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,99.30,CRISPR;99.40 iPHoP-RF;93.10 blast;92.10
+contig_1502,45.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__UBA11774,99.30,CRISPR;99.40 iPHoP-RF;89.80
+contig_1502,45.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,91.10,blast;93.50 iPHoP-RF;87.00
+contig_1503|provirus_3_16051,24.33,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,97.60,CRISPR;98.30 iPHoP-RF;51.20
+contig_1503|provirus_3_16051,24.33,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__UBA11774,94.70,CRISPR;96.30
+contig_1503|provirus_3_16051,24.33,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,93.20,CRISPR;95.20 blast;72.60 iPHoP-RF;70.60
+contig_1503|provirus_3_16051,24.33,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Ventrimonas,90.60,blast;93.00
+contig_1523,26.43,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Butyricicoccaceae;g__Agathobaculum,95.40,CRISPR;96.80 blast;96.70 iPHoP-RF;86.00
+contig_1554|provirus_88951_135925,73.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.20 RaFAH;98.50 iPHoP-RF;97.10 blast;95.20
+contig_1554|provirus_88951_135925,73.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 iPHoP-RF;96.70 blast;96.50
+contig_1554|provirus_88951_135925,73.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.40,CRISPR;98.80 iPHoP-RF;61.10
+contig_1567,10.78,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.00,iPHoP-RF;97.10 blast;90.40 RaFAH;86.40
+contig_1567,10.78,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.60,blast;96.90 iPHoP-RF;92.40
+contig_1582|provirus_67339_80697,52.16,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,92.20,iPHoP-RF;94.40 CRISPR;93.60 blast;53.10
+contig_1582|provirus_67339_80697,52.16,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__1XD42-69,90.80,blast;93.20 iPHoP-RF;77.80
+contig_158|provirus_297760_352958,40.71,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,98.50,CRISPR;98.90 iPHoP-RF;70.40
+contig_158|provirus_297760_352958,40.71,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.50,CRISPR;98.90 blast;98.40 iPHoP-RF;92.10
+contig_15|provirus_277987_285588,9.53,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,94.90,blast;96.40 iPHoP-RF;78.00
+contig_1609|provirus_427059_446769,11.13,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Gemmiger,95.40,blast;96.80 iPHoP-RF;92.80
+contig_1638|provirus_317_17283,32.01,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.30,CRISPR;98.30 iPHoP-RF;97.10 blast;83.00 RaFAH;81.10
+contig_1638|provirus_317_17283,32.01,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.40,CRISPR;98.80 iPHoP-RF;97.10 blast;96.90
+contig_1644,17.81,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;96.70 CRISPR;95.40 iPHoP-RF;92.40 blast;80.50
+contig_1644,17.81,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,97.90,CRISPR;98.50 blast;96.80 iPHoP-RF;96.10
+contig_1656,31.69,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,94.90,blast;96.40 iPHoP-RF;95.40
+contig_1664,73.82,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Lawsonibacter,94.50,blast;96.10 iPHoP-RF;68.90
+contig_166|provirus_789911_822652,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,95.20,CRISPR;96.60 iPHoP-RF;50.90
+contig_166|provirus_789911_822652,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-45,91.60,CRISPR;93.90 iPHoP-RF;52.00
+contig_166|provirus_789911_822652,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Mediterraneibacter,91.60,blast;93.90
+contig_1694|provirus_334_50199,99.97,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,98.50,iPHoP-RF;95.40 blast;88.90 RaFAH;88.50 CRISPR;75.70
+contig_1694|provirus_334_50199,99.97,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,94.50,blast;96.10 iPHoP-RF;95.10 CRISPR;81.50
+contig_16|provirus_455099_533320,99.79,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,100.00,RaFAH;98.50 blast;98.40 CRISPR;97.20 iPHoP-RF;86.30
+contig_170|provirus_132062_285124,50.85,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.20,blast;98.70 iPHoP-RF;65.10
+contig_1725,47.02,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Phascolarctobacterium,95.60,blast;96.90 iPHoP-RF;83.30
+contig_1757,47.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,97.50,blast;98.20 iPHoP-RF;84.20 CRISPR;56.40
+contig_179|provirus_53988_105031,19.20,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.40,CRISPR;98.80 blast;98.40 iPHoP-RF;91.80
+contig_179|provirus_53988_105031,19.20,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,98.20,CRISPR;98.70 blast;88.40 iPHoP-RF;88.20
+contig_179|provirus_53988_105031,19.20,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,93.90,CRISPR;95.70 iPHoP-RF;71.50 blast;65.50
+contig_1810|provirus_156912_166085,7.10,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Anaerobutyricum,90.20,blast;92.70 iPHoP-RF;77.80
+contig_1815,6.83,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,93.60,blast;95.50 iPHoP-RF;90.50
+contig_1828,11.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Gemmiger,98.70,CRISPR;99.00 blast;91.00
+contig_1872,9.71,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,91.20,blast;93.60 iPHoP-RF;66.30
+contig_1906|provirus_15502_22856,39.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,99.00,blast;96.70 RaFAH;88.50 CRISPR;88.00 iPHoP-RF;85.40
+contig_197|provirus_1516623_1551787,7.85,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_D,97.80,blast;98.40 iPHoP-RF;91.40
+contig_197|provirus_1942944_2011882,6.76,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_D,98.40,CRISPR;98.80 blast;98.20 iPHoP-RF;94.70
+contig_197|provirus_2707716_2737713,99.84,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_D,99.00,blast;96.90 RaFAH;87.30 iPHoP-RF;76.80
+contig_198|provirus_230541_288388,40.38,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Hominisplanchenecus,98.20,CRISPR;98.70 blast;95.90 iPHoP-RF;68.90
+contig_1994,8.41,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.40,RaFAH;99.00 blast;73.50 iPHoP-RF;56.00
+contig_1994,8.41,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,92.60,blast;94.70 iPHoP-RF;93.40 CRISPR;55.30
+contig_19|provirus_454550_493445,45.48,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,96.40,CRISPR;97.50 blast;96.90 iPHoP-RF;95.70
+contig_2019|provirus_25101_58813,16.97,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Fimenecus,99.30,CRISPR;99.40 blast;96.80 iPHoP-RF;91.40
+contig_2019|provirus_25101_58813,16.97,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcus_E,98.10,CRISPR;98.60
+contig_2024|provirus_16647_42109,9.11,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.40,blast;96.80 RaFAH;91.70 iPHoP-RF;87.90
+contig_2024|provirus_16647_42109,9.11,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.00,blast;96.50 iPHoP-RF;72.20
+contig_205|provirus_229770_262720,98.81,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Enterocloster,91.60,blast;93.90
+contig_205|provirus_229770_262720,98.81,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia_A,90.90,CRISPR;93.30
+contig_2084,83.88,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,90.30,blast;92.80 iPHoP-RF;63.00
+contig_2091|provirus_2_35679,88.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea,95.60,blast;96.90 CRISPR;58.40
+contig_2091|provirus_2_35679,88.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea_A,94.50,blast;96.10 CRISPR;94.70 iPHoP-RF;90.50
+contig_2117,99.31,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Hungatella,99.00,blast;96.50 RaFAH;89.10
+contig_2117,99.31,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,95.40,blast;96.80
+contig_2189,67.52,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_C,95.00,blast;96.50 iPHoP-RF;92.40 CRISPR;59.10
+contig_2200|provirus_70062_81402,8.93,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyribacter,91.60,blast;93.90
+contig_2237|provirus_12793_36153,19.94,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__UBA1417,90.60,blast;93.00 iPHoP-RF;70.90
+contig_2245|provirus_1_105213,34.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Gemmiger,98.50,CRISPR;98.90 blast;96.60
+contig_2245|provirus_447581_484260,37.90,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Gemmiger,99.30,CRISPR;99.40 blast;96.90 iPHoP-RF;94.10
+contig_2248,17.24,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Phascolarctobacterium,95.60,blast;96.90 iPHoP-RF;91.10 CRISPR;67.90
+contig_2279,58.70,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Lawsonibacter,93.40,blast;95.30 iPHoP-RF;70.90
+contig_2282|provirus_1_18906,4.44,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Acetatifactor,95.40,blast;96.80 iPHoP-RF;81.40
+contig_2290|provirus_27019_65154,97.99,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Anaerostipes,98.40,CRISPR;98.80 blast;98.70 iPHoP-RF;82.80
+contig_230|provirus_17939_59261,9.19,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Fusicatenibacter,93.50,blast;95.40
+contig_2319,79.11,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,95.30,blast;96.70 iPHoP-RF;82.80
+contig_2380|provirus_3255_19036,30.87,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Copromonas,96.90,CRISPR;97.80 blast;95.50 iPHoP-RF;90.10
+contig_2389,89.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,100.00,RaFAH;98.70 CRISPR;97.80 blast;86.40 iPHoP-RF;74.80
+contig_2389,89.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,100.00,RaFAH;98.70 CRISPR;97.30 blast;91.90 iPHoP-RF;75.40
+contig_2389,89.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,99.90,RaFAH;98.70 blast;89.80 iPHoP-RF;63.30
+contig_2427,92.74,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.80 iPHoP-RF;96.40 blast;85.50 CRISPR;80.60
+contig_2427,92.74,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.60,blast;96.90 CRISPR;96.30 iPHoP-RF;93.70
+contig_2428|provirus_382_31579,93.24,d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Lactococcus,99.90,RaFAH;98.60 iPHoP-RF;84.20 blast;82.20
+contig_2428|provirus_382_31579,93.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_D,92.00,blast;94.20 iPHoP-RF;56.50
+contig_2470,91.89,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia,98.50,CRISPR;98.90 blast;79.20 iPHoP-RF;51.20
+contig_2470,91.89,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,95.30,blast;96.70
+contig_2480|provirus_10312_34696,12.65,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea_A,90.60,blast;93.00 iPHoP-RF;73.90
+contig_2485,92.24,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_C,95.20,blast;96.60 iPHoP-RF;60.10
+contig_2494|provirus_35183_51584,44.52,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Butyricicoccaceae;g__Agathobaculum,95.40,blast;96.80 iPHoP-RF;93.10 CRISPR;87.40
+contig_2622,78.27,d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lacticaseibacillus,99.30,CRISPR;99.40 blast;96.90 iPHoP-RF;78.50
+contig_2647|provirus_4345_22272,8.42,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Flavonifractor,91.50,blast;93.80 iPHoP-RF;86.00
+contig_2648|provirus_2_14423,8.44,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Limivicinus,97.80,CRISPR;98.40
+contig_269|provirus_115068_185946,35.01,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,96.70,blast;97.70 iPHoP-RF;55.70
+contig_269|provirus_280859_335644,31.48,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,98.40,blast;98.80 iPHoP-RF;81.90
+contig_269|provirus_280859_335644,31.48,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Acetatifactor,97.60,CRISPR;98.30
+contig_2733,30.70,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Monoglobales;f__Monoglobaceae;g__Monoglobus,95.00,blast;96.50
+contig_2741,99.91,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,94.70,blast;96.30 iPHoP-RF;75.20
+contig_2748|provirus_2_14292,4.15,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Dysosmobacter,91.80,iPHoP-RF;94.10 blast;93.10
+contig_2775|provirus_22_12450,99.71,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.60,RaFAH;99.60
+contig_2775|provirus_22_12450,99.71,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__Alistipes,95.00,blast;96.50 iPHoP-RF;93.70
+contig_2777,28.07,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,96.70,CRISPR;97.70
+contig_2777,28.07,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Vescimonas,95.20,blast;96.60 iPHoP-RF;69.10
+contig_2807,16.80,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_C,95.40,blast;96.80 iPHoP-RF;87.00 CRISPR;86.40
+contig_2814,97.74,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.60,blast;96.90 iPHoP-RF;65.80
+contig_2814,97.74,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,95.40,blast;96.80
+contig_2814,97.74,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Anaerobutyricum,95.30,blast;96.70 iPHoP-RF;66.80
+contig_2814,97.74,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,94.60,blast;96.20
+contig_2876|provirus_506_58131,98.18,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio_A,91.60,blast;93.90
+contig_2908|provirus_12663_40696,4.39,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,95.60,blast;96.90 iPHoP-RF;92.40 CRISPR;67.80
+contig_2913|provirus_26353_69056,71.26,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Bariatricus,91.40,blast;93.70 iPHoP-RF;74.60
+contig_2916,10.50,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Lawsonibacter,91.60,blast;93.90 iPHoP-RF;74.80
+contig_2922,5.93,d__Bacteria;p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Bilophila,94.90,blast;96.40 iPHoP-RF;66.30
+contig_2924,50.26,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,99.30,CRISPR;97.80 blast;96.80 iPHoP-RF;89.80 RaFAH;86.60
+contig_2924,50.26,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.20,blast;96.60 iPHoP-RF;61.90
+contig_3011,99.54,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.50 iPHoP-RF;97.10 blast;93.80 RaFAH;93.40
+contig_3011,99.54,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.40,CRISPR;99.50 blast;96.90 iPHoP-RF;96.10
+contig_3072,14.86,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Monoglobales;f__Monoglobaceae;g__Monoglobus,94.90,blast;96.40 iPHoP-RF;57.10
+contig_3078,30.20,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,97.90,CRISPR;98.50 iPHoP-RF;96.70 blast;90.90
+contig_3078,30.20,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,97.30,CRISPR;98.10 iPHoP-RF;97.10 blast;96.70
+contig_3078,30.20,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_G,95.30,iPHoP-RF;96.70
+contig_3096,3.89,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,95.60,blast;96.90 iPHoP-RF;84.80
+contig_3108,98.04,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.10,CRISPR;98.60 blast;96.60 iPHoP-RF;89.20
+contig_3108,98.04,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,96.20,CRISPR;97.30 blast;90.80 iPHoP-RF;87.90
+contig_3108,98.04,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,92.30,blast;94.50
+contig_3114,11.23,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,95.40,blast;96.80 iPHoP-RF;93.10 CRISPR;72.00
+contig_3114,11.23,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,95.00,RaFAH;96.50
+contig_3115,68.26,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Butyricicoccaceae;g__Agathobaculum,93.00,blast;95.00 iPHoP-RF;72.20
+contig_3121,95.26,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,97.90,CRISPR;98.10 iPHoP-RF;91.40 blast;90.90 RaFAH;61.30
+contig_3121,95.26,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.60,blast;96.90
+contig_3131,43.79,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,92.20,iPHoP-RF;94.40 blast;93.70
+contig_3131,43.79,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,90.60,blast;93.00 iPHoP-RF;80.00
+contig_316,5.02,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Gemmiger,91.60,blast;93.90 CRISPR;92.90 iPHoP-RF;58.70
+contig_3179,11.20,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,95.00,blast;96.50 CRISPR;95.80 iPHoP-RF;93.10
+contig_3198|provirus_3_28101,95.11,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.60 CRISPR;99.30 blast;94.70 iPHoP-RF;93.70
+contig_3198|provirus_3_28101,95.11,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.10,CRISPR;99.30 blast;96.80 iPHoP-RF;94.40
+contig_3255,15.53,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,95.40,blast;96.80 iPHoP-RF;84.50 CRISPR;81.30
+contig_3265,8.83,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,94.90,blast;96.40 iPHoP-RF;59.80
+contig_3268,76.60,d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Lactococcus,99.10,iPHoP-RF;95.70 RaFAH;92.20 blast;89.50
+contig_3284,4.54,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 iPHoP-RF;65.30
+contig_3284,4.54,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,98.50,CRISPR;98.90 iPHoP-RF;61.40
+contig_3284,4.54,d__Bacteria;p__Bacillota;c__Bacilli;o__RF39;f__UBA660;g__CAG-302,93.50,blast;95.40 iPHoP-RF;51.50
+contig_3327,2.23,d__Bacteria;p__Bacillota_A;c__Clostridia;o__TANB77;f__CAG-508;g__CAG-245,91.80,blast;94.10
+contig_3355,88.73,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__Alistipes,98.80,iPHoP-RF;97.10 blast;95.00 RaFAH;84.70 CRISPR;84.10
+contig_3375|provirus_138_53750,99.62,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.50,CRISPR;98.90 blast;90.10 iPHoP-RF;78.00
+contig_3375|provirus_138_53750,99.62,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia_A,98.50,CRISPR;98.90 iPHoP-RF;73.50
+contig_3375|provirus_138_53750,99.62,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Acetatifactor,94.20,blast;95.90
+contig_3391,52.17,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90
+contig_3391,52.17,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,98.40,CRISPR;98.80
+contig_3391,52.17,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Megamonas,95.60,blast;96.90
+contig_3391,52.17,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,95.00,blast;96.50
+contig_3392|provirus_11052_55618,97.56,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium,95.00,RaFAH;96.50
+contig_3392|provirus_11052_55618,97.56,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_F,95.00,RaFAH;96.50
+contig_3392|provirus_11052_55618,97.56,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Sarcina,95.00,RaFAH;96.50
+contig_3407,5.23,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,91.00,blast;93.40 iPHoP-RF;67.00
+contig_3412|provirus_60786_113414,99.08,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,100.00,RaFAH;99.20 CRISPR;98.90 blast;98.30 iPHoP-RF;66.80
+contig_3413|provirus_132482_180356,99.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,98.70,CRISPR;99.00 blast;95.80 iPHoP-RF;81.90
+contig_3423,99.56,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;96.90 blast;96.60 iPHoP-RF;93.40
+contig_3425|provirus_111707_115650,82.50,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,91.00,blast;93.40 iPHoP-RF;57.10
+contig_3428|provirus_1_25695,34.11,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Coprococcus,91.40,blast;93.70 iPHoP-RF;64.00
+contig_3433,51.23,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,93.50,blast;95.40
+contig_3445,23.42,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,99.60,CRISPR;99.60
+contig_3467|provirus_108_8025,98.42,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.10 iPHoP-RF;96.70 blast;96.50
+contig_3467|provirus_108_8025,98.42,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 blast;96.80 iPHoP-RF;95.40
+contig_3467|provirus_108_8025,98.42,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.50,CRISPR;98.90 iPHoP-RF;50.90
+contig_3468,99.99,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.00 CRISPR;98.90 iPHoP-RF;94.70 blast;89.70
+contig_3468,99.99,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 iPHoP-RF;94.40 blast;86.60
+contig_3468,99.99,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.70,CRISPR;99.00 iPHoP-RF;56.00
+contig_3478,30.30,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,98.50,CRISPR;98.90 blast;95.90 iPHoP-RF;78.50
+contig_347|provirus_49130_58759,17.86,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,95.20,blast;96.60 iPHoP-RF;91.10 CRISPR;68.90
+contig_3480|provirus_11637_29656,27.77,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,98.70,blast;93.80 RaFAH;91.60 iPHoP-RF;58.40
+contig_3480|provirus_11637_29656,27.77,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia,90.30,RaFAH;91.60 blast;57.10
+contig_3485|provirus_53321_80424,17.16,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,96.30,blast;97.40 iPHoP-RF;71.50
+contig_3487,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.60 CRISPR;98.40 iPHoP-RF;97.10
+contig_3487,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 blast;96.90 iPHoP-RF;96.40
+contig_3495,98.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.60 RaFAH;99.40 iPHoP-RF;97.10 blast;96.50
+contig_3495,98.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.60,CRISPR;99.60 blast;96.80 iPHoP-RF;92.40
+contig_3495,98.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,99.60,CRISPR;99.60 iPHoP-RF;88.50
+contig_3495,98.94,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__KLE1615,91.50,blast;93.80
+contig_3505|provirus_1_10099,86.29,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,98.50,CRISPR;98.90 blast;93.60 iPHoP-RF;67.30
+contig_3521,37.18,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,98.10,CRISPR;98.60 blast;96.90 iPHoP-RF;93.10
+contig_3523,99.49,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.70 CRISPR;98.90 iPHoP-RF;89.20 blast;84.10
+contig_3523,99.49,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.80,CRISPR;99.10 iPHoP-RF;94.70 blast;93.50
+contig_3577,23.83,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.60,CRISPR;99.60 iPHoP-RF;96.40 blast;90.10
+contig_3577,23.83,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.40,CRISPR;99.50 iPHoP-RF;95.40 blast;94.50
+contig_3588|provirus_40402_72832,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.60 blast;92.00
+contig_3588|provirus_84540_156240,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.00,RaFAH;99.10 blast;57.90
+contig_3588|provirus_84540_156240,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Coprobacteraceae;g__Coprobacter,93.90,CRISPR;95.70 iPHoP-RF;54.10
+contig_3588|provirus_84540_156240,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Mediterranea,91.40,blast;93.70 iPHoP-RF;53.00
+contig_3599,33.29,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.60,CRISPR;99.60 iPHoP-RF;50.20
+contig_3599,33.29,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.60,CRISPR;99.60
+contig_3599,33.29,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Megamonas,96.00,blast;97.20
+contig_3602,35.83,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Coprococcus,91.10,blast;93.50 iPHoP-RF;64.50
+contig_3606|provirus_1_44694,69.04,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_C,95.60,blast;96.90 CRISPR;93.50 iPHoP-RF;92.40
+contig_361|provirus_121483_148845,99.64,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Anaerostipes,95.60,blast;96.90 iPHoP-RF;79.50
+contig_3627|provirus_66_14565,26.13,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,94.50,blast;96.10 iPHoP-RF;74.80
+contig_3630|provirus_10042_22448,34.95,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Butyricicoccaceae;g__Agathobaculum,95.40,blast;96.80 iPHoP-RF;83.30
+contig_3630|provirus_10042_22448,34.95,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__UBA1417,91.20,blast;93.60 CRISPR;59.60
+contig_363|provirus_150264_219030,6.86,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Anaerostipes,98.20,CRISPR;98.70 blast;98.30 iPHoP-RF;75.00
+contig_3650,8.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Acetatifactor,91.60,blast;93.90 iPHoP-RF;55.70
+contig_3674|provirus_17145_24369,52.51,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,95.60,blast;96.90 iPHoP-RF;88.20
+contig_372,29.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,99.30,CRISPR;99.40 blast;91.50 iPHoP-RF;78.50
+contig_372,29.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,99.10,CRISPR;99.30 blast;90.70 iPHoP-RF;76.10
+contig_372,29.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__UBA11774,99.10,CRISPR;99.30 iPHoP-RF;68.40
+contig_372,29.55,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-194,90.70,blast;93.10
+contig_385|provirus_40298_91727,99.04,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Coprococcus,99.10,CRISPR;99.30 blast;98.70 iPHoP-RF;93.70
+contig_3|provirus_74335_122654,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.80 CRISPR;99.00 blast;95.50 iPHoP-RF;76.80
+contig_3|provirus_74335_122654,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 blast;91.20 iPHoP-RF;75.00
+contig_438|provirus_295021_370532,63.30,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_Q,95.90,blast;97.10
+contig_454|provirus_122822_136844,79.83,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,97.20,blast;97.20 iPHoP-RF;89.50 RaFAH;63.50
+contig_454|provirus_17650_55387,3.50,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,95.60,blast;96.90 iPHoP-RF;55.40
+contig_466|provirus_23022_75407,51.65,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,98.10,CRISPR;98.60 blast;74.30 iPHoP-RF;55.40
+contig_466|provirus_23022_75407,51.65,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,93.40,CRISPR;95.30 iPHoP-RF;94.70 blast;83.40
+contig_470|provirus_15079_29772,92.79,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Acetatifactor,91.10,blast;93.50
+contig_515,43.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,98.50,CRISPR;98.90 blast;83.50 iPHoP-RF;75.40
+contig_515,43.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.50,CRISPR;98.90 blast;96.90 iPHoP-RF;91.40
+contig_515,43.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-45,98.40,CRISPR;98.80 blast;89.70 iPHoP-RF;87.30
+contig_515,43.58,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__UBA11774,98.40,CRISPR;98.80 iPHoP-RF;59.20
+contig_518|provirus_8222_23705,38.38,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Evtepia,90.40,blast;92.90 iPHoP-RF;56.00
+contig_535,87.42,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.20,CRISPR;98.70 blast;93.90 iPHoP-RF;86.00
+contig_535,87.42,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,94.70,CRISPR;96.30 iPHoP-RF;83.30 blast;66.70
+contig_535,87.42,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella,93.10,CRISPR;95.10
+contig_573|provirus_127276_158434,7.85,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Acetatifactor,91.60,blast;93.90
+contig_573|provirus_56070_70175,57.36,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_Q,90.70,blast;93.10 iPHoP-RF;55.70
+contig_577|provirus_196155_228446,96.04,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.20,CRISPR;98.70
+contig_577|provirus_196155_228446,96.04,d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lacticaseibacillus,95.60,blast;96.90 CRISPR;67.10 iPHoP-RF;52.80
+contig_577|provirus_196155_228446,96.04,d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus,94.30,RaFAH;96.00
+contig_584,90.19,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,90.20,blast;92.70
+contig_632|provirus_58031_87071,53.78,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Eubacterium_I,92.60,blast;94.70
+contig_632|provirus_58031_87071,53.78,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnoclostridium_B,92.30,CRISPR;94.50
+contig_643|provirus_136500_186947,69.92,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.00 RaFAH;98.40 iPHoP-RF;94.40 blast;92.00
+contig_643|provirus_136500_186947,69.92,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 iPHoP-RF;97.10 blast;96.40
+contig_643|provirus_136500_186947,69.92,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.50,CRISPR;98.90 iPHoP-RF;58.20
+contig_643|provirus_287998_331105,60.88,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.00,blast;96.20 RaFAH;89.90
+contig_643|provirus_287998_331105,60.88,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Alloprevotella,98.50,CRISPR;98.90
+contig_643|provirus_287998_331105,60.88,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.30,blast;96.70 iPHoP-RF;56.50
+contig_643|provirus_57392_110685,99.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.40 iPHoP-RF;96.70 blast;95.80 RaFAH;94.20
+contig_643|provirus_57392_110685,99.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.40,CRISPR;99.50 blast;98.00 iPHoP-RF;94.10
+contig_643|provirus_57392_110685,99.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,99.30,CRISPR;99.40 blast;78.10 iPHoP-RF;71.10
+contig_643|provirus_57392_110685,99.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Mediterranea,92.60,iPHoP-RF;94.70 blast;76.50
+contig_644|provirus_257494_294587,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;98.50 CRISPR;97.10 iPHoP-RF;97.10 blast;96.50
+contig_644|provirus_257494_294587,100.00,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.60,blast;96.90 iPHoP-RF;92.10 CRISPR;71.30
+contig_644|provirus_315591_324839,31.68,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.40,RaFAH;91.20 blast;89.80 iPHoP-RF;86.30
+contig_645|provirus_3_13756,99.14,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.30 CRISPR;98.60 iPHoP-RF;87.60 blast;84.40
+contig_645|provirus_3_13756,99.14,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 blast;91.00 iPHoP-RF;90.80
+contig_645|provirus_3_13756,99.14,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides,91.50,blast;93.80
+contig_651|provirus_529691_545460,15.65,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.00,blast;94.40 iPHoP-RF;93.10 RaFAH;92.60
+contig_651|provirus_529691_545460,15.65,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,93.50,iPHoP-RF;95.40 blast;95.10
+contig_668|provirus_45861_59125,9.30,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea_A,91.10,blast;93.50 iPHoP-RF;65.60
+contig_676|provirus_57107_89676,31.91,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Phascolarctobacterium,97.50,blast;98.20 iPHoP-RF;87.00
+contig_677|provirus_1_40695,10.04,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Phascolarctobacterium,97.90,blast;98.50 iPHoP-RF;79.00 CRISPR;68.00
+contig_677|provirus_1_40695,10.04,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella,92.20,RaFAH;94.40
+contig_677|provirus_1_40695,10.04,d__Bacteria;p__Bacillota_C;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella_A,92.20,RaFAH;94.40
+contig_697,11.33,d__Bacteria;p__Bacillota;c__Bacilli;o__Erysipelotrichales;f__Coprobacillaceae;g__Faecalibacillus,98.70,CRISPR;99.00 blast;96.90 iPHoP-RF;94.40
+contig_697,11.33,d__Bacteria;p__Bacillota;c__Bacilli;o__Erysipelotrichales;f__Coprobacillaceae;g__Thomasclavelia,93.50,iPHoP-RF;95.40
+contig_715|provirus_29224_128787,75.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Mediterraneibacter,90.90,blast;93.30 iPHoP-RF;60.60
+contig_741|provirus_3_13209,93.21,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,98.50,iPHoP-RF;94.10 RaFAH;91.10 blast;90.50
+contig_741|provirus_3_13209,93.21,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 iPHoP-RF;97.10 blast;92.80
+contig_741|provirus_3_13209,93.21,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.50,CRISPR;98.90 iPHoP-RF;83.10
+contig_741|provirus_3_13209,93.21,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Mediterranea,91.40,blast;93.70 iPHoP-RF;77.10
+contig_742|provirus_340426_380560,46.26,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,CRISPR;99.20 iPHoP-RF;96.70 RaFAH;93.40
+contig_742|provirus_340426_380560,46.26,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 blast;96.60 iPHoP-RF;96.10
+contig_742|provirus_546_13936,94.10,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;94.60 iPHoP-RF;94.10 blast;91.00
+contig_742|provirus_546_13936,94.10,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 iPHoP-RF;97.10 blast;91.50
+contig_742|provirus_546_13936,94.10,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,98.50,CRISPR;98.90 iPHoP-RF;80.60
+contig_742|provirus_546_13936,94.10,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Mediterranea,91.50,blast;93.80 iPHoP-RF;73.20
+contig_742|provirus_603555_617074,53.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,97.60,CRISPR;98.30 iPHoP-RF;97.10 blast;93.30
+contig_742|provirus_603555_617074,53.37,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,95.20,CRISPR;96.60 blast;95.80 iPHoP-RF;95.70
+contig_748|provirus_57956_128500,95.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.90,CRISPR;98.70 iPHoP-RF;97.10 blast;96.90 RaFAH;91.70
+contig_748|provirus_57956_128500,95.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.40,CRISPR;98.80 iPHoP-RF;97.10 blast;96.90
+contig_774,53.50,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Ruminococcus_C,98.50,CRISPR;98.90 blast;98.20 iPHoP-RF;94.10
+contig_787|provirus_36036_72562,71.37,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,98.50,CRISPR;98.90 blast;80.20 iPHoP-RF;57.60
+contig_787|provirus_36036_72562,71.37,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,91.40,blast;93.70 CRISPR;90.00 iPHoP-RF;79.50
+contig_788|provirus_1_16496,80.61,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,97.90,CRISPR;98.50 blast;89.90 iPHoP-RF;57.10
+contig_788|provirus_1_16496,80.61,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Fusicatenibacter,91.00,blast;93.40
+contig_792,12.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Mediterraneibacter_A,91.20,blast;93.60 iPHoP-RF;50.20
+contig_794|provirus_2304_14201,17.65,d__Bacteria;p__Bacillota;c__Bacilli;o__Erysipelotrichales;f__Coprobacillaceae;g__Faecalibacillus,98.50,blast;98.90 iPHoP-RF;63.80
+contig_7|provirus_108220_117966,55.67,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,97.50,blast;96.90 iPHoP-RF;77.50 RaFAH;70.90
+contig_7|provirus_315186_347109,55.86,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Ruminococcaceae;g__Faecalibacterium,98.20,blast;98.70 iPHoP-RF;84.80
+contig_842,99.79,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.30,CRISPR;98.20 iPHoP-RF;96.40 RaFAH;84.50
+contig_842,99.79,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 blast;96.90 iPHoP-RF;96.40
+contig_849|provirus_818110_832175,15.42,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,95.40,blast;96.80 iPHoP-RF;78.00
+contig_849|provirus_996231_1062380,14.64,d__Bacteria;p__Bacillota_A;c__Clostridia;o__UBA1381;f__UBA1381;g__CAG-41,95.60,blast;96.90 CRISPR;89.50 iPHoP-RF;76.10
+contig_887,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira,98.10,CRISPR;98.60 blast;92.60
+contig_887,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Coprococcus,96.00,blast;97.20
+contig_887,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Agathobacter,95.00,blast;96.50
+contig_887,99.25,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__RUG115,91.40,blast;93.70
+contig_889,77.59,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Lawsonibacter,90.30,blast;92.80
+contig_900|provirus_661_12985,8.35,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia,90.10,blast;92.60 iPHoP-RF;53.00
+contig_935|provirus_1_27337,21.54,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Mediterraneibacter,93.80,CRISPR;95.60 iPHoP-RF;70.00 blast;63.30
+contig_935|provirus_1_27337,21.54,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Dorea,92.10,CRISPR;94.30 blast;88.30
+contig_935|provirus_1_27337,21.54,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Schaedlerella,91.00,CRISPR;93.40 blast;92.60 iPHoP-RF;83.30
+contig_935|provirus_1_27337,21.54,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Faecalimonas,90.30,CRISPR;92.80 iPHoP-RF;78.30
+contig_940|provirus_13018_35178,34.53,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Coprococcus,99.60,CRISPR;99.60 blast;96.90 iPHoP-RF;87.00
+contig_954|provirus_89376_105131,86.16,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,99.90,CRISPR;99.10 blast;92.90 iPHoP-RF;89.80 RaFAH;87.70
+contig_954|provirus_89376_105131,86.16,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.70,CRISPR;99.00 iPHoP-RF;95.70 blast;95.30
+contig_989|provirus_131852_146999,98.96,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.00 CRISPR;98.50 iPHoP-RF;97.10 blast;90.00
+contig_989|provirus_131852_146999,98.96,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,98.50,CRISPR;98.90 iPHoP-RF;97.10 blast;96.00
+contig_989|provirus_131852_146999,98.96,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_I,90.30,iPHoP-RF;92.80
+contig_994,99.44,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.60 CRISPR;99.50 iPHoP-RF;95.70 blast;94.90
+contig_994,99.44,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.40,CRISPR;99.50 blast;96.70 iPHoP-RF;86.70
+contig_994,99.44,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,99.00,CRISPR;99.20
+contig_994,99.44,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__KLE1615,97.90,blast;98.50
+contig_995,98.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides,100.00,RaFAH;99.60 CRISPR;99.50 iPHoP-RF;97.10 blast;96.60
+contig_995,98.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola,99.40,CRISPR;99.50 blast;96.70 iPHoP-RF;92.40
+contig_995,98.94,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola_A,99.10,CRISPR;99.30
+contig_99|provirus_293661_304153,36.63,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Fusicatenibacter,90.10,blast;92.60
+contig_99|provirus_73112_85246,11.60,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,95.20,blast;96.60 iPHoP-RF;86.00
+contig_99|provirus_998765_1076896,12.39,d__Bacteria;p__Bacillota_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Blautia_A,97.20,blast;98.00 iPHoP-RF;80.80

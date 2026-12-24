@@ -1,0 +1,9 @@
+comparison	matches	comparable_candidates	agreement_percent
+Stage 10 local genus vs iPHoP genus output	16	20	80.0
+Stage 11 GTDB genus vs iPHoP genus output	19	27	70.4
+Stage 10 local genus vs any iPHoP genome prediction	18	20	90.0
+Stage 11 GTDB genus vs any iPHoP genome prediction	23	27	85.2
+Top iPHoP genome prediction vs Stage 10 local genus	10	20	50.0
+Top iPHoP genome prediction vs Stage 11 GTDB genus	12	27	44.4
+Stage 10 local species vs any iPHoP genome prediction	5	6	83.3
+Stage 11 GTDB species vs any iPHoP genome prediction	20	27	74.1
