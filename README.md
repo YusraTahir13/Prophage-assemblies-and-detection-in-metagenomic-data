@@ -1133,6 +1133,7 @@ To validate Stage 10 host taxonomy assignments using corresponding bacterial gen
 **Output files:**
 
 - [revision_Stage11_Bin_Validation/outputs/](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/tree/main/results/revision_Stage11_Bin_Validation/outputs)
+- [stage11_bin_validation_report.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/revision_Stage11_Bin_Validation/report/stage11_bin_validation_report.txt)
 
 **Key Results**
 
