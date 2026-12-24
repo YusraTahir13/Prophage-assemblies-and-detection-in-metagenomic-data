@@ -1,0 +1,42 @@
+STAGE 10 - STEP 2: PROPHAGE-OVERLAP GENE FILTERING
+=================================================================
+
+Run date/time: 2026-12-09T12:30:10.661566
+
+INPUT FILES
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage9_Fragmentation/provirus_regions/long_read_provirus_coordinates.csv
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/[Bakta on dataset 19_ Annotation_and_sequences].gff3
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/[Bakta on dataset 19_ Amino_acid_sequences].fasta
+
+INPUT COUNTS
+Total prophage regions: 140
+Prophage-containing contigs: 119
+Total Bakta CDS features: 182672
+Unique protein FASTA IDs: 182672
+
+FILTERING RESULTS
+Excluded overlapping CDS: 6563
+Retained non-overlapping CDS: 176109
+Filtered FASTA records: 176109
+
+VALIDATION
+Prophage coordinate and length validation: PASSED
+GFF3 CDS ID uniqueness: PASSED
+GFF3/protein FASTA ID matching: PASSED
+Retained CDS/filtered FASTA matching: PASSED
+CDS count reconciliation: PASSED
+
+METHOD
+Feature type filtered: CDS only
+Coordinate convention: 1-based inclusive
+Overlap rule: gene_start <= prophage_end AND gene_end >= prophage_start
+Genes overlapping one or more prophage regions are excluded once.
+
+OUTPUT FILES
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/Step_2_Infer_Taxonomy_Filtering/filtered_host_context_proteins.faa
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/Step_2_Infer_Taxonomy_Filtering/retained_CDS_metadata.tsv
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/Step_2_Infer_Taxonomy_Filtering/excluded_prophage_overlap_CDS.tsv
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/Step_2_Infer_Taxonomy_Filtering/contig_filtering_summary.tsv
+/mnt/d/Metagenomics/D02_T2_pilot/results/Stage_10_Infer_host_taxonomy/long_reads/bakta_long_reads/Step_2_Infer_Taxonomy_Filtering/filtering_statistics.txt
+
+Filtering completed successfully.
