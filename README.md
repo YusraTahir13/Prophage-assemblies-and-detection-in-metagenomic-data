@@ -972,12 +972,13 @@ CDS features overlapping prophage regions were excluded to retain bacterial host
 
 **Output files:**
 
-- contig_filtering_summary.tsv
-- excluded_prophage_overlap_CDS.tsv
+- [contig_filtering_summary.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage_10_Infer_host_taxonomy/Step_2_Infer_Taxonomy_Filtering/contig_filtering_summary.tsv)
+- [excluded_prophage_overlap_CDS.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage_10_Infer_host_taxonomy/Step_2_Infer_Taxonomy_Filtering/excluded_prophage_overlap_CDS.tsv)
+- [filtering_statistics.txt](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage_10_Infer_host_taxonomy/Step_2_Infer_Taxonomy_Filtering/filtering_statistics.txt)
 - retained_CDS_metadata.tsv
 - filtered_host_context_proteins.faa
 
-Results:
+**Results:**
 
 | Metric                            | Results     | 
 |-----------------------------------|-------------|
@@ -1007,9 +1008,9 @@ filtered_host_context_proteins.faa
 
 **Output files:**
 
-- MMseqs2 Taxonomy Report (tabular)
-- Kraken Report
-- Krona Report
+- [MMseqs2 Taxonomy Report (tabular)](https://raw.githubusercontent.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/refs/heads/main/results/Stage_10_Infer_host_taxonomy/Step_3_MMseqs2_Classification/Galaxy13-%5BMMseqs2%20taxonomy%20on%20dataset%2012_%20Taxonomy%20Report%5D.tabular)
+- [Kraken Report](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage_10_Infer_host_taxonomy/Step_3_MMseqs2_Classification/Galaxy14-[MMseqs2%20taxonomy%20on%20dataset%2012_%20Kraken%20Report].txt)
+- [Krona Report](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage_10_Infer_host_taxonomy/Step_3_MMseqs2_Classification/MMseqs2_taxonomy_on_dataset_12__Krona_Report_html.html)
 
 **Results:**
 
@@ -1027,8 +1028,8 @@ This step reconstructs NCBI taxonomic lineages for classified host-context genes
 **Input files:**
 
 - retained_CDS_metadata.tsv
-- contig_filtering_summary.tsv
-- MMseqs2 Taxonomy Report
+- [contig_filtering_summary.tsv](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Stage_10_Infer_host_taxonomy/Step_2_Infer_Taxonomy_Filtering/contig_filtering_summary.tsv)
+- [MMseqs2 Taxonomy Report](https://raw.githubusercontent.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/refs/heads/main/results/Stage_10_Infer_host_taxonomy/Step_3_MMseqs2_Classification/Galaxy13-%5BMMseqs2%20taxonomy%20on%20dataset%2012_%20Taxonomy%20Report%5D.tabular)
 - NCBI nodes.dmp and names.dmp
 
 **Output files:**
