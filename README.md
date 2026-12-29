@@ -421,7 +421,7 @@ The verified 2 Gb ONT dataset was assembled using **Flye v2.9.2-b1786** in metag
 | Assembly Metric               |    Result                    |
 |-------------------------------|------------------------------|
 |Input Data                     |  2 Gb ONT reads              |
-|Number of reads                |    3,054                     |
+|Number of assembled contigs    |    3,054                     |
 |Total Assembly Length          | 160,654,155 bp (160.65 Mb)   |
 |N50                            | 128,500 bp (128.5 kb)        |
 |Largest Fragment               | 3,015,709 bp (3.02 Mb)       |
