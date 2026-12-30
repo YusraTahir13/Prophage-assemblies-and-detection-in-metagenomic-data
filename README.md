@@ -1019,7 +1019,7 @@ filtered_host_context_proteins.faa
 - Matched gene identifiers: 176,109
 - Missing gene identifiers: 0
 
-All retained CDS identifiers were represented in the MMseqs2 taxonomy report.
+The 176,109 retained proteins represent the non-overlapping CDSs across the entire assembly that were submitted to MMseqs2. Of these, 27,908 genes were located on the 119 prophage-containing contigs and were subsequently used for gene-level lineage reconstruction and contig-level host-taxonomy consensus analysis.
 
 **iv. Gene-Level Lineage Reconstruction and Contig Consensus**
 
