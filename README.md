@@ -1159,24 +1159,36 @@ A total of 119 prophage-containing contig records were evaluated.
 
 - Stage 11 identified 11 high-confidence computational host candidates supported by MAG quality and taxonomic agreement through family level. Experimental validation is required to confirm biological host relationships.
 
-*Taxonomy Database Note: Stage 10 used NCBI Taxonomy, whereas MAG taxonomy in Stage 11 was obtained from GTDB-Tk. Differences in taxonomic nomenclature, such as Bacillota versus Bacillota_A or Bacillota_C, is needed to be harmonized and may require separate review.*
+*Taxonomy Database Note: Stage 10 used NCBI Taxonomy, whereas MAG taxonomy in Stage 11 was obtained from GTDB-Tk. Differences in taxonomic nomenclature, such as Bacillota in NCBI versus Bacillota_A or Bacillota_C in GTDB, required harmonisation and further review.*
 
 **Taxonomic Harmonisation**
 
-During the initial comparison between Stage 10 NCBI taxonomy assignments and GTDB-Tk MAG classifications, a substantial difference was observed at the phylum level. The main reason was the use of different taxonomic naming conventions between NCBI and GTDB. In particular, GTDB uses additional suffixes such as _A, _B and _C for certain phylum names. For example, the phylum was classified as Bacillota in NCBI, whereas GTDB used names such as Bacillota_A, Bacillota_B and Bacillota_C for corresponding classifications.
+During the initial comparison between Stage 10 NCBI taxonomy assignments and GTDB-Tk MAG classifications, a substantial difference was observed at the phylum level. The main reason was the use of different taxonomic naming conventions between NCBI and GTDB. In particular, GTDB uses additional suffixes such as _A, _B and _C for certain phylum names. For example, the phylum was classified as Bacillota in NCBI, whereas GTDB used names such as *Bacillota_A, Bacillota_B and Bacillota_C* for corresponding classifications.
 
 To reduce these nomenclature-related mismatches, taxonomic harmonisation was performed during the taxonomic comparison step of Stage 11. The GTDB-specific suffixes were removed from phylum names before comparing the two taxonomic classification systems. The comparison was then repeated using the harmonised taxonomy.
 
 The effect of this procedure is shown below:
 
-| Taxonomic rank |  Comparable Assignments    | 
-|----------------|----------------------------|
-|Phylum          | 26/86 (30.23%)             | 
-|Class           | 81/85 (95.29%)             | 
-|Order           | 63/82 (76.83%)             |           
-|Family          | 63/78 (80.77%)             | 
+| Taxonomic rank | Comparable Assignments| Before Harmonisation | After Harmonization | Improved Assignments |
+|----------------|-----------------------|----------------------|---------------------|----------------------|
+|Phylum          | 86                    | 26/86 (30.23%)       | 84/86 (97.67%)      |     +58              |
+|Class           | 85                    | 81/85 (95.29%)       | 81/85 (95.29%)      |      0               |
+|Order           | 82                    | 63/82 (76.83%)       | 63/82 (76.83%)      |      0               |       
+|Family          | 78                    | 63/78 (80.77%)       | 63/78 (80.77%)      |      0               |
 
+Following taxonomic harmonisation, the number of high-confidence candidates increased from 11 to 31. Family-level agreement was 30/31 (96.77%), while genus-level agreement was 25/31 (80.65%). All 31 candidates mapped to 11 unique MAGs, and all passed CheckM quality criteria (completeness: 94.42–98.95%; contamination: 0–4.70%).
 
+|   Parameter             | Before Harmonisation | After Harmonization  | 
+|-------------------------|----------------------|----------------------|
+|High-confidence contigs  | 11                   | 31                   | 
+|Family-level agreement   | 10/11 (90.91%)       | 30/31 (96.77%)       | 
+|Genus-level agreement    | 10/11 (90.91%)       | 25/31 (80.65%)       |     
+
+The revised analysis identified 31 high-confidence prophage-containing contigs, compared with 11 in the original analysis. The candidate sets were different; therefore, the genus-level percentages should not be interpreted as a direct change in agreement for the same contigs.
+
+**Input:** Stage 10 validated host taxonomy assignments, DASTool contig-to-bin mapping, GTDB-Tk r214 taxonomy results and CheckM quality information.
+
+**Revised output:** revision_Stage11_Harmonised/outputs/stage11_high_confidence_contigs_for_stage12.tsv
 
 ## Stage 12 – Integrated Prophage Host Comparison Using iPHoP
 
