@@ -1163,9 +1163,8 @@ A total of 119 prophage-containing contig records were evaluated.
 
 **Taxonomic Harmonisation**
 
-During the initial comparison between Stage 10 NCBI taxonomy assignments and GTDB-Tk MAG classifications, a substantial difference was observed at the phylum level. The main reason was the use of different taxonomic naming conventions between NCBI and GTDB. In particular, GTDB uses additional suffixes such as _A, _B and _C for certain phylum names. For example, the phylum was classified as Bacillota in NCBI, whereas GTDB used names such as *Bacillota_A, Bacillota_B and Bacillota_C* for corresponding classifications.
-
-To reduce these nomenclature-related mismatches, taxonomic harmonisation was performed during the taxonomic comparison step of Stage 11. The GTDB-specific suffixes were removed from phylum names before comparing the two taxonomic classification systems. The comparison was then repeated using the harmonised taxonomy.
+- During the initial comparison between Stage 10 NCBI taxonomy assignments and GTDB-Tk MAG classifications, a substantial difference was observed at the phylum level. The main reason was the use of different taxonomic naming conventions between NCBI and GTDB. In particular, GTDB uses additional suffixes such as _A, _B and _C for certain phylum names. For example, the phylum was classified as Bacillota in NCBI, whereas GTDB used names such as *Bacillota_A, Bacillota_B and Bacillota_C* for corresponding classifications.
+- To reduce these nomenclature-related mismatches, taxonomic harmonisation was performed during the taxonomic comparison step of Stage 11. The GTDB-specific suffixes were removed from phylum names before comparing the two taxonomic classification systems. The comparison was then repeated using the harmonised taxonomy.
 
 The effect of this procedure is shown below:
 
@@ -1214,6 +1213,15 @@ The revised analysis identified 31 high-confidence prophage-containing contigs, 
 - 118 contigs were present in the iPHoP genome-level output, while 1 was missing.
 - All 11 Stage 11 high-confidence candidates were present in both iPHoP outputs.
 
+### Taxonomic Harmonisation
+
+- During the initial comparison, differences between NCBI and GTDB taxonomic naming affected agreement, particularly at genus level. For example, GTDB may use *Blautia_A*, whereas NCBI uses *Blautia*.
+- To reduce these nomenclature-related mismatches, GTDB-specific suffixes were removed before recalculating taxonomic agreement between Stage 10, the revised Stage 11 candidates and iPHoP predictions.
+- The revised analysis included all 119 Stage 10 contigs and 31 high-confidence Stage 11 candidates. All 31 candidates were present in both iPHoP output files.
+
+- Revised Input file: [Revised Stage 11: stage11_high_confidence_contigs_for_stage12.tsv](results/revision_Stage11_Harmonised/outputs/stage11_high_confidence_contigs_for_stage12.tsv)
+- Revised output folder: results/revision_Stage12_Harmonised/outputs/
+
 **Stage 10 vs Stage 11 host taxonomy vs iPHoP**
 
 - Any potential host includes all host candidates predicted by iPHoP. Agreement was recorded if at least one predicted host matched the Stage 10 or Stage 11 taxonomy.
@@ -1221,29 +1229,45 @@ The revised analysis identified 31 high-confidence prophage-containing contigs, 
 
 **Agreement with any potential iPHoP host**
 
-| Comparison                   | Family            | Genus         | Species       |
-|------------------------------|-------------------|---------------|---------------|
-|Stage 10 vs iPHoP genus (119) | 69/98 (70.41%)    | 47/74 (63.51%)|   NA          |
-|Stage 10 vs iPHoP genome (119)| 72/103 (69.90%)   | 50/79 (63.29%)| 11/24 (45.83%)|
-|Stage 11 vs iPHoP genus (11)  | 10/11 (90.91%)    | 10/11 (90.91%)|   NA          |
-|Stage 11 vs iPHoP genome (11) | 10/11 (90.91%)    | 10/11 (90.91%)| 6/11 (54.55%) |
+| Comparison                     | Taxonomic Rank    | Before Harmonisation | After Harmonisation   |
+|--------------------------------|-------------------|----------------------|-----------------------|
+|Stage 10 vs iPHoP genus (119)   | Family            | 69/98 (70.41%)       | 69/98 (70.41% )       |
+|Stage 10 vs iPHoP genus (119)   | Genus             | 47/74 (63.51%)       | 55/74 (74.32%)        |
+|Stage 10 vs iPHoP genome (119)  | Family            | 72/103 (69.90%)      | 72/103 (69.90%)       |
+|Stage 10 vs iPHoP genome (119)  | Genus             | 50/79 (63.29%)       | 59/79 (74.68%)        |
+|Stage 10 vs iPHoP genome (119)  | Species           | 11/24 (45.83%)       | 11/24 (45.83%)        |
+|Stage 11 vs iPHoP genus(11 → 31)| Family            | 10/11 (90.91%)       | 30/31 (96.77%)        |
+|Stage 11 vs iPHoP genus(11 → 31)| Genus             | 10/11 (90.91%)       | 21/31 (67.74%)        |
+|Stage 11 vs iPHoP genome(11→ 31)| Family            | 10/11 (90.91%)       | 30/31 (96.77%)        |                   
+|Stage 11 vs iPHoP genome(11→ 31)| Genus             | 10/11 (90.91%)       | 25/31 (80.65%)        |                   
+|Stage 11 vs iPHoP genome(11→ 31)| Species           | 6/11 (54.55%)        | 21/31 (67.74%)        |
+
+*Note: Values represent the number of contigs with at least one matching predicted host out of the total contigs with an available comparison at the corresponding taxonomic rank. The original Stage 11 set contained 11 candidates, whereas the harmonised set contained 31 candidates; therefore, these percentages are based on different candidate populations.*
 
 [Fig_4c_Stage10_iPHoP.pdf](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/Figures_stage10_11_12/Extended_Data_Fig_4c_Aligned_Stage10_iPHoP.pdf)
 
 **Agreement with the top-ranked iPHoP host**
 
-| Comparison                   | Family            | Genus         | Species       |
-|------------------------------|-------------------|---------------|---------------|
-|Stage 10 vs iPHoP genus (119) | 69/98 (69.39%)    | 35/74 (47.30%)|   NA          |
-|Stage 10 vs iPHoP genome (119)| 72/103 (69.90%)   | 37/79 (46.84%)| 3/24 (12.50%) |
-|Stage 11 vs iPHoP genus (11)  | 10/11 (90.91%)    | 8/11 (72.73%)|   NA           |
-|Stage 11 vs iPHoP genome (11) | 10/11 (90.91%)    | 3/11 (27.27%)| 0/11 (0%)      |
+| Comparison                     | Taxonomic Rank    | Before Harmonisation | After Harmonisation   |
+|--------------------------------|-------------------|----------------------|-----------------------|
+|Stage 10 vs iPHoP genus (119)   | Family            | 68/98 (69.39%)       |   68/98 (69.39%)      |
+|Stage 10 vs iPHoP genus (119)   | Genus             | 35/74 (47.30%)       |   42/74 (56.76%)      |
+|Stage 10 vs iPHoP genome (119)  | Family            | 72/103 (69.90%)      |   72/103 (69.90%)     |
+|Stage 10 vs iPHoP genome (119)  | Genus             | 37/79 (46.84%)       |   45/79 (56.96%)      |
+|Stage 10 vs iPHoP genome (119)  | Species           | 3/24 (12.50%)        |   4/24 (16.67%)       |
+|Stage 11 vs iPHoP genus(11 → 31)| Family            | 10/11 (90.91%)       |   30/31 (96.77%)      |
+|Stage 11 vs iPHoP genus(11 → 31)| Genus             | 8/11 (72.73%)        |   18/31 (58.06%)      |
+|Stage 11 vs iPHoP genome(11→ 31)| Family            | 10/11 (90.91%)       |   30/31 (96.77%)      |                   
+|Stage 11 vs iPHoP genome(11→ 31)| Genus             | 3/11 (27.27%)        |   14/31 (45.16%)      |                   
+|Stage 11 vs iPHoP genome(11→ 31)| Species           | 0/11 (0%)            |   7/31 (22.58%)       |
 
-*Note: Species-level comparisons were performed only using the iPHoP genome-level output. Stage 11 represents 11 high-confidence candidates selected from the 119 Stage 10 contigs.*
+*Note: Stage 11 before and after results represent different candidate sets (11 and 31 contigs, respectively).*
 
 **Comparison with the published study**
 
-The published study reported approximately 90% family-level agreement between gene-based host taxonomy and potential iPHoP host predictions. In comparison, Stage 10 showed approximately 70% family-level agreement. The Stage 11 subset showed 90.91% agreement, but this was based on only 11 high-confidence candidates. These results are not directly equivalent because the published study used GTDB-based gene taxonomy across multiple samples, whereas this analysis used NCBI-based taxonomy for D02_T2.
+- The published study reported approximately 90% family-level agreement between gene-based host taxonomy and potential iPHoP host predictions. In comparison, the initial Stage 10 analysis showed 70.41% (69/98) agreement with genus-level iPHoP predictions and 69.90% (72/103) with genome-level predictions. The initial Stage 11 high-confidence subset showed higher family-level agreement of 90.91% (10/11) with both iPHoP prediction outputs, although this result was based on only 11 candidates.
+- Following taxonomic harmonisation, Stage 10 genus-level agreement increased to 74.32% (55/74) with genus-level iPHoP predictions and 74.68% (59/79) with genome-level predictions, while family-level agreement remained unchanged. The revised Stage 11 candidate set showed family-level agreement of 96.77% (30/31) with both iPHoP outputs.
+- These results indicate that taxonomic harmonisation improved genus-level comparability between Stage 10 and iPHoP predictions. However, the revised Stage 11 candidate set differed from the original set in both size and composition. Furthermore, direct comparison with the published study is limited by differences in taxonomic reference databases, sample coverage and candidate selection. The results should therefore be interpreted as computational agreement between host prediction approaches rather than experimental confirmation of biological host relationships.
 
 [Comparative analysis_results](https://github.com/YusraTahir13/Prophage-assemblies-and-detection-in-metagenomic-data/blob/main/results/comparative%20analysis%20-%20results.pdf)
 
