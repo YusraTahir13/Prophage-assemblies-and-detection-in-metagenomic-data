@@ -626,8 +626,8 @@ GTDB-Tk successfully classified all **47 short-read MAGs,** and processed all **
 | Bacillota_C                   |  2  (4.26%)        |    1 (2.56%)      |
 | Total                         |  47 (100% )        |    39 (100% )     |
 
-- All 47 MAGs received taxonomic classifications, with no unclassified MAGs reported. 
-- At the species level, 37 MAGs received named species-level assignments, whereas 2 MAGs lacked specific species-level assignments (s__). However, these two MAGs retained higher-level taxonomic classifications.
+- All 47 MAGs received taxonomic classifications, with no unclassified MAGs reported (short_reads). 
+- At the species level, 37 MAGs received named species-level assignments, whereas 2 MAGs lacked specific species-level assignments (s__). However, these two MAGs retained higher-level taxonomic classifications (long_reads).
 
 | Classification method         | MAGs     | Percentage      |
 |-------------------------------|----------|-----------------|
