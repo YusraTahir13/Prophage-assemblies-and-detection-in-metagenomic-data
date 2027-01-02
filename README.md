@@ -1159,7 +1159,24 @@ A total of 119 prophage-containing contig records were evaluated.
 
 - Stage 11 identified 11 high-confidence computational host candidates supported by MAG quality and taxonomic agreement through family level. Experimental validation is required to confirm biological host relationships.
 
-*Taxonomy Database Note: Stage 10 used NCBI Taxonomy, whereas MAG taxonomy in Stage 11 was obtained from GTDB-Tk. Differences in taxonomic nomenclature, such as Bacillota versus Bacillota_A or Bacillota_C, were not automatically harmonized and may require separate review.*
+*Taxonomy Database Note: Stage 10 used NCBI Taxonomy, whereas MAG taxonomy in Stage 11 was obtained from GTDB-Tk. Differences in taxonomic nomenclature, such as Bacillota versus Bacillota_A or Bacillota_C, is needed to be harmonized and may require separate review.*
+
+**Taxonomic Harmonisation**
+
+During the initial comparison between Stage 10 NCBI taxonomy assignments and GTDB-Tk MAG classifications, a substantial difference was observed at the phylum level. The main reason was the use of different taxonomic naming conventions between NCBI and GTDB. In particular, GTDB uses additional suffixes such as _A, _B and _C for certain phylum names. For example, the phylum was classified as Bacillota in NCBI, whereas GTDB used names such as Bacillota_A, Bacillota_B and Bacillota_C for corresponding classifications.
+
+To reduce these nomenclature-related mismatches, taxonomic harmonisation was performed during the taxonomic comparison step of Stage 11. The GTDB-specific suffixes were removed from phylum names before comparing the two taxonomic classification systems. The comparison was then repeated using the harmonised taxonomy.
+
+The effect of this procedure is shown below:
+
+| Taxonomic rank |  Comparable Assignments    | 
+|----------------|----------------------------|
+|Phylum          | 26/86 (30.23%)             | 
+|Class           | 81/85 (95.29%)             | 
+|Order           | 63/82 (76.83%)             |           
+|Family          | 63/78 (80.77%)             | 
+
+
 
 ## Stage 12 – Integrated Prophage Host Comparison Using iPHoP
 
